@@ -1,0 +1,154 @@
+[
+{
+"rule": "有 / 在: where things are",
+"p": "Zhuōzi shang yǒu yì bēi kāfēi.",
+"e": "There is a cup of coffee on the table.",
+"s": "桌子上有一杯咖啡。",
+"t": "桌子上有一杯咖啡。",
+"note": "translations were swapped: 'place + 有 + thing' = there is a thing at the place"
+},
+{
+"rule": "有 / 在: where things are",
+"p": "Nà bēi kāfēi zài zhuōzi shang.",
+"e": "That cup of coffee is on the table.",
+"s": "那杯咖啡在桌子上。",
+"t": "那杯咖啡在桌子上。",
+"note": "'thing + 在 + place' = the (known) thing is at the place"
+},
+{
+"rule": "是…的: how/when something happened",
+"p": "Wǒ shì zuò fēijī lái de.",
+"e": "I came by plane.",
+"s": "我是坐飞机来的。",
+"t": "我是坐飛機來的。",
+"note": "moved here from the vocabulary"
+},
+{
+"rule": "verb + 得 + how",
+"p": "Tā pǎo de hěn kuài.",
+"e": "He runs very fast.",
+"s": "他跑得很快。",
+"t": "他跑得很快。",
+"note": "moved here from the vocabulary"
+},
+{
+"rule": "…的时候: when / at the time",
+"p": "Zuótiān xiàwǔ sì diǎn de shíhou, wǒ qù le shāngdiàn.",
+"e": "Yesterday at 4 pm I went to the shop.",
+"s": "昨天下午四点的时候，我去了商店。",
+"t": "昨天下午四點的時候，我去了商店。",
+"note": ""
+},
+{
+"rule": "measure words: number + MW + noun",
+"p": "yì běn shū / yí liàng chē / yì tái diànshì / yì zhī gǒu / yí jiàn yīfu / wǔ kǒu rén",
+"e": "a book / a car / a TV / a dog / a piece of clothing / five family members",
+"s": "一本书 / 一辆车 / 一台电视 / 一只狗 / 一件衣服 / 五口人",
+"t": "一本書 / 一輛車 / 一臺電視 / 一隻狗 / 一件衣服 / 五口人",
+"note": ""
+},
+{
+"rule": "在 + verb (+ 呢): doing something right now",
+"p": "Tā zài kàn shū ne.",
+"e": "She is reading a book.",
+"s": "她在看书呢。",
+"t": "她在看書呢。",
+"note": "呢 at the end is optional (your notes had 'me', it's 'ne')"
+},
+{
+"rule": "在 + verb (+ 呢): doing something right now",
+"p": "Nǚ'ér méi zài kàn diànshì.",
+"e": "My daughter isn't watching TV.",
+"s": "女儿没在看电视。",
+"t": "女兒沒在看電視。",
+"note": "negative: 没(在) + verb, never 不在"
+},
+{
+"rule": "time + 前 / 后: before / after a time",
+"p": "Jiǔ diǎn qián wǒ zài shuìjiào.",
+"e": "Before 9 I'm sleeping.",
+"s": "九点前我在睡觉。",
+"t": "九點前我在睡覺。",
+"note": ""
+},
+{
+"rule": "time + 前 / 后: before / after a time",
+"p": "Sān diǎn hòu, wǒmen chī pīsà.",
+"e": "After 3, we eat pizza.",
+"s": "三点后，我们吃披萨。",
+"t": "三點後，我們吃披薩。",
+"note": ""
+},
+{
+"rule": "time + 前 / 后: before / after a time",
+"p": "Wǔ nián qián wǒ shì xuésheng.",
+"e": "Five years ago I was a student.",
+"s": "五年前我是学生。",
+"t": "五年前我是學生。",
+"note": "with 年 it means 'ago'"
+},
+{
+"rule": "(当)…的时候: when…",
+"p": "Dāng wǒ shì xuésheng de shíhou, wǒ méiyǒu qián.",
+"e": "When I was a student, I had no money.",
+"s": "当我是学生的时候，我没有钱。",
+"t": "當我是學生的時候，我沒有錢。",
+"note": "当 is optional"
+},
+{
+"rule": "一点儿 vs 几个 vs 有点儿",
+"p": "Wǒ yào hē yìdiǎnr shuǐ.",
+"e": "I want to drink a bit of water.",
+"s": "我要喝一点儿水。",
+"t": "我要喝一點兒水。",
+"note": "一点儿 + noun you can't count (water, fruit)"
+},
+{
+"rule": "一点儿 vs 几个 vs 有点儿",
+"p": "Wǒ mǎi le jǐ ge píngguǒ.",
+"e": "I bought a few apples.",
+"s": "我买了几个苹果。",
+"t": "我買了幾個蘋果。",
+"note": "几个 + noun you can count"
+},
+{
+"rule": "一点儿 vs 几个 vs 有点儿",
+"p": "Wǒ yǒudiǎnr máng.",
+"e": "I'm a bit busy.",
+"s": "我有点儿忙。",
+"t": "我有點兒忙。",
+"note": "有点儿 + adjective, usually for something negative"
+},
+{
+"rule": "how much: 很多 / 不少 / 一点儿",
+"p": "Tā mǎi le hěn duō shuǐguǒ. / Tā mǎi le bù shǎo yīfu. / Tā mǎi le yìdiǎnr shuǐguǒ.",
+"e": "She bought a lot of fruit. / quite a lot of clothes. / a bit of fruit.",
+"s": "她买了很多水果。/ 她买了不少衣服。/ 她买了一点儿水果。",
+"t": "她買了很多水果。/ 她買了不少衣服。/ 她買了一點兒水果。",
+"note": ""
+},
+{
+"rule": "会 = will (future, likely)",
+"p": "Míngtiān huì xià yǔ, yě huì hěn lěng.",
+"e": "Tomorrow it will rain, and it will be very cold.",
+"s": "明天会下雨，也会很冷。",
+"t": "明天會下雨，也會很冷。",
+"note": "会 also means 'can (learned skill)'"
+},
+{
+"rule": "太…了 = too… / so…",
+"p": "Jīntiān tài rè le! / Tài lěng le!",
+"e": "It's too hot today! / It's too cold!",
+"s": "今天太热了！/ 太冷了！",
+"t": "今天太熱了！/ 太冷了！",
+"note": ""
+},
+{
+"rule": "weather: 下 + 雨 / 雪",
+"p": "Xià yǔ le. / Xià xuě le. / Xià dàyǔ le.",
+"e": "It's raining. / It's snowing. / It's pouring.",
+"s": "下雨了。/ 下雪了。/ 下大雨了。",
+"t": "下雨了。/ 下雪了。/ 下大雨了。",
+"note": ""
+}
+]

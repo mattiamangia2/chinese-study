@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c82828">
+<title>学 Chinese Study</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>学 <span>Chinese Study</span></h1>
+  <button id="settingsBtn" class="icon-btn" aria-label="Settings">⚙︎</button>
+</header>
+
+<main>
+  <!-- QUIZ -->
+  <section id="tab-quiz" class="tab active">
+    <div class="chips" id="quizModes"></div>
+    <div class="chips small" id="quizLectures"></div>
+    <div class="card quiz-card" id="quizCard"></div>
+    <div class="stats" id="quizStats"></div>
+  </section>
+
+  <!-- WORDS -->
+  <section id="tab-words" class="tab">
+    <input id="wordSearch" class="search" type="search" placeholder="Search pinyin (no tones ok), English or 汉字" autocomplete="off">
+    <div class="chips small" id="wordLectures"></div>
+    <div class="count" id="wordCount"></div>
+    <div id="wordList"></div>
+  </section>
+
+  <!-- SENTENCES -->
+  <section id="tab-sentences" class="tab">
+    <div class="chips small" id="sentSituations"></div>
+    <div class="toggles">
+      <label><input type="checkbox" id="practiceMode"> Practice (English first)</label>
+      <label><input type="checkbox" id="showPinyin" checked> Pinyin</label>
+    </div>
+    <div id="sentList"></div>
+  </section>
+
+  <!-- RULES -->
+  <section id="tab-rules" class="tab">
+    <div id="ruleList"></div>
+  </section>
+
+  <!-- ADD -->
+  <section id="tab-add" class="tab">
+    <p class="hint">Type pinyin the way you hear it, no tones needed (e.g. <b>zuotian</b> or <b>zuo tian</b>). Numbers work too (<b>zuo2tian1</b>). You can also search English.</p>
+    <input id="addSearch" class="search" type="search" placeholder="e.g. chaoshi" autocomplete="off" autocapitalize="off">
+    <div id="addResults"></div>
+    <h2>Words you added <small id="myCount"></small></h2>
+    <p class="hint">They already show up in Words and Quiz. Tap <b>Send to Claude</b> now and then so I can check them and add examples and sentences.</p>
+    <div id="myWords"></div>
+    <div class="row"><button id="exportMine" class="btn">Send to Claude</button></div>
+  </section>
+</main>
+
+<nav>
+  <button data-tab="quiz" class="active"><span>🎯</span>Quiz</button>
+  <button data-tab="words"><span>📖</span>Words</button>
+  <button data-tab="sentences"><span>💬</span>Sentences</button>
+  <button data-tab="rules"><span>📐</span>Rules</button>
+  <button data-tab="add"><span>➕</span>Add</button>
+</nav>
+
+<dialog id="dlg"><div id="dlgBody"></div></dialog>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1762 @@
+[
+{
+"id": 0,
+"sit": "Meeting people",
+"s": "你会说中文吗？– 会说一点儿。",
+"t": "你會說中文嗎？– 會說一點兒。",
+"p": "Nǐ huì shuō Zhōngwén ma? – Huì shuō yìdiǎnr.",
+"e": "Can you speak Chinese? – A little.",
+"words": [
+1,
+2,
+3,
+164,
+181,
+191
+],
+"new": []
+},
+{
+"id": 1,
+"sit": "Meeting people",
+"s": "你在哪里工作？– 我是工程师，在一家商店工作。",
+"t": "你在哪裡工作？– 我是工程師，在一家商店工作。",
+"p": "Nǐ zài nǎlǐ gōngzuò? – Wǒ shì gōngchéngshī, zài yì jiā shāngdiàn gōngzuò.",
+"e": "Where do you work? – I'm an engineer; I work at a shop.",
+"words": [
+0,
+20,
+69,
+112,
+119,
+180,
+181,
+184,
+195,
+221
+],
+"new": []
+},
+{
+"id": 2,
+"sit": "Meeting people",
+"s": "你多大了？– 我三十岁。",
+"t": "你多大了？– 我三十歲。",
+"p": "Nǐ duō dà le? – Wǒ sānshí suì.",
+"e": "How old are you? – I'm thirty.",
+"words": [
+28,
+79,
+180,
+181,
+206,
+223,
+230
+],
+"new": []
+},
+{
+"id": 3,
+"sit": "Meeting people",
+"s": "对不起，我不会写这个汉字。– 没关系。",
+"t": "對不起，我不會寫這個漢字。– 沒關係。",
+"p": "Duìbuqǐ, wǒ bú huì xiě zhège Hànzì. – Méi guānxi.",
+"e": "Sorry, I can't write this character. – No problem.",
+"words": [
+1,
+36,
+37,
+76,
+77,
+180,
+192,
+219
+],
+"new": []
+},
+{
+"id": 4,
+"sit": "Meeting people",
+"s": "请问，这个字怎么读？",
+"t": "請問，這個字怎麼讀？",
+"p": "Qǐngwèn, zhège zì zěnme dú?",
+"e": "Excuse me, how do you read this character?",
+"words": [
+75,
+196,
+207,
+218,
+219
+],
+"new": []
+},
+{
+"id": 5,
+"sit": "Meeting people",
+"s": "这儿有人吗？– 没有，请坐。",
+"t": "這兒有人嗎？– 沒有，請坐。",
+"p": "Zhèr yǒu rén ma? – Méiyǒu, qǐng zuò.",
+"e": "Is anyone sitting here? – No, please sit.",
+"words": [
+31,
+70,
+89,
+148,
+185,
+186,
+191
+],
+"new": []
+},
+{
+"id": 6,
+"sit": "Meeting people",
+"s": "我能坐这儿吗？",
+"t": "我能坐這兒嗎？",
+"p": "Wǒ néng zuò zhèr ma?",
+"e": "Can I sit here?",
+"words": [
+5,
+31,
+148,
+180,
+191
+],
+"new": []
+},
+{
+"id": 7,
+"sit": "Meeting people",
+"s": "他是我的同学，也是我的老师的儿子。",
+"t": "他是我的同學，也是我的老師的兒子。",
+"p": "Tā shì wǒ de tóngxué, yě shì wǒ lǎoshī de érzi.",
+"e": "He's my classmate, and also my teacher's son.",
+"words": [
+13,
+78,
+107,
+117,
+180,
+182,
+184,
+201
+],
+"new": []
+},
+{
+"id": 8,
+"sit": "Family",
+"s": "你家有几口人？– 我家有五口人。",
+"t": "你家有幾口人？– 我家有五口人。",
+"p": "Nǐ jiā yǒu jǐ kǒu rén? – Wǒ jiā yǒu wǔ kǒu rén.",
+"e": "How many people are in your family? – Five.",
+"words": [
+68,
+69,
+70,
+180,
+181,
+185,
+205,
+225
+],
+"new": []
+},
+{
+"id": 9,
+"sit": "Family",
+"s": "我有一个哥哥和一个妹妹。",
+"t": "我有一個哥哥和一個妹妹。",
+"p": "Wǒ yǒu yí ge gēge hé yí ge mèimei.",
+"e": "I have an older brother and a younger sister.",
+"words": [
+71,
+74,
+180,
+185,
+200,
+203,
+221
+],
+"new": []
+},
+{
+"id": 10,
+"sit": "Family",
+"s": "我姐姐有两个孩子：一个儿子和一个女儿。",
+"t": "我姐姐有兩個孩子：一個兒子和一個女兒。",
+"p": "Wǒ jiějie yǒu liǎng ge háizi: yí ge érzi hé yí ge nǚ'ér.",
+"e": "My older sister has two kids: a son and a daughter.",
+"words": [
+45,
+73,
+107,
+108,
+180,
+185,
+200,
+203,
+204,
+221
+],
+"new": []
+},
+{
+"id": 11,
+"sit": "Family",
+"s": "我爷爷奶奶住在中国，我外公外婆住在意大利。",
+"t": "我爺爺奶奶住在中國，我外公外婆住在義大利。",
+"p": "Wǒ yéye nǎinai zhù zài Zhōngguó, wǒ wàigōng wàipó zhù zài Yìdàlì.",
+"e": "My dad's parents live in China; my mom's parents live in Italy.",
+"words": [
+20,
+24,
+38,
+39,
+40,
+41,
+180
+],
+"new": [
+{
+"s": "住",
+"t": "住",
+"p": "zhu4",
+"e": "to live; to dwell; to stay; to reside; to stop; (suffix indicating firmness,…"
+},
+{
+"s": "意大利",
+"t": "義大利",
+"p": "Yi4 da4 li4",
+"e": "Italy"
+}
+]
+},
+{
+"id": 12,
+"sit": "Family",
+"s": "我的祖父母身体都很好。",
+"t": "我的祖父母身體都很好。",
+"p": "Wǒ de zǔfùmǔ shēntǐ dōu hěn hǎo.",
+"e": "My grandparents are all in good health.",
+"words": [
+13,
+42,
+145,
+180,
+189,
+190,
+202
+],
+"new": []
+},
+{
+"id": 13,
+"sit": "Family",
+"s": "我弟弟今年六岁，他会开车吗？– 不会！",
+"t": "我弟弟今年六歲，他會開車嗎？– 不會！",
+"p": "Wǒ dìdi jīnnián liù suì, tā huì kāichē ma? – Bú huì!",
+"e": "My little brother is six this year. Can he drive? – No!",
+"words": [
+1,
+44,
+46,
+72,
+180,
+182,
+191,
+192,
+206,
+226
+],
+"new": []
+},
+{
+"id": 14,
+"sit": "Time and plans",
+"s": "现在几点？– 现在下午三点二十分。",
+"t": "現在幾點？– 現在下午三點二十分。",
+"p": "Xiànzài jǐ diǎn? – Xiànzài xiàwǔ sān diǎn èrshí fēn.",
+"e": "What time is it? – It's 3:20 pm.",
+"words": [
+9,
+10,
+11,
+58,
+205,
+222,
+223,
+230
+],
+"new": []
+},
+{
+"id": 15,
+"sit": "Time and plans",
+"s": "你今天下午有事吗？– 没有，我想出去逛逛。",
+"t": "你今天下午有事嗎？– 沒有，我想出去逛逛。",
+"p": "Nǐ jīntiān xiàwǔ yǒu shì ma? – Méiyǒu, wǒ xiǎng chūqù guàngguang.",
+"e": "Are you busy this afternoon? – No, I want to go out for a stroll.",
+"words": [
+6,
+55,
+58,
+86,
+87,
+88,
+180,
+181,
+186,
+191
+],
+"new": []
+},
+{
+"id": 16,
+"sit": "Time and plans",
+"s": "我们明天晚上去电影院看电影，怎么样？",
+"t": "我們明天晚上去電影院看電影，怎麼樣？",
+"p": "Wǒmen míngtiān wǎnshang qù diànyǐngyuàn kàn diànyǐng, zěnmeyàng?",
+"e": "How about we go to the cinema tomorrow evening?",
+"words": [
+12,
+15,
+59,
+103,
+104,
+105,
+183,
+187
+],
+"new": []
+},
+{
+"id": 17,
+"sit": "Time and plans",
+"s": "你什么时候去旅游？– 下个月。",
+"t": "你什麼時候去旅遊？– 下個月。",
+"p": "Nǐ shénme shíhou qù lǚyóu? – Xià ge yuè.",
+"e": "When are you going travelling? – Next month.",
+"words": [
+51,
+127,
+128,
+181,
+187
+],
+"new": []
+},
+{
+"id": 18,
+"sit": "Time and plans",
+"s": "去年我去了中国，明年我想再去。",
+"t": "去年我去了中國，明年我想再去。",
+"p": "Qùnián wǒ qù le Zhōngguó, míngnián wǒ xiǎng zài qù.",
+"e": "Last year I went to China; next year I want to go again.",
+"words": [
+6,
+24,
+28,
+47,
+48,
+180,
+187
+],
+"new": [
+{
+"s": "再",
+"t": "再",
+"p": "zai4",
+"e": "again; once more; re-; second; another; then (after sth, and not until then); no…"
+}
+]
+},
+{
+"id": 19,
+"sit": "Time and plans",
+"s": "这个星期我很忙，上个星期不忙。",
+"t": "這個星期我很忙，上個星期不忙。",
+"p": "Zhège xīngqī wǒ hěn máng, shàng ge xīngqī bù máng.",
+"e": "I'm busy this week; last week I wasn't.",
+"words": [
+52,
+53,
+167,
+180,
+189,
+192
+],
+"new": []
+},
+{
+"id": 20,
+"sit": "Time and plans",
+"s": "这个月我每天早上都学中文。",
+"t": "這個月我每天早上都學中文。",
+"p": "Zhège yuè wǒ měitiān zǎoshang dōu xué Zhōngwén.",
+"e": "This month I study Chinese every morning.",
+"words": [
+3,
+21,
+49,
+57,
+180,
+202
+],
+"new": [
+{
+"s": "每天",
+"t": "每天",
+"p": "mei3 tian1",
+"e": "every day; everyday"
+}
+]
+},
+{
+"id": 21,
+"sit": "Time and plans",
+"s": "等五分钟，我马上来。",
+"t": "等五分鐘，我馬上來。",
+"p": "Děng wǔ fēnzhōng, wǒ mǎshàng lái.",
+"e": "Wait five minutes, I'll be right there.",
+"words": [
+34,
+91,
+180,
+217,
+225
+],
+"new": [
+{
+"s": "马上",
+"t": "馬上",
+"p": "ma3 shang4",
+"e": "at once; right away; immediately; on horseback (i.e. by military force)"
+}
+]
+},
+{
+"id": 22,
+"sit": "Time and plans",
+"s": "昨天夜晚我看了电视。",
+"t": "昨天夜晚我看了電視。",
+"p": "Zuótiān yèwǎn wǒ kàn le diànshì.",
+"e": "Last night I watched TV.",
+"words": [
+28,
+56,
+60,
+102,
+105,
+180
+],
+"new": []
+},
+{
+"id": 23,
+"sit": "Time and plans",
+"s": "下个星期一是圣诞，圣诞快乐！",
+"t": "下個星期一是聖誕，聖誕快樂！",
+"p": "Xià ge xīngqī yī shì Shèngdàn, Shèngdàn kuàilè!",
+"e": "Next Monday is Christmas. Merry Christmas!",
+"words": [
+54,
+125,
+126,
+184,
+221
+],
+"new": []
+},
+{
+"id": 24,
+"sit": "Time and plans",
+"s": "今天是几月几日？",
+"t": "今天是幾月幾日？",
+"p": "Jīntiān shì jǐ yuè jǐ rì?",
+"e": "What's the date today?",
+"words": [
+55,
+82,
+184,
+205,
+210
+],
+"new": []
+},
+{
+"id": 25,
+"sit": "Food and shopping",
+"s": "你想喝什么？– 我想喝茶。",
+"t": "你想喝什麼？– 我想喝茶。",
+"p": "Nǐ xiǎng hē shénme? – Wǒ xiǎng hē chá.",
+"e": "What would you like to drink? – I'd like tea.",
+"words": [
+6,
+7,
+8,
+90,
+180,
+181
+],
+"new": []
+},
+{
+"id": 26,
+"sit": "Food and shopping",
+"s": "请问，这个蛋糕多少钱？",
+"t": "請問，這個蛋糕多少錢？",
+"p": "Qǐngwèn, zhège dàngāo duōshao qián?",
+"e": "Excuse me, how much is this cake?",
+"words": [
+85,
+92,
+93,
+196,
+219
+],
+"new": []
+},
+{
+"id": 27,
+"sit": "Food and shopping",
+"s": "我在超市买了苹果和蛋糕。",
+"t": "我在超市買了蘋果和蛋糕。",
+"p": "Wǒ zài chāoshì mǎi le píngguǒ hé dàngāo.",
+"e": "I bought apples and a cake at the supermarket.",
+"words": [
+20,
+27,
+28,
+84,
+85,
+110,
+180,
+200
+],
+"new": []
+},
+{
+"id": 28,
+"sit": "Food and shopping",
+"s": "我们去吃火锅吧！– 好啊，那个饭店的菜很不错。",
+"t": "我們去吃火鍋吧！– 好啊，那個飯店的菜很不錯。",
+"p": "Wǒmen qù chī huǒguō ba! – Hǎo a, nàge fàndiàn de cài hěn búcuò.",
+"e": "Let's go eat hot pot! – Sure, that restaurant's food is really good.",
+"words": [
+13,
+25,
+35,
+81,
+109,
+183,
+187,
+188,
+189,
+190,
+220
+],
+"new": [
+{
+"s": "吧",
+"t": "吧",
+"p": "ba1",
+"e": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe…"
+},
+{
+"s": "啊",
+"t": "啊",
+"p": "a1",
+"e": "interjection of surprise; Ah!; Oh!"
+}
+]
+},
+{
+"id": 29,
+"sit": "Food and shopping",
+"s": "市场的水果比商店的便宜。",
+"t": "市場的水果比商店的便宜。",
+"p": "Shìchǎng de shuǐguǒ bǐ shāngdiàn de piányi.",
+"e": "Fruit at the market is cheaper than at the shop.",
+"words": [
+13,
+83,
+111,
+112
+],
+"new": [
+{
+"s": "比",
+"t": "比",
+"p": "Bi3",
+"e": "Belgium; Belgian"
+},
+{
+"s": "便宜",
+"t": "便宜",
+"p": "bian4 yi2",
+"e": "convenient"
+}
+]
+},
+{
+"id": 30,
+"sit": "Food and shopping",
+"s": "她买了不少衣服，还买了一件新的。",
+"t": "她買了不少衣服，還買了一件新的。",
+"p": "Tā mǎi le bù shǎo yīfu, hái mǎi le yí jiàn xīn de.",
+"e": "She bought quite a lot of clothes, including a new one.",
+"words": [
+13,
+19,
+27,
+28,
+29,
+30,
+124,
+146,
+221
+],
+"new": [
+{
+"s": "还",
+"t": "還",
+"p": "hai2",
+"e": "still; still in progress; still more; yet; even more; in addition; fairly; passably…"
+}
+]
+},
+{
+"id": 31,
+"sit": "Food and shopping",
+"s": "我想买一台新电脑，你觉得怎么样？",
+"t": "我想買一臺新電腦，你覺得怎麼樣？",
+"p": "Wǒ xiǎng mǎi yì tái xīn diànnǎo, nǐ juéde zěnmeyàng?",
+"e": "I want to buy a new computer. What do you think?",
+"words": [
+6,
+15,
+27,
+101,
+114,
+124,
+130,
+180,
+181,
+221
+],
+"new": []
+},
+{
+"id": 32,
+"sit": "Food and shopping",
+"s": "我的手机呢？– 在桌子上，杯子后面。",
+"t": "我的手機呢？– 在桌子上，杯子後面。",
+"p": "Wǒ de shǒujī ne? – Zài zhuōzi shang, bēizi hòumiàn.",
+"e": "Where's my phone? – On the table, behind the cup.",
+"words": [
+13,
+20,
+26,
+61,
+63,
+94,
+100,
+134,
+180
+],
+"new": []
+},
+{
+"id": 33,
+"sit": "Food and shopping",
+"s": "我找了很久，终于在椅子下找到了。",
+"t": "我找了很久，終於在椅子下找到了。",
+"p": "Wǒ zhǎo le hěn jiǔ, zhōngyú zài yǐzi xià zhǎodào le.",
+"e": "I looked for ages and finally found it under the chair.",
+"words": [
+20,
+28,
+62,
+64,
+115,
+116,
+180,
+189
+],
+"new": [
+{
+"s": "久",
+"t": "久",
+"p": "jiu3",
+"e": "(long) time; (long) duration of time"
+},
+{
+"s": "终于",
+"t": "終於",
+"p": "zhong1 yu2",
+"e": "at last; in the end; finally; eventually"
+}
+]
+},
+{
+"id": 34,
+"sit": "Food and shopping",
+"s": "电子产品商店在超市前面。",
+"t": "電子產品商店在超市前面。",
+"p": "Diànzǐ chǎnpǐn shāngdiàn zài chāoshì qiánmiàn.",
+"e": "The electronics store is in front of the supermarket.",
+"words": [
+20,
+110,
+132,
+136
+],
+"new": []
+},
+{
+"id": 35,
+"sit": "Travel and transport",
+"s": "你是怎么来的？– 我是坐火车来的。",
+"t": "你是怎麼來的？– 我是坐火車來的。",
+"p": "Nǐ shì zěnme lái de? – Wǒ shì zuò huǒchē lái de.",
+"e": "How did you get here? – I came by train.",
+"words": [
+13,
+31,
+33,
+34,
+180,
+181,
+184,
+218
+],
+"new": []
+},
+{
+"id": 36,
+"sit": "Travel and transport",
+"s": "我们坐出租车去吧，上车！",
+"t": "我們坐計程車去吧，上車！",
+"p": "Wǒmen zuò chūzūchē qù ba, shàng chē!",
+"e": "Let's take a taxi. Get in!",
+"words": [
+31,
+67,
+95,
+183,
+187
+],
+"new": [
+{
+"s": "吧",
+"t": "吧",
+"p": "ba1",
+"e": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe…"
+}
+]
+},
+{
+"id": 37,
+"sit": "Travel and transport",
+"s": "在机场可以租车吗？– 可以，那儿有很多车出租。",
+"t": "在機場可以租車嗎？– 可以，那兒有很多車出租。",
+"p": "Zài jīchǎng kěyǐ zūchē ma? – Kěyǐ, nàr yǒu hěn duō chē chūzū.",
+"e": "Can you rent a car at the airport? – Yes, there are lots of cars for rent.",
+"words": [
+4,
+20,
+96,
+97,
+98,
+162,
+185,
+189,
+191,
+194
+],
+"new": [
+{
+"s": "机场",
+"t": "機場",
+"p": "ji1 chang3",
+"e": "airport; airfield; (slang) service provider for Shadowsocks or similar software for…"
+}
+]
+},
+{
+"id": 38,
+"sit": "Travel and transport",
+"s": "我坐飞机去中国旅游。",
+"t": "我坐飛機去中國旅遊。",
+"p": "Wǒ zuò fēijī qù Zhōngguó lǚyóu.",
+"e": "I'm flying to China for a trip.",
+"words": [
+24,
+31,
+32,
+128,
+180,
+187
+],
+"new": []
+},
+{
+"id": 39,
+"sit": "Travel and transport",
+"s": "小心！前面有一辆车。",
+"t": "小心！前面有一輛車。",
+"p": "Xiǎoxīn! Qiánmiàn yǒu yí liàng chē.",
+"e": "Careful! There's a car in front.",
+"words": [
+43,
+96,
+113,
+132,
+185,
+221
+],
+"new": []
+},
+{
+"id": 40,
+"sit": "Travel and transport",
+"s": "下一站我们下车。",
+"t": "下一站我們下車。",
+"p": "Xià yí zhàn wǒmen xià chē.",
+"e": "We get off at the next stop.",
+"words": [
+62,
+67,
+183,
+221
+],
+"new": [
+{
+"s": "站",
+"t": "站",
+"p": "zhan4",
+"e": "station; to stand; to halt; to stop; branch of a company or organization; website"
+}
+]
+},
+{
+"id": 41,
+"sit": "Work",
+"s": "我爸爸是医生，我妈妈是建筑师。",
+"t": "我爸爸是醫生，我媽媽是建築師。",
+"p": "Wǒ bàba shì yīshēng, wǒ māma shì jiànzhùshī.",
+"e": "My dad is a doctor; my mom is an architect.",
+"words": [
+118,
+120,
+180,
+184,
+198,
+199
+],
+"new": []
+},
+{
+"id": 42,
+"sit": "Work",
+"s": "我们的主管对员工很好。",
+"t": "我們的主管對員工很好。",
+"p": "Wǒmen de zhǔguǎn duì yuángōng hěn hǎo.",
+"e": "Our manager treats the employees well.",
+"words": [
+13,
+121,
+122,
+183,
+189,
+190
+],
+"new": [
+{
+"s": "对",
+"t": "對",
+"p": "dui4",
+"e": "right; correct; towards; at; for; concerning; regarding; to treat (sb a certain way);…"
+}
+]
+},
+{
+"id": 43,
+"sit": "Work",
+"s": "他失业了，因为他的公司没有钱了。",
+"t": "他失業了，因為他的公司沒有錢了。",
+"p": "Tā shīyè le, yīnwèi tā de gōngsī méiyǒu qián le.",
+"e": "He lost his job because his company ran out of money.",
+"words": [
+13,
+28,
+93,
+123,
+138,
+182,
+186
+],
+"new": [
+{
+"s": "公司",
+"t": "公司",
+"p": "gong1 si1",
+"e": "company; firm; corporation; CL:家[jia1]"
+}
+]
+},
+{
+"id": 44,
+"sit": "Work",
+"s": "你为什么学中文？– 因为我想去中国工作。",
+"t": "你為什麼學中文？– 因為我想去中國工作。",
+"p": "Nǐ wèishénme xué Zhōngwén? – Yīnwèi wǒ xiǎng qù Zhōngguó gōngzuò.",
+"e": "Why do you study Chinese? – Because I want to work in China.",
+"words": [
+0,
+3,
+6,
+21,
+24,
+137,
+138,
+180,
+181,
+187
+],
+"new": []
+},
+{
+"id": 45,
+"sit": "Work",
+"s": "你有主管的电话吗？",
+"t": "你有主管的電話嗎？",
+"p": "Nǐ yǒu zhǔguǎn de diànhuà ma?",
+"e": "Do you have the manager's phone number?",
+"words": [
+13,
+99,
+121,
+181,
+185,
+191
+],
+"new": []
+},
+{
+"id": 46,
+"sit": "Weather and health",
+"s": "明天的天气怎么样？– 很冷。",
+"t": "明天的天氣怎麼樣？– 很冷。",
+"p": "Míngtiān de tiānqì zěnmeyàng? – Hěn lěng.",
+"e": "What's the weather like tomorrow? – Very cold.",
+"words": [
+12,
+13,
+14,
+15,
+144,
+189
+],
+"new": []
+},
+{
+"id": 47,
+"sit": "Weather and health",
+"s": "今天太热了，我不想出去。",
+"t": "今天太熱了，我不想出去。",
+"p": "Jīntiān tài rè le, wǒ bù xiǎng chūqù.",
+"e": "It's too hot today, I don't want to go out.",
+"words": [
+6,
+28,
+55,
+87,
+143,
+147,
+180,
+192
+],
+"new": []
+},
+{
+"id": 48,
+"sit": "Weather and health",
+"s": "你身体怎么样？– 不太好，我的眼睛不舒服。",
+"t": "你身體怎麼樣？– 不太好，我的眼睛不舒服。",
+"p": "Nǐ shēntǐ zěnmeyàng? – Bú tài hǎo, wǒ de yǎnjing bù shūfu.",
+"e": "How are you feeling? – Not great, my eyes hurt.",
+"words": [
+13,
+15,
+129,
+145,
+147,
+180,
+181,
+190,
+192
+],
+"new": [
+{
+"s": "舒服",
+"t": "舒服",
+"p": "shu1 fu5",
+"e": "comfortable; feeling well"
+}
+]
+},
+{
+"id": 49,
+"sit": "Weather and health",
+"s": "我弟弟跑得快，我跑得不快。",
+"t": "我弟弟跑得快，我跑得不快。",
+"p": "Wǒ dìdi pǎo de kuài, wǒ pǎo de bú kuài.",
+"e": "My little brother runs fast; I don't.",
+"words": [
+72,
+142,
+180,
+192
+],
+"new": [
+{
+"s": "跑",
+"t": "跑",
+"p": "pao2",
+"e": "(of an animal) to paw (the ground)"
+},
+{
+"s": "得",
+"t": "得",
+"p": "de2",
+"e": "to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented;…"
+},
+{
+"s": "快",
+"t": "快",
+"p": "kuai4",
+"e": "rapid; quick; speed; rate; soon; almost; to make haste; clever; sharp (of knives or…"
+}
+]
+},
+{
+"id": 50,
+"sit": "Weather and health",
+"s": "冷的时候，多穿一件衣服。",
+"t": "冷的時候，多穿一件衣服。",
+"p": "Lěng de shíhou, duō chuān yí jiàn yīfu.",
+"e": "When it's cold, put on an extra layer.",
+"words": [
+30,
+135,
+144,
+146,
+162,
+215,
+221
+],
+"new": []
+},
+{
+"id": 51,
+"sit": "At school",
+"s": "几点上课？– 九点上课，十二点下课。",
+"t": "幾點上課？– 九點上課，十二點下課。",
+"p": "Jǐ diǎn shàngkè? – Jiǔ diǎn shàngkè, shí'èr diǎn xiàkè.",
+"e": "When does class start? – At 9, and it ends at 12.",
+"words": [
+10,
+65,
+66,
+205,
+222,
+229,
+230
+],
+"new": []
+},
+{
+"id": 52,
+"sit": "At school",
+"s": "老师在学校教我们写汉字。",
+"t": "老師在學校教我們寫漢字。",
+"p": "Lǎoshī zài xuéxiào jiāo wǒmen xiě Hànzì.",
+"e": "The teacher teaches us to write characters at school.",
+"words": [
+20,
+22,
+76,
+77,
+117,
+183
+],
+"new": [
+{
+"s": "教",
+"t": "教",
+"p": "jiao1",
+"e": "to teach"
+}
+]
+},
+{
+"id": 53,
+"sit": "At school",
+"s": "这本书是我的，那本书是我同学的。",
+"t": "這本書是我的，那本書是我同學的。",
+"p": "Zhè běn shū shì wǒ de, nà běn shū shì wǒ tóngxué de.",
+"e": "This book is mine; that one is my classmate's.",
+"words": [
+13,
+16,
+17,
+18,
+78,
+180,
+184,
+193
+],
+"new": []
+},
+{
+"id": 54,
+"sit": "At school",
+"s": "我在学做中国菜呢。",
+"t": "我在學做中國菜呢。",
+"p": "Wǒ zài xué zuò Zhōngguó cài ne.",
+"e": "I'm learning to cook Chinese food.",
+"words": [
+20,
+21,
+23,
+24,
+25,
+26,
+180
+],
+"new": []
+},
+{
+"id": 55,
+"sit": "At school",
+"s": "你看见我的书了吗？– 看到了，在你的椅子上。",
+"t": "你看見我的書了嗎？– 看到了，在你的椅子上。",
+"p": "Nǐ kànjiàn wǒ de shū le ma? – Kàndào le, zài nǐ de yǐzi shang.",
+"e": "Have you seen my book? – Yes, it's on your chair.",
+"words": [
+13,
+18,
+20,
+28,
+61,
+64,
+106,
+180,
+181,
+191
+],
+"new": []
+},
+{
+"id": 56,
+"sit": "At school",
+"s": "我想你了！明天见。",
+"t": "我想你了！明天見。",
+"p": "Wǒ xiǎng nǐ le! Míngtiān jiàn.",
+"e": "I missed you! See you tomorrow.",
+"words": [
+6,
+12,
+28,
+141,
+180,
+181
+],
+"new": []
+},
+{
+"id": 57,
+"sit": "Around town",
+"s": "杯子里有咖啡，你想喝吗？",
+"t": "杯子裡有咖啡，你想喝嗎？",
+"p": "Bēizi li yǒu kāfēi, nǐ xiǎng hē ma?",
+"e": "There's coffee in the cup, want some?",
+"words": [
+6,
+7,
+94,
+140,
+181,
+185,
+191,
+208
+],
+"new": []
+},
+{
+"id": 58,
+"sit": "Around town",
+"s": "你家里有几只狗？– 一只。",
+"t": "你家裡有幾隻狗？– 一隻。",
+"p": "Nǐ jiā li yǒu jǐ zhī gǒu? – Yì zhī.",
+"e": "How many dogs do you have at home? – One.",
+"words": [
+69,
+139,
+140,
+181,
+185,
+205,
+209,
+221
+],
+"new": []
+},
+{
+"id": 59,
+"sit": "Around town",
+"s": "新年快乐！今年你想做什么？",
+"t": "新年快樂！今年你想做什麼？",
+"p": "Xīnnián kuàilè! Jīnnián nǐ xiǎng zuò shénme?",
+"e": "Happy New Year! What do you want to do this year?",
+"words": [
+6,
+23,
+46,
+90,
+124,
+126,
+181,
+212
+],
+"new": []
+},
+{
+"id": 60,
+"sit": "Around town",
+"s": "我们可以在饭店后面见。",
+"t": "我們可以在飯店後面見。",
+"p": "Wǒmen kěyǐ zài fàndiàn hòumiàn jiàn.",
+"e": "We can meet behind the restaurant.",
+"words": [
+4,
+20,
+109,
+134,
+141,
+183
+],
+"new": []
+},
+{
+"id": 61,
+"sit": "Around town",
+"s": "钱在桌子上，书在桌子下。",
+"t": "錢在桌子上，書在桌子下。",
+"p": "Qián zài zhuōzi shang, shū zài zhuōzi xià.",
+"e": "The money is on the table; the book is under the table.",
+"words": [
+18,
+20,
+61,
+62,
+63,
+93
+],
+"new": []
+},
+{
+"id": 62,
+"sit": "Around town",
+"s": "下课后，我们去喝咖啡。",
+"t": "下課後，我們去喝咖啡。",
+"p": "Xiàkè hòu, wǒmen qù hē kāfēi.",
+"e": "After class, we're going for coffee.",
+"words": [
+7,
+66,
+133,
+183,
+187,
+208
+],
+"new": []
+},
+{
+"id": 63,
+"sit": "Family",
+"s": "你女儿几岁了？– 四岁。",
+"t": "你女兒幾歲了？– 四歲。",
+"p": "Nǐ nǚ'ér jǐ suì le? – Sì suì.",
+"e": "How old is your daughter? – Four.",
+"words": [
+28,
+80,
+108,
+181,
+206,
+224
+],
+"new": []
+},
+{
+"id": 64,
+"sit": "Time and plans",
+"s": "上个月我买了一辆车。",
+"t": "上個月我買了一輛車。",
+"p": "Shàng ge yuè wǒ mǎi le yí liàng chē.",
+"e": "Last month I bought a car.",
+"words": [
+27,
+28,
+50,
+96,
+113,
+180,
+221
+],
+"new": []
+},
+{
+"id": 65,
+"sit": "Around town",
+"s": "前天我在电影院前看到了我的老师。",
+"t": "前天我在電影院前看到了我的老師。",
+"p": "Qiántiān wǒ zài diànyǐngyuàn qián kàndào le wǒ de lǎoshī.",
+"e": "The day before yesterday I saw my teacher in front of the cinema.",
+"words": [
+13,
+20,
+28,
+104,
+106,
+117,
+131,
+180,
+197
+],
+"new": []
+},
+{
+"id": 66,
+"sit": "Weather and health",
+"s": "今天天气很好啊！不冷不热。",
+"t": "今天天氣很好啊！不冷不熱。",
+"p": "Jīntiān tiānqì hěn hǎo a! Bù lěng bú rè.",
+"e": "The weather is great today! Not cold, not hot.",
+"words": [
+14,
+55,
+143,
+144,
+189,
+190,
+192
+],
+"new": [
+{
+"s": "啊",
+"t": "啊",
+"p": "a1",
+"e": "interjection of surprise; Ah!; Oh!"
+}
+]
+},
+{
+"id": 67,
+"sit": "Weather and health",
+"s": "你的身体怎么样？",
+"t": "你的身體怎麼樣？",
+"p": "Nǐ de shēntǐ zěnmeyàng?",
+"e": "How's your health?",
+"words": [
+13,
+15,
+145,
+181
+],
+"new": []
+},
+{
+"id": 68,
+"sit": "Meeting people",
+"s": "这儿有人吗？– 没人，请坐。",
+"t": "這兒有人嗎？– 沒人，請坐。",
+"p": "Zhèr yǒu rén ma? – Méi rén, qǐng zuò.",
+"e": "Is anyone sitting here? – No one, have a seat.",
+"words": [
+31,
+70,
+89,
+148,
+185,
+191,
+232
+],
+"new": []
+},
+{
+"id": 69,
+"sit": "Meeting people",
+"s": "奶奶，您请坐。",
+"t": "奶奶，您請坐。",
+"p": "Nǎinai, nín qǐng zuò.",
+"e": "Grandma, please have a seat.",
+"words": [
+31,
+40,
+89,
+149
+],
+"new": []
+},
+{
+"id": 70,
+"sit": "Time and plans",
+"s": "我能看电视吗？",
+"t": "我能看電視嗎？",
+"p": "Wǒ néng kàn diànshì ma?",
+"e": "Can I watch TV?",
+"words": [
+5,
+102,
+105,
+180,
+191
+],
+"new": []
+},
+{
+"id": 71,
+"sit": "Food and shopping",
+"s": "我在商店，我想买一个杯子。",
+"t": "我在商店，我想買一個杯子。",
+"p": "Wǒ zài shāngdiàn, wǒ xiǎng mǎi yí ge bēizi.",
+"e": "I'm at the shop; I'd like to buy a cup.",
+"words": [
+6,
+20,
+27,
+94,
+112,
+180,
+203,
+221
+],
+"new": []
+},
+{
+"id": 72,
+"sit": "Food and shopping",
+"s": "你要喝一点儿水吗？– 好，谢谢。",
+"t": "你要喝一點兒水嗎？– 好，謝謝。",
+"p": "Nǐ yào hē yìdiǎnr shuǐ ma? – Hǎo, xièxie.",
+"e": "Would you like some water? – Yes, thanks.",
+"words": [
+7,
+164,
+168,
+169,
+181,
+190,
+191,
+233
+],
+"new": []
+},
+{
+"id": 73,
+"sit": "Weather and health",
+"s": "下雪了！我们出去吧。",
+"t": "下雪了！我們出去吧。",
+"p": "Xià xuě le! Wǒmen chūqù ba.",
+"e": "It's snowing! Let's go out.",
+"words": [
+28,
+87,
+160,
+183
+],
+"new": [
+{
+"s": "吧",
+"t": "吧",
+"p": "ba1",
+"e": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe…"
+}
+]
+},
+{
+"id": 74,
+"sit": "Time and plans",
+"s": "下大雨的时候，我不想出去买东西。",
+"t": "下大雨的時候，我不想出去買東西。",
+"p": "Xià dàyǔ de shíhou, wǒ bù xiǎng chūqù mǎi dōngxi.",
+"e": "When it's pouring, I don't want to go out shopping.",
+"words": [
+6,
+27,
+62,
+87,
+135,
+158,
+161,
+180,
+192
+],
+"new": []
+},
+{
+"id": 75,
+"sit": "Family",
+"s": "我的猫很漂亮，它喜欢睡觉。",
+"t": "我的貓很漂亮，它喜歡睡覺。",
+"p": "Wǒ de māo hěn piàoliang, tā xǐhuan shuìjiào.",
+"e": "My cat is very pretty; it likes to sleep.",
+"words": [
+13,
+150,
+171,
+174,
+175,
+180,
+189,
+234
+],
+"new": []
+},
+{
+"id": 76,
+"sit": "At school",
+"s": "当我是大学生的时候，我每天晚上都读书。",
+"t": "當我是大學生的時候，我每天晚上都讀書。",
+"p": "Dāng wǒ shì dàxuéshēng de shíhou, wǒ měitiān wǎnshang dōu dú shū.",
+"e": "When I was a university student, I studied every evening.",
+"words": [
+59,
+135,
+155,
+179,
+180,
+184,
+202
+],
+"new": [
+{
+"s": "当",
+"t": "當",
+"p": "dang1",
+"e": "(onom.) dong; ding dong (bell)"
+},
+{
+"s": "生",
+"t": "生",
+"p": "sheng1",
+"e": "to be born; to give birth; life; to grow; raw; uncooked; student"
+},
+{
+"s": "每天",
+"t": "每天",
+"p": "mei3 tian1",
+"e": "every day; everyday"
+}
+]
+},
+{
+"id": 77,
+"sit": "Work",
+"s": "今天上午我有点儿忙，下午给你打电话。",
+"t": "今天上午我有點兒忙，下午給你打電話。",
+"p": "Jīntiān shàngwǔ wǒ yǒudiǎnr máng, xiàwǔ gěi nǐ dǎ diànhuà.",
+"e": "I'm a bit busy this morning; I'll call you in the afternoon.",
+"words": [
+55,
+58,
+166,
+167,
+176,
+177,
+178,
+180,
+181
+],
+"new": []
+},
+{
+"id": 78,
+"sit": "Food and shopping",
+"s": "我们晚上做饭还是吃披萨？",
+"t": "我們晚上做飯還是吃披薩？",
+"p": "Wǒmen wǎnshang zuò fàn háishi chī pīsà?",
+"e": "Shall we cook tonight or have pizza?",
+"words": [
+59,
+151,
+152,
+183,
+188
+],
+"new": [
+{
+"s": "还是",
+"t": "還是",
+"p": "hai2 shi5",
+"e": "still (as before); had better; unexpectedly; or"
+}
+]
+},
+{
+"id": 79,
+"sit": "Food and shopping",
+"s": "你家里有几个苹果？– 只有几个。",
+"t": "你家裡有幾個蘋果？– 只有幾個。",
+"p": "Nǐ jiā li yǒu jǐ ge píngguǒ? – Zhǐ yǒu jǐ ge.",
+"e": "How many apples are there at home? – Only a few.",
+"words": [
+69,
+84,
+139,
+140,
+165,
+181,
+185
+],
+"new": []
+},
+{
+"id": 80,
+"sit": "Food and shopping",
+"s": "我想吃米饭，我的猫也想吃。",
+"t": "我想吃米飯，我的貓也想吃。",
+"p": "Wǒ xiǎng chī mǐfàn, wǒ de māo yě xiǎng chī.",
+"e": "I want to eat rice, and my cat wants to eat too.",
+"words": [
+6,
+13,
+170,
+171,
+180,
+188,
+201
+],
+"new": []
+},
+{
+"id": 81,
+"sit": "Food and shopping",
+"s": "这个服装店的衣服很漂亮，可是太贵了。",
+"t": "這個服裝店的衣服很漂亮，可是太貴了。",
+"p": "Zhège fúzhuāngdiàn de yīfu hěn piàoliang, kěshì tài guì le.",
+"e": "This boutique's clothes are pretty, but too expensive.",
+"words": [
+13,
+28,
+30,
+147,
+172,
+175,
+189,
+219
+],
+"new": [
+{
+"s": "可是",
+"t": "可是",
+"p": "ke3 shi4",
+"e": "but; however; (used for emphasis) indeed"
+},
+{
+"s": "贵",
+"t": "貴",
+"p": "gui4",
+"e": "expensive; (bound form) highly valued; precious; (bound form) noble; of high rank;…"
+}
+]
+},
+{
+"id": 82,
+"sit": "Food and shopping",
+"s": "我想买一个新的智能手机。",
+"t": "我想買一個新的智慧手機。",
+"p": "Wǒ xiǎng mǎi yí ge xīn de zhìnéng shǒujī.",
+"e": "I want to buy a new smartphone.",
+"words": [
+6,
+13,
+27,
+124,
+173,
+180,
+203,
+221
+],
+"new": []
+},
+{
+"id": 83,
+"sit": "Weather and health",
+"s": "今天下小雨，明天会下暴雨。",
+"t": "今天下小雨，明天會下暴雨。",
+"p": "Jīntiān xià xiǎoyǔ, míngtiān huì xià bàoyǔ.",
+"e": "It's drizzling today; tomorrow there'll be a storm.",
+"words": [
+1,
+12,
+55,
+62,
+157,
+159
+],
+"new": []
+},
+{
+"id": 84,
+"sit": "Weather and health",
+"s": "下雨了，你有伞吗？",
+"t": "下雨了，你有傘嗎？",
+"p": "Xià yǔ le, nǐ yǒu sǎn ma?",
+"e": "It's raining, do you have an umbrella?",
+"words": [
+28,
+156,
+181,
+185,
+191
+],
+"new": [
+{
+"s": "伞",
+"t": "傘",
+"p": "san3",
+"e": "umbrella; parasol; CL:把[ba3]"
+}
+]
+},
+{
+"id": 85,
+"sit": "At school",
+"s": "我们班有很多学生，老师很少。",
+"t": "我們班有很多學生，老師很少。",
+"p": "Wǒmen bān yǒu hěn duō xuésheng, lǎoshī hěn shǎo.",
+"e": "Our class has lots of students and very few teachers.",
+"words": [
+117,
+154,
+162,
+163,
+183,
+185,
+189
+],
+"new": [
+{
+"s": "班",
+"t": "班",
+"p": "ban1",
+"e": "team; class; grade; (military) squad; work shift; CL:個|个[ge4]; classifier for groups…"
+}
+]
+}
+]
