@@ -61,3 +61,11 @@ dialog input,dialog select,dialog textarea{width:100%;font-size:16px;padding:8px
 .sub{font-size:.45em;color:var(--mute);line-height:1.1}.prompt+.sub{font-size:22px;margin-bottom:4px}.sent .sub,.ex .sub{font-size:15px}
 .hint-box{background:#fff6dd;color:#7a5a00;border-radius:10px;padding:8px 10px;margin-top:10px;font-size:15px;text-align:left}
 @media (prefers-color-scheme:dark){.hint-box{background:#3a3220;color:#f0d890}}
+nav button{font-size:11px}
+.write-card{text-align:center}
+.wprompt .wword{font-size:34px;letter-spacing:4px}.wprompt .py{color:var(--red);font-size:18px}.wprompt .en{color:var(--mute)}
+.blank{color:var(--red)}.later{color:var(--mute)}
+.wstep{margin:10px 0 6px}
+.wbox{position:relative;margin:0 auto;touch-action:none;background:var(--bg);border-radius:8px}
+.wbox svg{position:relative}
+.wbox .wgrid{position:absolute;inset:0;width:100%;height:100%;stroke:#c8282833;stroke-width:.4;stroke-dasharray:2 2;pointer-events:none}

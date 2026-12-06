@@ -7,3 +7,6 @@ A small phone app (PWA) for studying Chinese: vocabulary, a quiz with spaced rep
 - Progress and words added on the phone are stored in the browser (localStorage).
 
 Hosted with GitHub Pages. Open the page in the phone browser and choose "Add to Home screen".
+
+## Write tab
+Stroke-order practice uses [Hanzi Writer](https://hanziwriter.org) (MIT, `lib/`) with stroke data from `hanzi-writer-data` (Arphic Public License, `data/strokes/ARPHICPL.TXT`). After adding words, run `tools/strokes.py` to copy data for new characters.

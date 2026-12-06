@@ -139,6 +139,7 @@ function showTab(name) {
   if (name === 'rules') renderRules();
   if (name === 'add') { renderMine(); loadDict(); }
   if (name === 'quiz') renderQuizChrome();
+  if (name === 'write') renderWriteChrome();
   window.scrollTo(0, 0);
 }
 
@@ -273,11 +274,11 @@ function renderWords() {
     return `<div class="word" data-k="${esc(k)}"><div class="big zh">${esc(zh(w))}${zhSub(w)}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>
       <div class="dots" title="How well you know it">${'<b>●</b>'.repeat(b)}${'●'.repeat(5 - b)}</div></div>
       ${openWord === k ? `<div class="detail">${zhOther(w) !== zh(w) ? `<span class="zh">${esc(zhOther(w))}</span> · ` : ''}${w.type ? `<span class="tag">${esc(w.type)}</span>` : ''}${w.topic ? `<span class="tag">${esc(w.topic)}</span>` : ''}<span class="tag">${lecLabel(w.lec)}</span> ${spk(zh(w))}
-        ${w.hint ? `<div class="hint-box">💡 ${esc(w.hint)}</div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}</div>` : ''}`;
+        ${w.hint ? `<div class="hint-box">💡 ${esc(w.hint)}</div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}<div class="row" style="justify-content:flex-start"><button class="btn ghost small" data-practise="${esc(k)}">✍️ Practise writing</button></div></div>` : ''}`;
   }).join('') || '<div class="empty">Nothing found. Try the Add tab.</div>';
 }
 $('#wordSearch').oninput = () => renderWords();
-$('#wordList').onclick = e => { const r = e.target.closest('.word'); if (!r) return; openWord = openWord === r.dataset.k ? null : r.dataset.k; renderWords(); };
+$('#wordList').onclick = e => { const pb = e.target.closest('[data-practise]'); if (pb) { const w = allWords().find(x => wkey(x) === pb.dataset.practise); if (w) practiseWriting(w); return; } const r = e.target.closest('.word'); if (!r) return; openWord = openWord === r.dataset.k ? null : r.dataset.k; renderWords(); };
 
 /* ---------- SENTENCES ---------- */
 let sit = 'all';

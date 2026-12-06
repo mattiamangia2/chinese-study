@@ -25,6 +25,13 @@
     <div class="stats" id="quizStats"></div>
   </section>
 
+  <!-- WRITE -->
+  <section id="tab-write" class="tab">
+    <div class="chips small" id="writeLectures"></div>
+    <div class="card write-card" id="writeCard"></div>
+    <div class="stats" id="writeStats"></div>
+  </section>
+
   <!-- WORDS -->
   <section id="tab-words" class="tab">
     <input id="wordSearch" class="search" type="search" placeholder="Search pinyin (no tones ok), English or 汉字" autocomplete="off">
@@ -62,6 +69,7 @@
 
 <nav>
   <button data-tab="quiz" class="active"><span>🎯</span>Quiz</button>
+  <button data-tab="write"><span>✍️</span>Write</button>
   <button data-tab="words"><span>📖</span>Words</button>
   <button data-tab="sentences"><span>💬</span>Sentences</button>
   <button data-tab="rules"><span>📐</span>Rules</button>
@@ -70,6 +78,8 @@
 
 <dialog id="dlg"><div id="dlgBody"></div></dialog>
 <div id="toast"></div>
+<script src="lib/hanzi-writer.min.js"></script>
 <script src="app.js"></script>
+<script src="write.js"></script>
 </body>
 </html>
