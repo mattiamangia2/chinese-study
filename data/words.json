@@ -4410,6 +4410,851 @@
 "id": 309
 },
 {
+"p": "xǐnglái",
+"e": "to wake up",
+"s": "醒来",
+"t": "醒來",
+"type": "v",
+"lec": 17,
+"topic": "activity",
+"ex": null,
+"fix": "",
+"id": 310
+},
+{
+"p": "yǒushíhou",
+"e": "sometimes",
+"s": "有时候",
+"t": "有時候",
+"type": "adv",
+"lec": 17,
+"topic": "timeframe",
+"ex": {
+"p": "Wǒ yǒushíhou xīngqīliù gōngzuò.",
+"e": "Sometimes I work on Saturdays.",
+"s": "我有时候星期六工作。",
+"t": "我有時候星期六工作。"
+},
+"fix": "your note had the English 'sometimes' with no pinyin: it's 有时候",
+"id": 311
+},
+{
+"p": "xīngqīliù",
+"e": "Saturday",
+"s": "星期六",
+"t": "星期六",
+"type": "n",
+"lec": 17,
+"topic": "timeframe",
+"ex": {
+"p": "Wǒ bú shì měi ge xīngqīliù dōu gōngzuò.",
+"e": "I don't work every Saturday.",
+"s": "我不是每个星期六都工作。",
+"t": "我不是每個星期六都工作。"
+},
+"fix": "",
+"id": 312
+},
+{
+"p": "xīngqīyī",
+"e": "Monday",
+"s": "星期一",
+"t": "星期一",
+"type": "n",
+"lec": 17,
+"topic": "timeframe",
+"ex": {
+"p": "Xīngqīyī dào xīngqīsì wǒ hěn máng.",
+"e": "From Monday to Thursday I'm busy.",
+"s": "星期一到星期四我很忙。",
+"t": "星期一到星期四我很忙。"
+},
+"fix": "",
+"id": 313
+},
+{
+"p": "nǐmen",
+"e": "you (plural)",
+"s": "你们",
+"t": "你們",
+"type": "pronoun",
+"lec": 17,
+"topic": "rules",
+"ex": {
+"p": "Nǐmen shì bu shì hěn xǐhuan lǚyóu?",
+"e": "You two really like travelling, don't you?",
+"s": "你们是不是很喜欢旅游？",
+"t": "你們是不是很喜歡旅遊？"
+},
+"fix": "",
+"id": 314
+},
+{
+"p": "qíngtiān",
+"e": "sunny day",
+"s": "晴天",
+"t": "晴天",
+"type": "n",
+"lec": 17,
+"topic": "weather",
+"ex": null,
+"fix": "",
+"id": 315
+},
+{
+"p": "yīntiān",
+"e": "cloudy day",
+"s": "阴天",
+"t": "陰天",
+"type": "n",
+"lec": 17,
+"topic": "weather",
+"ex": null,
+"fix": "",
+"id": 316
+},
+{
+"p": "wèn",
+"e": "to ask",
+"s": "问",
+"t": "問",
+"type": "v",
+"lec": 17,
+"topic": "verbs",
+"ex": null,
+"fix": "",
+"id": 317
+},
+{
+"p": "dá",
+"e": "to answer",
+"s": "答",
+"t": "答",
+"type": "v",
+"lec": 17,
+"topic": "verbs",
+"ex": null,
+"fix": "",
+"id": 318
+},
+{
+"p": "tài hǎo le",
+"e": "great!",
+"s": "太好了",
+"t": "太好了",
+"type": "phrase",
+"lec": 17,
+"topic": "manners",
+"ex": null,
+"fix": "",
+"id": 319
+},
+{
+"p": "chūlái",
+"e": "to come out",
+"s": "出来",
+"t": "出來",
+"type": "v",
+"lec": 17,
+"topic": "position",
+"ex": null,
+"fix": "出去 = go out (away from speaker); 出来 = come out (towards speaker)",
+"id": 320
+},
+{
+"p": "jìnlái",
+"e": "to come in",
+"s": "进来",
+"t": "進來",
+"type": "v",
+"lec": 17,
+"topic": "position",
+"ex": {
+"p": "Qǐng jìnlái!",
+"e": "Please come in!",
+"s": "请进来！",
+"t": "請進來！"
+},
+"fix": "",
+"id": 321
+},
+{
+"p": "jìnqù",
+"e": "to go in",
+"s": "进去",
+"t": "進去",
+"type": "v",
+"lec": 17,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 322
+},
+{
+"p": "shàngqù",
+"e": "to go up",
+"s": "上去",
+"t": "上去",
+"type": "v",
+"lec": 17,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 323
+},
+{
+"p": "xiàlái",
+"e": "to come down",
+"s": "下来",
+"t": "下來",
+"type": "v",
+"lec": 17,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 324
+},
+{
+"p": "chūmén",
+"e": "to leave the house",
+"s": "出门",
+"t": "出門",
+"type": "v",
+"lec": 17,
+"topic": "activity",
+"ex": {
+"p": "Wǒ chūmén le.",
+"e": "I've left the house.",
+"s": "我出门了。",
+"t": "我出門了。"
+},
+"fix": "",
+"id": 325
+},
+{
+"p": "chūkǒu",
+"e": "exit",
+"s": "出口",
+"t": "出口",
+"type": "n",
+"lec": 17,
+"topic": "place",
+"ex": {
+"p": "Chūkǒu zài nǎr?",
+"e": "Where's the exit?",
+"s": "出口在哪儿？",
+"t": "出口在哪兒？"
+},
+"fix": "",
+"id": 326
+},
+{
+"p": "yīyuàn",
+"e": "hospital",
+"s": "医院",
+"t": "醫院",
+"type": "n",
+"lec": 17,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 327
+},
+{
+"p": "zhùyuàn",
+"e": "to be in hospital",
+"s": "住院",
+"t": "住院",
+"type": "v",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Nǐ zài yīyuàn zhù le jǐ tiān? – Sān tiān.",
+"e": "How many days were you in hospital? – Three.",
+"s": "你在医院住了几天？– 三天。",
+"t": "你在醫院住了幾天？– 三天。"
+},
+"fix": "",
+"id": 328
+},
+{
+"p": "chūyuàn",
+"e": "to leave hospital",
+"s": "出院",
+"t": "出院",
+"type": "v",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Tā míngtiān néng chūyuàn.",
+"e": "He can leave hospital tomorrow.",
+"s": "他明天能出院。",
+"t": "他明天能出院。"
+},
+"fix": "",
+"id": 329
+},
+{
+"p": "chī yào",
+"e": "to take medicine",
+"s": "吃药",
+"t": "吃藥",
+"type": "v",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Chī yào le ma? – Chī le.",
+"e": "Did you take your medicine? – Yes.",
+"s": "吃药了吗？– 吃了。",
+"t": "吃藥了嗎？– 吃了。"
+},
+"fix": "",
+"id": 330
+},
+{
+"p": "hǎo duō le",
+"e": "much better",
+"s": "好多了",
+"t": "好多了",
+"type": "phrase",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Wǒ juéde shēntǐ hǎo duō le.",
+"e": "I feel much better.",
+"s": "我觉得身体好多了。",
+"t": "我覺得身體好多了。"
+},
+"fix": "",
+"id": 331
+},
+{
+"p": "gāo",
+"e": "tall, high",
+"s": "高",
+"t": "高",
+"type": "adj",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Nǐ duō gāo? – Yì mǐ bā jǐ.",
+"e": "How tall are you? – 1.8-something metres.",
+"s": "你多高？– 一米八几。",
+"t": "你多高？– 一米八幾。"
+},
+"fix": "",
+"id": 332
+},
+{
+"p": "zhòng",
+"e": "heavy",
+"s": "重",
+"t": "重",
+"type": "adj",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Nǐ duō zhòng? – Qīshíwǔ gōngjīn.",
+"e": "How much do you weigh? – 75 kilos.",
+"s": "你多重？– 七十五公斤。",
+"t": "你多重？– 七十五公斤。"
+},
+"fix": "",
+"id": 333
+},
+{
+"p": "cháng",
+"e": "long",
+"s": "长",
+"t": "長",
+"type": "adj",
+"lec": 17,
+"topic": "quantity",
+"ex": {
+"p": "Nǐ xué Hànyǔ duō cháng shíjiān le?",
+"e": "How long have you been studying Chinese?",
+"s": "你学汉语多长时间了？",
+"t": "你學漢語多長時間了？"
+},
+"fix": "",
+"id": 334
+},
+{
+"p": "duō jiǔ",
+"e": "how long (time)",
+"s": "多久",
+"t": "多久",
+"type": "question",
+"lec": 17,
+"topic": "questions",
+"ex": null,
+"fix": "same as 多长时间, just shorter",
+"id": 335
+},
+{
+"p": "mǐ",
+"e": "metre",
+"s": "米",
+"t": "米",
+"type": "measure",
+"lec": 17,
+"topic": "quantity",
+"ex": null,
+"fix": "",
+"id": 336
+},
+{
+"p": "jīn",
+"e": "half a kilo (500 g)",
+"s": "斤",
+"t": "斤",
+"type": "measure",
+"lec": 17,
+"topic": "quantity",
+"ex": {
+"p": "Zhèxiē píngguǒ duō zhòng? – Yì jīn duō.",
+"e": "How heavy are these apples? – Just over a jin.",
+"s": "这些苹果多重？– 一斤多。",
+"t": "這些蘋果多重？– 一斤多。"
+},
+"fix": "",
+"id": 337
+},
+{
+"p": "tóuzī",
+"e": "investment; to invest",
+"s": "投资",
+"t": "投資",
+"type": "n",
+"lec": 17,
+"topic": "work",
+"ex": null,
+"fix": "",
+"id": 338
+},
+{
+"p": "lǎojiā",
+"e": "hometown",
+"s": "老家",
+"t": "老家",
+"type": "n",
+"lec": 17,
+"topic": "family",
+"ex": {
+"p": "Nǐ shì shénme shíhou huí lǎojiā de?",
+"e": "When did you go back to your hometown?",
+"s": "你是什么时候回老家的？",
+"t": "你是什麼時候回老家的？"
+},
+"fix": "",
+"id": 339
+},
+{
+"p": "zhīdào",
+"e": "to know",
+"s": "知道",
+"t": "知道",
+"type": "v",
+"lec": 17,
+"topic": "verbs",
+"ex": {
+"p": "Nǐ zěnme zhīdào zhème duō a?",
+"e": "How do you know so much?",
+"s": "你怎么知道这么多啊？",
+"t": "你怎麼知道這麼多啊？"
+},
+"fix": "",
+"id": 340
+},
+{
+"p": "zhème",
+"e": "so, this (much)",
+"s": "这么",
+"t": "這麼",
+"type": "adv",
+"lec": 17,
+"topic": "rules",
+"ex": {
+"p": "Tā zěnme zhème piàoliang a!",
+"e": "How is she so beautiful!",
+"s": "她怎么这么漂亮啊！",
+"t": "她怎麼這麼漂亮啊！"
+},
+"fix": "",
+"id": 341
+},
+{
+"p": "xiūxi yíxià",
+"e": "to take a short rest",
+"s": "休息一下",
+"t": "休息一下",
+"type": "phrase",
+"lec": 17,
+"topic": "activity",
+"ex": null,
+"fix": "一下 = a quick action; 一会儿 = a little while",
+"id": 342
+},
+{
+"p": "yíhuìr",
+"e": "a little while",
+"s": "一会儿",
+"t": "一會兒",
+"type": "n",
+"lec": 17,
+"topic": "timeframe",
+"ex": {
+"p": "Xiūxi yíhuìr ba.",
+"e": "Let's rest a while.",
+"s": "休息一会儿吧。",
+"t": "休息一會兒吧。"
+},
+"fix": "",
+"id": 343
+},
+{
+"p": "lèi",
+"e": "tired",
+"s": "累",
+"t": "累",
+"type": "adj",
+"lec": 17,
+"topic": "body",
+"ex": {
+"p": "Nà tā huì hěn lèi ba?",
+"e": "Then she must be tired, right?",
+"s": "那她会很累吧？",
+"t": "那她會很累吧？"
+},
+"fix": "",
+"id": 344
+},
+{
+"p": "qǐyè",
+"e": "company, enterprise",
+"s": "企业",
+"t": "企業",
+"type": "n",
+"lec": 17,
+"topic": "work",
+"ex": null,
+"fix": "",
+"id": 345
+},
+{
+"p": "wàiqǐ",
+"e": "foreign company",
+"s": "外企",
+"t": "外企",
+"type": "n",
+"lec": 17,
+"topic": "work",
+"ex": null,
+"fix": "",
+"id": 346
+},
+{
+"p": "yuányīn",
+"e": "reason",
+"s": "原因",
+"t": "原因",
+"type": "n",
+"lec": 17,
+"topic": "rules",
+"ex": null,
+"fix": "",
+"id": 347
+},
+{
+"p": "ér shì",
+"e": "but rather",
+"s": "而是",
+"t": "而是",
+"type": "conj",
+"lec": 17,
+"topic": "rules",
+"ex": {
+"p": "Wǒ de gōngzuò bú shì shēntǐ lèi, ér shì jīngshén lèi.",
+"e": "My job isn't physically tiring, but mentally tiring.",
+"s": "我的工作不是身体累，而是精神累。",
+"t": "我的工作不是身體累，而是精神累。"
+},
+"fix": "",
+"id": 348
+},
+{
+"p": "jīngshén",
+"e": "mind, spirit",
+"s": "精神",
+"t": "精神",
+"type": "n",
+"lec": 17,
+"topic": "body",
+"ex": null,
+"fix": "",
+"id": 349
+},
+{
+"p": "shōuyīnjī",
+"e": "radio",
+"s": "收音机",
+"t": "收音機",
+"type": "n",
+"lec": 17,
+"topic": "objects",
+"ex": null,
+"fix": "",
+"id": 350
+},
+{
+"p": "Xīnjiāpō",
+"e": "Singapore",
+"s": "新加坡",
+"t": "新加坡",
+"type": "n",
+"lec": 17,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 351
+},
+{
+"p": "Hǎoláiwù",
+"e": "Hollywood",
+"s": "好莱坞",
+"t": "好萊塢",
+"type": "n",
+"lec": 17,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 352
+},
+{
+"p": "diànshìjù",
+"e": "TV series",
+"s": "电视剧",
+"t": "電視劇",
+"type": "n",
+"lec": 17,
+"topic": "activity",
+"ex": null,
+"fix": "",
+"id": 353
+},
+{
+"p": "húluóbo",
+"e": "carrot",
+"s": "胡萝卜",
+"t": "胡蘿蔔",
+"type": "n",
+"lec": 17,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 354
+},
+{
+"p": "lǎo húli",
+"e": "old fox (a sly person)",
+"s": "老狐狸",
+"t": "老狐狸",
+"type": "n",
+"lec": 17,
+"topic": "people",
+"ex": null,
+"fix": "",
+"id": 355
+},
+{
+"p": "máo háizi",
+"e": "pet ('furry kid')",
+"s": "毛孩子",
+"t": "毛孩子",
+"type": "n",
+"lec": 17,
+"topic": "animals",
+"ex": null,
+"fix": "",
+"id": 356
+},
+{
+"p": "shénme de",
+"e": "and so on",
+"s": "什么的",
+"t": "什麼的",
+"type": "phrase",
+"lec": 17,
+"topic": "rules",
+"ex": {
+"p": "Wǒ mǎi le píngguǒ, xiāngjiāo shénme de.",
+"e": "I bought apples, bananas and so on.",
+"s": "我买了苹果、香蕉什么的。",
+"t": "我買了蘋果、香蕉什麼的。"
+},
+"fix": "",
+"id": 357
+},
+{
+"p": "guàibude",
+"e": "no wonder",
+"s": "怪不得",
+"t": "怪不得",
+"type": "adv",
+"lec": 17,
+"topic": "rules",
+"ex": null,
+"fix": "",
+"id": 358
+},
+{
+"p": "gūniang",
+"e": "girl, young woman",
+"s": "姑娘",
+"t": "姑娘",
+"type": "n",
+"lec": 17,
+"topic": "people",
+"ex": null,
+"fix": "",
+"id": 359
+},
+{
+"p": "hǎo zhe ne",
+"e": "doing great",
+"s": "好着呢",
+"t": "好著呢",
+"type": "phrase",
+"lec": 17,
+"topic": "manners",
+"ex": null,
+"fix": "I read 'hǎo zhe me': it's 好着呢",
+"id": 360
+},
+{
+"p": "yángròu",
+"e": "lamb, mutton",
+"s": "羊肉",
+"t": "羊肉",
+"type": "n",
+"lec": 17,
+"topic": "food",
+"ex": null,
+"fix": "your note says sheep: 羊肉 is the meat",
+"id": 361
+},
+{
+"p": "jīchǎng",
+"e": "airport",
+"s": "机场",
+"t": "機場",
+"type": "n",
+"lec": 17,
+"topic": "travel",
+"ex": null,
+"fix": "",
+"id": 362
+},
+{
+"p": "ná",
+"e": "to take, to hold",
+"s": "拿",
+"t": "拿",
+"type": "v",
+"lec": 17,
+"topic": "verbs",
+"ex": null,
+"fix": "",
+"id": 363
+},
+{
+"p": "zuǒbian",
+"e": "left (side)",
+"s": "左边",
+"t": "左邊",
+"type": "position",
+"lec": 17,
+"topic": "position",
+"ex": {
+"p": "Chūkǒu zài zuǒbian.",
+"e": "The exit is on the left.",
+"s": "出口在左边。",
+"t": "出口在左邊。"
+},
+"fix": "",
+"id": 364
+},
+{
+"p": "màn",
+"e": "slow",
+"s": "慢",
+"t": "慢",
+"type": "adj",
+"lec": 17,
+"topic": "rules",
+"ex": null,
+"fix": "",
+"id": 365
+},
+{
+"p": "xiàn",
+"e": "line, thread",
+"s": "线",
+"t": "線",
+"type": "n",
+"lec": 17,
+"topic": "objects",
+"ex": null,
+"fix": "",
+"id": 366
+},
+{
+"p": "sī",
+"e": "silk",
+"s": "丝",
+"t": "絲",
+"type": "n",
+"lec": 17,
+"topic": "objects",
+"ex": null,
+"fix": "",
+"id": 367
+},
+{
+"p": "shǒubiǎo",
+"e": "wristwatch",
+"s": "手表",
+"t": "手錶",
+"type": "n",
+"lec": 17,
+"topic": "objects",
+"ex": {
+"p": "yí kuài shǒubiǎo",
+"e": "a watch",
+"s": "一块手表",
+"t": "一塊手錶"
+},
+"fix": "块 is the measure word for watches",
+"id": 368
+},
+{
+"p": "kuài",
+"e": "piece, chunk (measure word)",
+"s": "块",
+"t": "塊",
+"type": "measure",
+"lec": 17,
+"topic": "quantity",
+"ex": {
+"p": "yí kuài dàngāo",
+"e": "a slice of cake",
+"s": "一块蛋糕",
+"t": "一塊蛋糕"
+},
+"fix": "",
+"id": 369
+},
+{
 "p": "wǒ",
 "e": "I, me",
 "s": "我",
@@ -4419,7 +5264,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 310
+"id": 370
 },
 {
 "p": "nǐ",
@@ -4431,7 +5276,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 311
+"id": 371
 },
 {
 "p": "tā",
@@ -4443,7 +5288,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 312
+"id": 372
 },
 {
 "p": "wǒmen",
@@ -4455,7 +5300,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 313
+"id": 373
 },
 {
 "p": "shì",
@@ -4467,7 +5312,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 314
+"id": 374
 },
 {
 "p": "yǒu",
@@ -4479,7 +5324,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 315
+"id": 375
 },
 {
 "p": "méiyǒu",
@@ -4491,7 +5336,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 316
+"id": 376
 },
 {
 "p": "qù",
@@ -4503,7 +5348,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 317
+"id": 377
 },
 {
 "p": "chī",
@@ -4515,7 +5360,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 318
+"id": 378
 },
 {
 "p": "hěn",
@@ -4527,7 +5372,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 319
+"id": 379
 },
 {
 "p": "hǎo",
@@ -4539,7 +5384,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 320
+"id": 380
 },
 {
 "p": "ma",
@@ -4551,7 +5396,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 321
+"id": 381
 },
 {
 "p": "bù",
@@ -4563,7 +5408,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 322
+"id": 382
 },
 {
 "p": "nà",
@@ -4575,7 +5420,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 323
+"id": 383
 },
 {
 "p": "nàr",
@@ -4587,7 +5432,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 324
+"id": 384
 },
 {
 "p": "nǎlǐ",
@@ -4599,7 +5444,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 325
+"id": 385
 },
 {
 "p": "qǐngwèn",
@@ -4611,7 +5456,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 326
+"id": 386
 },
 {
 "p": "tiān",
@@ -4623,7 +5468,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 327
+"id": 387
 },
 {
 "p": "bàba",
@@ -4635,7 +5480,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 328
+"id": 388
 },
 {
 "p": "māma",
@@ -4647,7 +5492,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 329
+"id": 389
 },
 {
 "p": "hé",
@@ -4659,7 +5504,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 330
+"id": 390
 },
 {
 "p": "yě",
@@ -4671,7 +5516,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 331
+"id": 391
 },
 {
 "p": "gè",
@@ -4683,7 +5528,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 332
+"id": 392
 },
 {
 "p": "liǎng",
@@ -4695,7 +5540,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 333
+"id": 393
 },
 {
 "p": "jǐ",
@@ -4707,7 +5552,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 334
+"id": 394
 },
 {
 "p": "suì",
@@ -4719,7 +5564,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 335
+"id": 395
 },
 {
 "p": "zì",
@@ -4731,7 +5576,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 336
+"id": 396
 },
 {
 "p": "kāfēi",
@@ -4743,7 +5588,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 337
+"id": 397
 },
 {
 "p": "gǒu",
@@ -4755,7 +5600,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 338
+"id": 398
 },
 {
 "p": "yuè",
@@ -4767,7 +5612,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 339
+"id": 399
 },
 {
 "p": "xīngqī",
@@ -4779,7 +5624,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 340
+"id": 400
 },
 {
 "p": "nián",
@@ -4791,19 +5636,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 341
-},
-{
-"p": "kuài",
-"e": "yuan (money, spoken); fast",
-"s": "块",
-"t": "塊",
-"type": "",
-"lec": 1,
-"topic": "basics",
-"ex": null,
-"fix": "added: basic word used in your examples",
-"id": 342
+"id": 401
 },
 {
 "p": "niúròu",
@@ -4815,7 +5648,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 343
+"id": 402
 },
 {
 "p": "chuān",
@@ -4827,7 +5660,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 344
+"id": 403
 },
 {
 "p": "tuō",
@@ -4839,7 +5672,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 345
+"id": 404
 },
 {
 "p": "děng",
@@ -4851,7 +5684,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 346
+"id": 405
 },
 {
 "p": "zěnme",
@@ -4863,7 +5696,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 347
+"id": 406
 },
 {
 "p": "zhège",
@@ -4875,7 +5708,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 348
+"id": 407
 },
 {
 "p": "nàge",
@@ -4887,7 +5720,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 349
+"id": 408
 },
 {
 "p": "yī",
@@ -4899,7 +5732,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 350
+"id": 409
 },
 {
 "p": "èr",
@@ -4911,7 +5744,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 351
+"id": 410
 },
 {
 "p": "sān",
@@ -4923,7 +5756,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 352
+"id": 411
 },
 {
 "p": "sì",
@@ -4935,7 +5768,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 353
+"id": 412
 },
 {
 "p": "wǔ",
@@ -4947,7 +5780,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 354
+"id": 413
 },
 {
 "p": "liù",
@@ -4959,7 +5792,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 355
+"id": 414
 },
 {
 "p": "qī",
@@ -4971,7 +5804,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 356
+"id": 415
 },
 {
 "p": "bā",
@@ -4983,7 +5816,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 357
+"id": 416
 },
 {
 "p": "jiǔ",
@@ -4995,7 +5828,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 358
+"id": 417
 },
 {
 "p": "shí",
@@ -5007,7 +5840,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 359
+"id": 418
 },
 {
 "p": "líng",
@@ -5019,7 +5852,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 360
+"id": 419
 },
 {
 "p": "méi",
@@ -5031,7 +5864,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 361
+"id": 420
 },
 {
 "p": "xièxie",
@@ -5043,7 +5876,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 362
+"id": 421
 },
 {
 "p": "tā",
@@ -5055,6 +5888,6 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 363
+"id": 422
 }
 ]
