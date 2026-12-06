@@ -2525,6 +2525,1891 @@
 "id": 179
 },
 {
+"p": "Shèngdàn jié",
+"e": "Christmas (holiday)",
+"s": "圣诞节",
+"t": "聖誕節",
+"type": "n",
+"lec": 8,
+"topic": "holidays",
+"ex": {
+"p": "Shèngdàn jié kuài dào le.",
+"e": "Christmas is almost here.",
+"s": "圣诞节快到了。",
+"t": "聖誕節快到了。"
+},
+"fix": "",
+"id": 180
+},
+{
+"p": "kuài … le",
+"e": "about to… (soon)",
+"s": "快…了",
+"t": "快…了",
+"type": "pattern",
+"lec": 8,
+"topic": "timeframe",
+"ex": {
+"p": "Shèngdàn jié kuài dào le.",
+"e": "Christmas is almost here.",
+"s": "圣诞节快到了。",
+"t": "聖誕節快到了。"
+},
+"fix": "",
+"id": 181
+},
+{
+"p": "dào",
+"e": "to arrive",
+"s": "到",
+"t": "到",
+"type": "v",
+"lec": 8,
+"topic": "verbs",
+"ex": null,
+"fix": "",
+"id": 182
+},
+{
+"p": "jìhuà",
+"e": "plan",
+"s": "计划",
+"t": "計劃",
+"type": "n",
+"lec": 8,
+"topic": "activity",
+"ex": {
+"p": "Nǐ yǒu shénme jìhuà ma?",
+"e": "Do you have any plans?",
+"s": "你有什么计划吗？",
+"t": "你有什麼計劃嗎？"
+},
+"fix": "",
+"id": 183
+},
+{
+"p": "kànwàng",
+"e": "to visit (someone)",
+"s": "看望",
+"t": "看望",
+"type": "v",
+"lec": 8,
+"topic": "family",
+"ex": {
+"p": "Jīntiān wǒ yào qù kànwàng wǒ de jiārén.",
+"e": "Today I'm going to visit my family.",
+"s": "今天我要去看望我的家人。",
+"t": "今天我要去看望我的家人。"
+},
+"fix": "",
+"id": 184
+},
+{
+"p": "jiārén",
+"e": "family members",
+"s": "家人",
+"t": "家人",
+"type": "n",
+"lec": 8,
+"topic": "family",
+"ex": null,
+"fix": "",
+"id": 185
+},
+{
+"p": "shǒuxiān",
+"e": "first (of all)",
+"s": "首先",
+"t": "首先",
+"type": "adv",
+"lec": 8,
+"topic": "timeframe",
+"ex": {
+"p": "Shǒuxiān chī fàn, ránhòu kàn diànyǐng, zuìhòu huí jiā.",
+"e": "First we eat, then watch a movie, and finally go home.",
+"s": "首先吃饭，然后看电影，最后回家。",
+"t": "首先吃飯，然後看電影，最後回家。"
+},
+"fix": "",
+"id": 186
+},
+{
+"p": "ránhòu",
+"e": "then, after that",
+"s": "然后",
+"t": "然後",
+"type": "adv",
+"lec": 8,
+"topic": "timeframe",
+"ex": null,
+"fix": "",
+"id": 187
+},
+{
+"p": "zuìhòu",
+"e": "finally, at last",
+"s": "最后",
+"t": "最後",
+"type": "adv",
+"lec": 8,
+"topic": "timeframe",
+"ex": null,
+"fix": "",
+"id": 188
+},
+{
+"p": "huí jiā",
+"e": "to go back home",
+"s": "回家",
+"t": "回家",
+"type": "v",
+"lec": 8,
+"topic": "activity",
+"ex": {
+"p": "Wǒ yí ge xiǎoshí hòu huí jiā.",
+"e": "I'll go home in an hour.",
+"s": "我一个小时后回家。",
+"t": "我一個小時後回家。"
+},
+"fix": "",
+"id": 189
+},
+{
+"p": "xiǎoshí",
+"e": "hour (duration)",
+"s": "小时",
+"t": "小時",
+"type": "n",
+"lec": 8,
+"topic": "timeframe",
+"ex": null,
+"fix": "",
+"id": 190
+},
+{
+"p": "yìqǐ",
+"e": "together",
+"s": "一起",
+"t": "一起",
+"type": "adv",
+"lec": 8,
+"topic": "activity",
+"ex": {
+"p": "Wǒ hé wǒ de péngyou yìqǐ tī zúqiú.",
+"e": "My friend and I play football together.",
+"s": "我和我的朋友一起踢足球。",
+"t": "我和我的朋友一起踢足球。"
+},
+"fix": "",
+"id": 191
+},
+{
+"p": "péngyou",
+"e": "friend",
+"s": "朋友",
+"t": "朋友",
+"type": "n",
+"lec": 8,
+"topic": "people",
+"ex": null,
+"fix": "péngyǒu → péngyou (neutral)",
+"id": 192
+},
+{
+"p": "nǚ péngyou",
+"e": "girlfriend",
+"s": "女朋友",
+"t": "女朋友",
+"type": "n",
+"lec": 8,
+"topic": "people",
+"ex": {
+"p": "Tā shì hé nǚ péngyou yìqǐ lái fàndiàn de.",
+"e": "He came to the restaurant with his girlfriend.",
+"s": "他是和女朋友一起来饭店的。",
+"t": "他是和女朋友一起來飯店的。"
+},
+"fix": "",
+"id": 193
+},
+{
+"p": "shàngxué",
+"e": "to go to school",
+"s": "上学",
+"t": "上學",
+"type": "v",
+"lec": 8,
+"topic": "learn",
+"ex": null,
+"fix": "",
+"id": 194
+},
+{
+"p": "duō chī diǎnr",
+"e": "eat more!",
+"s": "多吃点儿",
+"t": "多吃點兒",
+"type": "phrase",
+"lec": 8,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 195
+},
+{
+"p": "Hànyǔ",
+"e": "Chinese (language)",
+"s": "汉语",
+"t": "漢語",
+"type": "n",
+"lec": 8,
+"topic": "learn",
+"ex": {
+"p": "Wǒ de Hànyǔ yìbānbān.",
+"e": "My Chinese is so-so.",
+"s": "我的汉语一般般。",
+"t": "我的漢語一般般。"
+},
+"fix": "",
+"id": 196
+},
+{
+"p": "yìbānbān",
+"e": "so-so",
+"s": "一般般",
+"t": "一般般",
+"type": "adj",
+"lec": 8,
+"topic": "manners",
+"ex": null,
+"fix": "",
+"id": 197
+},
+{
+"p": "yìxiē",
+"e": "some, a few",
+"s": "一些",
+"t": "一些",
+"type": "quantity",
+"lec": 8,
+"topic": "quantity",
+"ex": {
+"p": "Wǒ yǒu yìxiē shū.",
+"e": "I have some books.",
+"s": "我有一些书。",
+"t": "我有一些書。"
+},
+"fix": "",
+"id": 198
+},
+{
+"p": "tīngjiàn",
+"e": "to hear",
+"s": "听见",
+"t": "聽見",
+"type": "v",
+"lec": 10,
+"topic": "verbs",
+"ex": {
+"p": "Nǐ tīngjiàn le ma?",
+"e": "Did you hear it?",
+"s": "你听见了吗？",
+"t": "你聽見了嗎？"
+},
+"fix": "like 看见: 见 shows the result (you actually heard/saw it)",
+"id": 199
+},
+{
+"p": "zuì",
+"e": "the most",
+"s": "最",
+"t": "最",
+"type": "adv",
+"lec": 9,
+"topic": "rules",
+"ex": {
+"p": "Jiǔ yuè qù Běijīng lǚyóu zuì hǎo.",
+"e": "September is the best time to visit Beijing.",
+"s": "九月去北京旅游最好。",
+"t": "九月去北京旅遊最好。"
+},
+"fix": "",
+"id": 200
+},
+{
+"p": "Běijīng",
+"e": "Beijing",
+"s": "北京",
+"t": "北京",
+"type": "n",
+"lec": 9,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 201
+},
+{
+"p": "Yìdàlì",
+"e": "Italy",
+"s": "意大利",
+"t": "義大利",
+"type": "n",
+"lec": 9,
+"topic": "place",
+"ex": {
+"p": "Wǔ yuè qù Yìdàlì lǚyóu zuì hǎo.",
+"e": "May is the best time to travel to Italy.",
+"s": "五月去意大利旅游最好。",
+"t": "五月去義大利旅遊最好。"
+},
+"fix": "",
+"id": 202
+},
+{
+"p": "shuì",
+"e": "to sleep",
+"s": "睡",
+"t": "睡",
+"type": "v",
+"lec": 9,
+"topic": "activity",
+"ex": null,
+"fix": "睡 = 目 (eye) + 垂 chuí (to droop): eyes drooping",
+"id": 203
+},
+{
+"p": "mī",
+"e": "to squint",
+"s": "眯",
+"t": "眯",
+"type": "v",
+"lec": 9,
+"topic": "body",
+"ex": null,
+"fix": "眯 = 目 (eye) + 米: squinting in strong light",
+"id": 204
+},
+{
+"p": "mù",
+"e": "eye (radical 目)",
+"s": "目",
+"t": "目",
+"type": "n",
+"lec": 9,
+"topic": "body",
+"ex": null,
+"fix": "看, 睡, 眯, 眼睛 all contain the eye 目",
+"id": 205
+},
+{
+"p": "Yīngguó",
+"e": "England, the UK",
+"s": "英国",
+"t": "英國",
+"type": "n",
+"lec": 10,
+"topic": "place",
+"ex": {
+"p": "Wǒ qù Yīngguó lǚyóu le.",
+"e": "I went to the UK on holiday.",
+"s": "我去英国旅游了。",
+"t": "我去英國旅遊了。"
+},
+"fix": "I read 'yīng guó': check it's England",
+"id": 206
+},
+{
+"p": "wán",
+"e": "to play (games, sport), have fun",
+"s": "玩",
+"t": "玩",
+"type": "v",
+"lec": 10,
+"topic": "activity",
+"ex": null,
+"fix": "",
+"id": 207
+},
+{
+"p": "hǎowán",
+"e": "fun, interesting",
+"s": "好玩",
+"t": "好玩",
+"type": "adj",
+"lec": 10,
+"topic": "activity",
+"ex": null,
+"fix": "your note: 'interesting'. 好玩 is fun; 'interesting' is 有意思 yǒu yìsi",
+"id": 208
+},
+{
+"p": "zuì hǎo",
+"e": "the best",
+"s": "最好",
+"t": "最好",
+"type": "adj",
+"lec": 10,
+"topic": "rules",
+"ex": {
+"p": "Wǒ juéde wǒ de nǚ péngyou zuì hǎo.",
+"e": "I think my girlfriend is the best.",
+"s": "我觉得我的女朋友最好。",
+"t": "我覺得我的女朋友最好。"
+},
+"fix": "",
+"id": 209
+},
+{
+"p": "yóuyǒng",
+"e": "to swim",
+"s": "游泳",
+"t": "游泳",
+"type": "v",
+"lec": 10,
+"topic": "sport",
+"ex": {
+"p": "Wǒ zuì xǐhuan yóuyǒng.",
+"e": "I like swimming most.",
+"s": "我最喜欢游泳。",
+"t": "我最喜歡游泳。"
+},
+"fix": "",
+"id": 210
+},
+{
+"p": "jiù",
+"e": "old (not new)",
+"s": "旧",
+"t": "舊",
+"type": "adj",
+"lec": 10,
+"topic": "objects",
+"ex": null,
+"fix": "",
+"id": 211
+},
+{
+"p": "lí",
+"e": "away from (distance)",
+"s": "离",
+"t": "離",
+"type": "prep",
+"lec": 11,
+"topic": "position",
+"ex": {
+"p": "Wǒ jiā lí xuéxiào hěn jìn.",
+"e": "My home is close to the school.",
+"s": "我家离学校很近。",
+"t": "我家離學校很近。"
+},
+"fix": "",
+"id": 212
+},
+{
+"p": "jìn",
+"e": "close, near",
+"s": "近",
+"t": "近",
+"type": "adj",
+"lec": 11,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 213
+},
+{
+"p": "yuǎn",
+"e": "far",
+"s": "远",
+"t": "遠",
+"type": "adj",
+"lec": 11,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 214
+},
+{
+"p": "tàng",
+"e": "hot (to touch: drink, plate)",
+"s": "烫",
+"t": "燙",
+"type": "adj",
+"lec": 11,
+"topic": "food",
+"ex": {
+"p": "Zhè bēi shuǐ tài tàng le.",
+"e": "This glass of water is too hot.",
+"s": "这杯水太烫了。",
+"t": "這杯水太燙了。"
+},
+"fix": "热 is for weather or how you feel",
+"id": 215
+},
+{
+"p": "dànshì",
+"e": "but",
+"s": "但是",
+"t": "但是",
+"type": "conj",
+"lec": 11,
+"topic": "rules",
+"ex": {
+"p": "Dànshì wàimiàn xià yǔ le.",
+"e": "But it's raining outside.",
+"s": "但是外面下雨了。",
+"t": "但是外面下雨了。"
+},
+"fix": "",
+"id": 216
+},
+{
+"p": "wàimiàn",
+"e": "outside",
+"s": "外面",
+"t": "外面",
+"type": "position",
+"lec": 11,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 217
+},
+{
+"p": "bú yào",
+"e": "don't want; don't!",
+"s": "不要",
+"t": "不要",
+"type": "v",
+"lec": 11,
+"topic": "verbs",
+"ex": null,
+"fix": "不想 is the softer, more polite 'I don't want'",
+"id": 218
+},
+{
+"p": "bēi",
+"e": "cup / glass of (measure word)",
+"s": "杯",
+"t": "杯",
+"type": "measure",
+"lec": 11,
+"topic": "quantity",
+"ex": {
+"p": "Zhè bēi shuǐ bù duō yě bù shǎo.",
+"e": "This glass of water is neither too much nor too little.",
+"s": "这杯水不多也不少。",
+"t": "這杯水不多也不少。"
+},
+"fix": "",
+"id": 219
+},
+{
+"p": "zài wǒ jiā",
+"e": "at my place",
+"s": "在我家",
+"t": "在我家",
+"type": "phrase",
+"lec": 12,
+"topic": "position",
+"ex": null,
+"fix": "",
+"id": 220
+},
+{
+"p": "bié",
+"e": "don't (do something)",
+"s": "别",
+"t": "別",
+"type": "adv",
+"lec": 12,
+"topic": "rules",
+"ex": {
+"p": "Bié shuō!",
+"e": "Don't say it!",
+"s": "别说！",
+"t": "別說！"
+},
+"fix": "",
+"id": 221
+},
+{
+"p": "yùndòng",
+"e": "sport, exercise",
+"s": "运动",
+"t": "運動",
+"type": "n",
+"lec": 12,
+"topic": "sport",
+"ex": {
+"p": "Nǐ zuì xǐhuan zuò shénme yùndòng?",
+"e": "What sport do you like best?",
+"s": "你最喜欢做什么运动？",
+"t": "你最喜歡做什麼運動？"
+},
+"fix": "",
+"id": 222
+},
+{
+"p": "tī zúqiú",
+"e": "to play football",
+"s": "踢足球",
+"t": "踢足球",
+"type": "v",
+"lec": 12,
+"topic": "sport",
+"ex": {
+"p": "Tāmen xiàwǔ yào qù tī zúqiú.",
+"e": "They're going to play football this afternoon.",
+"s": "他们下午要去踢足球。",
+"t": "他們下午要去踢足球。"
+},
+"fix": "踢 tī = to kick",
+"id": 223
+},
+{
+"p": "dǎ lánqiú",
+"e": "to play basketball",
+"s": "打篮球",
+"t": "打籃球",
+"type": "v",
+"lec": 12,
+"topic": "sport",
+"ex": null,
+"fix": "",
+"id": 224
+},
+{
+"p": "jiàoshì",
+"e": "classroom",
+"s": "教室",
+"t": "教室",
+"type": "n",
+"lec": 12,
+"topic": "learn",
+"ex": null,
+"fix": "",
+"id": 225
+},
+{
+"p": "tāmen",
+"e": "they",
+"s": "他们",
+"t": "他們",
+"type": "pronoun",
+"lec": 12,
+"topic": "rules",
+"ex": null,
+"fix": "",
+"id": 226
+},
+{
+"p": "jièshào",
+"e": "to introduce (a person)",
+"s": "介绍",
+"t": "介紹",
+"type": "v",
+"lec": 12,
+"topic": "verbs",
+"ex": {
+"p": "Wǒ gěi nǐ jièshào yíxià, zhè shì wǒ de péngyou.",
+"e": "Let me introduce you: this is my friend.",
+"s": "我给你介绍一下，这是我的朋友。",
+"t": "我給你介紹一下，這是我的朋友。"
+},
+"fix": "your note says 'recommend a person': 介绍 is really 'introduce'",
+"id": 227
+},
+{
+"p": "tuījiàn",
+"e": "to recommend (a thing, service)",
+"s": "推荐",
+"t": "推薦",
+"type": "v",
+"lec": 12,
+"topic": "verbs",
+"ex": {
+"p": "Fúwù búcuò, wǒ tuījiàn.",
+"e": "The service is good, I recommend it.",
+"s": "服务不错，我推荐。",
+"t": "服務不錯，我推薦。"
+},
+"fix": "",
+"id": 228
+},
+{
+"p": "fúwù",
+"e": "service",
+"s": "服务",
+"t": "服務",
+"type": "n",
+"lec": 12,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 229
+},
+{
+"p": "ba",
+"e": "particle: suggestion (let's…)",
+"s": "吧",
+"t": "吧",
+"type": "particle",
+"lec": 12,
+"topic": "rules",
+"ex": {
+"p": "Wǒmen zǒu ba!",
+"e": "Let's go!",
+"s": "我们走吧！",
+"t": "我們走吧！"
+},
+"fix": "吧 mostly makes a suggestion ('let's', 'OK?'), not just an exclamation",
+"id": 230
+},
+{
+"p": "duì … shuō",
+"e": "to say to (someone)",
+"s": "对…说",
+"t": "對…說",
+"type": "pattern",
+"lec": 13,
+"topic": "verbs",
+"ex": {
+"p": "Wǒ duì tā shuō: “Xièxie.”",
+"e": "I said to him: “Thanks.”",
+"s": "我对他说：“谢谢。”",
+"t": "我對他說：“謝謝。”"
+},
+"fix": "",
+"id": 231
+},
+{
+"p": "cì",
+"e": "time(s) (how often)",
+"s": "次",
+"t": "次",
+"type": "measure",
+"lec": 13,
+"topic": "quantity",
+"ex": {
+"p": "Wǒ qù guo Běijīng liǎng cì.",
+"e": "I've been to Beijing twice.",
+"s": "我去过北京两次。",
+"t": "我去過北京兩次。"
+},
+"fix": "twice is 两次 liǎng cì, not 二次",
+"id": 232
+},
+{
+"p": "gēn",
+"e": "and; with",
+"s": "跟",
+"t": "跟",
+"type": "conj",
+"lec": 13,
+"topic": "rules",
+"ex": {
+"p": "Wǒ gēn tā yìqǐ qù.",
+"e": "I'm going with him.",
+"s": "我跟他一起去。",
+"t": "我跟他一起去。"
+},
+"fix": "跟 and 和 both mean 'and/with'",
+"id": 233
+},
+{
+"p": "píng",
+"e": "bottle (measure word)",
+"s": "瓶",
+"t": "瓶",
+"type": "measure",
+"lec": 13,
+"topic": "quantity",
+"ex": {
+"p": "Tā xiǎng mǎi yì píng jiǔ gěi bàba.",
+"e": "He wants to buy a bottle of wine for his dad.",
+"s": "他想买一瓶酒给爸爸。",
+"t": "他想買一瓶酒給爸爸。"
+},
+"fix": "your note ends at 'gěi…': I added 'dad' as an example",
+"id": 234
+},
+{
+"p": "jiǔ",
+"e": "alcohol, wine",
+"s": "酒",
+"t": "酒",
+"type": "n",
+"lec": 13,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 235
+},
+{
+"p": "guǒzhī",
+"e": "fruit juice",
+"s": "果汁",
+"t": "果汁",
+"type": "n",
+"lec": 13,
+"topic": "drinks",
+"ex": {
+"p": "Nǐ zuì xǐhuan hē shénme? – Guǒzhī.",
+"e": "What do you like to drink most? – Juice.",
+"s": "你最喜欢喝什么？– 果汁。",
+"t": "你最喜歡喝什麼？– 果汁。"
+},
+"fix": "",
+"id": 236
+},
+{
+"p": "xīguā zhī",
+"e": "watermelon juice",
+"s": "西瓜汁",
+"t": "西瓜汁",
+"type": "n",
+"lec": 13,
+"topic": "drinks",
+"ex": null,
+"fix": "",
+"id": 237
+},
+{
+"p": "xīguā",
+"e": "watermelon",
+"s": "西瓜",
+"t": "西瓜",
+"type": "n",
+"lec": 13,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 238
+},
+{
+"p": "chéngzhī",
+"e": "orange juice",
+"s": "橙汁",
+"t": "橙汁",
+"type": "n",
+"lec": 13,
+"topic": "drinks",
+"ex": null,
+"fix": "",
+"id": 239
+},
+{
+"p": "cǎoméi",
+"e": "strawberry",
+"s": "草莓",
+"t": "草莓",
+"type": "n",
+"lec": 13,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 240
+},
+{
+"p": "cǎoméi zhī",
+"e": "strawberry juice",
+"s": "草莓汁",
+"t": "草莓汁",
+"type": "n",
+"lec": 13,
+"topic": "drinks",
+"ex": null,
+"fix": "",
+"id": 241
+},
+{
+"p": "lánméi",
+"e": "blueberry",
+"s": "蓝莓",
+"t": "藍莓",
+"type": "n",
+"lec": 13,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 242
+},
+{
+"p": "mángguǒ",
+"e": "mango",
+"s": "芒果",
+"t": "芒果",
+"type": "n",
+"lec": 13,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 243
+},
+{
+"p": "yēzi",
+"e": "coconut",
+"s": "椰子",
+"t": "椰子",
+"type": "n",
+"lec": 13,
+"topic": "food",
+"ex": null,
+"fix": "I read 'yē rou': 椰肉 yēròu is coconut flesh, coconut itself is 椰子 yēzi",
+"id": 244
+},
+{
+"p": "dàitì",
+"e": "to replace, to take the place of",
+"s": "代替",
+"t": "代替",
+"type": "v",
+"lec": 14,
+"topic": "verbs",
+"ex": {
+"p": "Wǒ dàitì tā qù.",
+"e": "I'll go in his place.",
+"s": "我代替他去。",
+"t": "我代替他去。"
+},
+"fix": "代替 is 'in place of someone/something', not a general 'instead of'",
+"id": 245
+},
+{
+"p": "tiào",
+"e": "to jump",
+"s": "跳",
+"t": "跳",
+"type": "v",
+"lec": 14,
+"topic": "sport",
+"ex": null,
+"fix": "",
+"id": 246
+},
+{
+"p": "tiàowǔ",
+"e": "to dance",
+"s": "跳舞",
+"t": "跳舞",
+"type": "v",
+"lec": 14,
+"topic": "activity",
+"ex": null,
+"fix": "",
+"id": 247
+},
+{
+"p": "cǎi",
+"e": "to step on",
+"s": "踩",
+"t": "踩",
+"type": "v",
+"lec": 14,
+"topic": "verbs",
+"ex": {
+"p": "Bié cǎi!",
+"e": "Don't step on it!",
+"s": "别踩！",
+"t": "別踩！"
+},
+"fix": "",
+"id": 248
+},
+{
+"p": "zhuōyǐ",
+"e": "tables and chairs",
+"s": "桌椅",
+"t": "桌椅",
+"type": "n",
+"lec": 14,
+"topic": "objects",
+"ex": null,
+"fix": "",
+"id": 249
+},
+{
+"p": "huài",
+"e": "broken; bad",
+"s": "坏",
+"t": "壞",
+"type": "adj",
+"lec": 14,
+"topic": "objects",
+"ex": {
+"p": "Jiù diànnǎo huài le.",
+"e": "The old computer broke.",
+"s": "旧电脑坏了。",
+"t": "舊電腦壞了。"
+},
+"fix": "坏了 = stops working (machines)",
+"id": 250
+},
+{
+"p": "pò",
+"e": "torn, broken (cloth, glass)",
+"s": "破",
+"t": "破",
+"type": "adj",
+"lec": 14,
+"topic": "objects",
+"ex": {
+"p": "Jiù yīfu pò le.",
+"e": "The old clothes are torn.",
+"s": "旧衣服破了。",
+"t": "舊衣服破了。"
+},
+"fix": "破了 = torn / cracked",
+"id": 251
+},
+{
+"p": "chǒngwù",
+"e": "pet",
+"s": "宠物",
+"t": "寵物",
+"type": "n",
+"lec": 14,
+"topic": "animals",
+"ex": {
+"p": "Nǐ yǒu chǒngwù ma?",
+"e": "Do you have a pet?",
+"s": "你有宠物吗？",
+"t": "你有寵物嗎？"
+},
+"fix": "",
+"id": 252
+},
+{
+"p": "huáng",
+"e": "yellow",
+"s": "黄",
+"t": "黃",
+"type": "adj",
+"lec": 14,
+"topic": "colours",
+"ex": null,
+"fix": "",
+"id": 253
+},
+{
+"p": "hóng",
+"e": "red",
+"s": "红",
+"t": "紅",
+"type": "adj",
+"lec": 14,
+"topic": "colours",
+"ex": {
+"p": "Zuótiān wǒ chuān le yí jiàn hóng T xù.",
+"e": "Yesterday I wore a red T-shirt.",
+"s": "昨天我穿了一件红T恤。",
+"t": "昨天我穿了一件紅T恤。"
+},
+"fix": "",
+"id": 254
+},
+{
+"p": "lán",
+"e": "blue",
+"s": "蓝",
+"t": "藍",
+"type": "adj",
+"lec": 14,
+"topic": "colours",
+"ex": null,
+"fix": "",
+"id": 255
+},
+{
+"p": "T xù",
+"e": "T-shirt",
+"s": "T恤",
+"t": "T恤",
+"type": "n",
+"lec": 14,
+"topic": "objects",
+"ex": null,
+"fix": "I read 'hóng xù': T-shirt is T恤 (T xù)",
+"id": 256
+},
+{
+"p": "bīnguǎn",
+"e": "hotel",
+"s": "宾馆",
+"t": "賓館",
+"type": "n",
+"lec": 14,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 257
+},
+{
+"p": "gōngsī",
+"e": "company",
+"s": "公司",
+"t": "公司",
+"type": "n",
+"lec": 14,
+"topic": "work",
+"ex": null,
+"fix": "",
+"id": 258
+},
+{
+"p": "Mǎdélǐ",
+"e": "Madrid",
+"s": "马德里",
+"t": "馬德里",
+"type": "n",
+"lec": 14,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 259
+},
+{
+"p": "cuò",
+"e": "wrong",
+"s": "错",
+"t": "錯",
+"type": "adj",
+"lec": 14,
+"topic": "rules",
+"ex": {
+"p": "Wǒ mǎi cuò le.",
+"e": "I bought the wrong thing.",
+"s": "我买错了。",
+"t": "我買錯了。"
+},
+"fix": "verb + 错 = do it wrong",
+"id": 260
+},
+{
+"p": "gōngjīn",
+"e": "kilogram",
+"s": "公斤",
+"t": "公斤",
+"type": "measure",
+"lec": 14,
+"topic": "quantity",
+"ex": {
+"p": "liǎng gōngjīn píngguǒ",
+"e": "two kilos of apples",
+"s": "两公斤苹果",
+"t": "兩公斤蘋果"
+},
+"fix": "",
+"id": 261
+},
+{
+"p": "xīwàng",
+"e": "to hope",
+"s": "希望",
+"t": "希望",
+"type": "v",
+"lec": 14,
+"topic": "verbs",
+"ex": {
+"p": "Wǒ xīwàng jīntiān néng mǎi dào píngguǒ.",
+"e": "I hope I can get apples today.",
+"s": "我希望今天能买到苹果。",
+"t": "我希望今天能買到蘋果。"
+},
+"fix": "",
+"id": 262
+},
+{
+"p": "bān",
+"e": "class (group of students)",
+"s": "班",
+"t": "班",
+"type": "n",
+"lec": 14,
+"topic": "learn",
+"ex": {
+"p": "Wǒmen bān yǒu jiǔshí duō ge xuésheng.",
+"e": "Our class has over 90 students.",
+"s": "我们班有九十多个学生。",
+"t": "我們班有九十多個學生。"
+},
+"fix": "",
+"id": 263
+},
+{
+"p": "hǎochī",
+"e": "tasty, delicious",
+"s": "好吃",
+"t": "好吃",
+"type": "adj",
+"lec": 14,
+"topic": "food",
+"ex": {
+"p": "Wǒ juéde zuì hǎochī de shì Zhōngguó cài.",
+"e": "I think Chinese food is the most delicious.",
+"s": "我觉得最好吃的是中国菜。",
+"t": "我覺得最好吃的是中國菜。"
+},
+"fix": "",
+"id": 264
+},
+{
+"p": "yīnggāi",
+"e": "should",
+"s": "应该",
+"t": "應該",
+"type": "v",
+"lec": 14,
+"topic": "verbs",
+"ex": {
+"p": "Nǐ yīnggāi duō yùndòng.",
+"e": "You should exercise more.",
+"s": "你应该多运动。",
+"t": "你應該多運動。"
+},
+"fix": "",
+"id": 265
+},
+{
+"p": "zhǔnbèi",
+"e": "to prepare, to get ready",
+"s": "准备",
+"t": "準備",
+"type": "v",
+"lec": 14,
+"topic": "verbs",
+"ex": {
+"p": "Wǒ zài zhǔnbèi wǎnfàn.",
+"e": "I'm making dinner.",
+"s": "我在准备晚饭。",
+"t": "我在準備晚飯。"
+},
+"fix": "",
+"id": 266
+},
+{
+"p": "dōu",
+"e": "all, both; (with 每) without exception",
+"s": "都",
+"t": "都",
+"type": "adv",
+"lec": 14,
+"topic": "rules",
+"ex": {
+"p": "Wǒ měi nián dōu qù Zhōngguó.",
+"e": "I go to China every year.",
+"s": "我每年都去中国。",
+"t": "我每年都去中國。"
+},
+"fix": "",
+"id": 267
+},
+{
+"p": "dì èr",
+"e": "second",
+"s": "第二",
+"t": "第二",
+"type": "number",
+"lec": 14,
+"topic": "quantity",
+"ex": null,
+"fix": "",
+"id": 268
+},
+{
+"p": "dì èr tiān",
+"e": "the next day",
+"s": "第二天",
+"t": "第二天",
+"type": "n",
+"lec": 14,
+"topic": "timeframe",
+"ex": null,
+"fix": "",
+"id": 269
+},
+{
+"p": "dì yī",
+"e": "first",
+"s": "第一",
+"t": "第一",
+"type": "number",
+"lec": 16,
+"topic": "quantity",
+"ex": {
+"p": "Zhè shì wǒ dì yī cì lái Zhōngguó.",
+"e": "This is my first time in China.",
+"s": "这是我第一次来中国。",
+"t": "這是我第一次來中國。"
+},
+"fix": "",
+"id": 270
+},
+{
+"p": "shíjiān",
+"e": "time",
+"s": "时间",
+"t": "時間",
+"type": "n",
+"lec": 15,
+"topic": "timeframe",
+"ex": {
+"p": "Wǒ méi shíjiān.",
+"e": "I don't have time.",
+"s": "我没时间。",
+"t": "我沒時間。"
+},
+"fix": "",
+"id": 271
+},
+{
+"p": "guo",
+"e": "(have) ever done (experience)",
+"s": "过",
+"t": "過",
+"type": "particle",
+"lec": 15,
+"topic": "rules",
+"ex": {
+"p": "Nǐ qù guo Shànghǎi ma?",
+"e": "Have you ever been to Shanghai?",
+"s": "你去过上海吗？",
+"t": "你去過上海嗎？"
+},
+"fix": "",
+"id": 272
+},
+{
+"p": "Shànghǎi",
+"e": "Shanghai",
+"s": "上海",
+"t": "上海",
+"type": "n",
+"lec": 15,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 273
+},
+{
+"p": "Bālí",
+"e": "Paris",
+"s": "巴黎",
+"t": "巴黎",
+"type": "n",
+"lec": 15,
+"topic": "place",
+"ex": null,
+"fix": "",
+"id": 274
+},
+{
+"p": "suǒyǐ",
+"e": "so, therefore",
+"s": "所以",
+"t": "所以",
+"type": "conj",
+"lec": 15,
+"topic": "rules",
+"ex": {
+"p": "Yīnwèi xià yǔ le, suǒyǐ wǒ bù chūqù.",
+"e": "Because it's raining, I'm not going out.",
+"s": "因为下雨了，所以我不出去。",
+"t": "因為下雨了，所以我不出去。"
+},
+"fix": "",
+"id": 275
+},
+{
+"p": "chàng gē",
+"e": "to sing",
+"s": "唱歌",
+"t": "唱歌",
+"type": "v",
+"lec": 15,
+"topic": "activity",
+"ex": null,
+"fix": "",
+"id": 276
+},
+{
+"p": "yún",
+"e": "cloud",
+"s": "云",
+"t": "雲",
+"type": "n",
+"lec": 15,
+"topic": "weather",
+"ex": null,
+"fix": "your note had 'panorama' for yún: 云 is cloud, a view is 风景 fēngjǐng",
+"id": 277
+},
+{
+"p": "qǐ de zǎo",
+"e": "to get up early",
+"s": "起得早",
+"t": "起得早",
+"type": "phrase",
+"lec": 15,
+"topic": "activity",
+"ex": null,
+"fix": "",
+"id": 278
+},
+{
+"p": "shàngbān",
+"e": "to go to work",
+"s": "上班",
+"t": "上班",
+"type": "v",
+"lec": 16,
+"topic": "work",
+"ex": {
+"p": "Jīntiān wǒ zài jiā shàngbān.",
+"e": "Today I'm working from home.",
+"s": "今天我在家上班。",
+"t": "今天我在家上班。"
+},
+"fix": "班 here is a work shift, not a class",
+"id": 279
+},
+{
+"p": "xiàbān",
+"e": "to finish work",
+"s": "下班",
+"t": "下班",
+"type": "v",
+"lec": 16,
+"topic": "work",
+"ex": null,
+"fix": "",
+"id": 280
+},
+{
+"p": "kāishǐ",
+"e": "to start",
+"s": "开始",
+"t": "開始",
+"type": "v",
+"lec": 16,
+"topic": "verbs",
+"ex": {
+"p": "Wǒ jiǔ diǎn kāishǐ gōngzuò.",
+"e": "I start work at 9.",
+"s": "我九点开始工作。",
+"t": "我九點開始工作。"
+},
+"fix": "",
+"id": 281
+},
+{
+"p": "qǐchuáng",
+"e": "to get up (out of bed)",
+"s": "起床",
+"t": "起床",
+"type": "v",
+"lec": 16,
+"topic": "activity",
+"ex": {
+"p": "Wǒ měitiān liù diǎn qǐchuáng.",
+"e": "I get up at 6 every day.",
+"s": "我每天六点起床。",
+"t": "我每天六點起床。"
+},
+"fix": "",
+"id": 282
+},
+{
+"p": "měi",
+"e": "every",
+"s": "每",
+"t": "每",
+"type": "pronoun",
+"lec": 16,
+"topic": "rules",
+"ex": {
+"p": "Wǒ měi ge yuè dōu xǐ wǒ de chē.",
+"e": "I wash my car every month.",
+"s": "我每个月都洗我的车。",
+"t": "我每個月都洗我的車。"
+},
+"fix": "每 … 都 = every … without exception",
+"id": 283
+},
+{
+"p": "nǎ",
+"e": "which",
+"s": "哪",
+"t": "哪",
+"type": "question",
+"lec": 16,
+"topic": "questions",
+"ex": {
+"p": "Nǐ xǐhuan chī nǎ zhǒng shuǐguǒ?",
+"e": "Which kind of fruit do you like?",
+"s": "你喜欢吃哪种水果？",
+"t": "你喜歡吃哪種水果？"
+},
+"fix": "",
+"id": 284
+},
+{
+"p": "zhǒng",
+"e": "kind, type",
+"s": "种",
+"t": "種",
+"type": "measure",
+"lec": 16,
+"topic": "quantity",
+"ex": {
+"p": "Māo shì yì zhǒng dòngwù.",
+"e": "A cat is a kind of animal.",
+"s": "猫是一种动物。",
+"t": "貓是一種動物。"
+},
+"fix": "",
+"id": 285
+},
+{
+"p": "dòngwù",
+"e": "animal",
+"s": "动物",
+"t": "動物",
+"type": "n",
+"lec": 16,
+"topic": "animals",
+"ex": null,
+"fix": "",
+"id": 286
+},
+{
+"p": "yòng",
+"e": "to use",
+"s": "用",
+"t": "用",
+"type": "v",
+"lec": 16,
+"topic": "verbs",
+"ex": {
+"p": "Nǐ zěnme yòng Hànyǔ shuō “banana”?",
+"e": "How do you say “banana” in Chinese?",
+"s": "你怎么用汉语说“banana”？",
+"t": "你怎麼用漢語說“banana”？"
+},
+"fix": "answer: 香蕉 xiāngjiāo",
+"id": 287
+},
+{
+"p": "xiāngjiāo",
+"e": "banana",
+"s": "香蕉",
+"t": "香蕉",
+"type": "n",
+"lec": 16,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 288
+},
+{
+"p": "zhōng",
+"e": "middle, medium",
+"s": "中",
+"t": "中",
+"type": "adj",
+"lec": 16,
+"topic": "quantity",
+"ex": {
+"p": "Wǒ yào yì bēi zhōng bēi de.",
+"e": "I'll have a medium cup.",
+"s": "我要一杯中杯的。",
+"t": "我要一杯中杯的。"
+},
+"fix": "",
+"id": 289
+},
+{
+"p": "dàgē",
+"e": "eldest brother",
+"s": "大哥",
+"t": "大哥",
+"type": "n",
+"lec": 16,
+"topic": "family",
+"ex": null,
+"fix": "",
+"id": 290
+},
+{
+"p": "èrgē",
+"e": "second-oldest brother",
+"s": "二哥",
+"t": "二哥",
+"type": "n",
+"lec": 16,
+"topic": "family",
+"ex": null,
+"fix": "",
+"id": 291
+},
+{
+"p": "xiǎodì",
+"e": "youngest brother",
+"s": "小弟",
+"t": "小弟",
+"type": "n",
+"lec": 16,
+"topic": "family",
+"ex": null,
+"fix": "",
+"id": 292
+},
+{
+"p": "hǎojiǔ bú jiàn",
+"e": "long time no see",
+"s": "好久不见",
+"t": "好久不見",
+"type": "phrase",
+"lec": 16,
+"topic": "manners",
+"ex": null,
+"fix": "I read 'méi jiàn le': 'haven't seen you for ages' is 好久不见",
+"id": 293
+},
+{
+"p": "jiǎnféi",
+"e": "to lose weight",
+"s": "减肥",
+"t": "減肥",
+"type": "v",
+"lec": 16,
+"topic": "body",
+"ex": {
+"p": "Wǒ yīnggāi jiǎnféi.",
+"e": "I should lose some weight.",
+"s": "我应该减肥。",
+"t": "我應該減肥。"
+},
+"fix": "",
+"id": 294
+},
+{
+"p": "pǎobù",
+"e": "to run, jog",
+"s": "跑步",
+"t": "跑步",
+"type": "v",
+"lec": 16,
+"topic": "sport",
+"ex": {
+"p": "Wǒ měitiān zǎoshang pǎobù.",
+"e": "I go running every morning.",
+"s": "我每天早上跑步。",
+"t": "我每天早上跑步。"
+},
+"fix": "",
+"id": 295
+},
+{
+"p": "pàokù",
+"e": "parkour",
+"s": "跑酷",
+"t": "跑酷",
+"type": "n",
+"lec": 16,
+"topic": "sport",
+"ex": null,
+"fix": "pǎokù → pàokù",
+"id": 296
+},
+{
+"p": "pǎo quān",
+"e": "to run laps",
+"s": "跑圈",
+"t": "跑圈",
+"type": "v",
+"lec": 16,
+"topic": "sport",
+"ex": null,
+"fix": "",
+"id": 297
+},
+{
+"p": "bàozhǐ",
+"e": "newspaper",
+"s": "报纸",
+"t": "報紙",
+"type": "n",
+"lec": 16,
+"topic": "objects",
+"ex": {
+"p": "Wǒ mǎi le yí fèn bàozhǐ.",
+"e": "I bought a newspaper.",
+"s": "我买了一份报纸。",
+"t": "我買了一份報紙。"
+},
+"fix": "",
+"id": 298
+},
+{
+"p": "fèn",
+"e": "measure word for newspapers, portions",
+"s": "份",
+"t": "份",
+"type": "measure",
+"lec": 16,
+"topic": "quantity",
+"ex": null,
+"fix": "your note said 'pile': it's the measure word for newspapers/portions",
+"id": 299
+},
+{
+"p": "língchén",
+"e": "early morning (after midnight)",
+"s": "凌晨",
+"t": "凌晨",
+"type": "n",
+"lec": 16,
+"topic": "timeframe",
+"ex": {
+"p": "Wǒ língchén yī diǎn shuìjiào, bā diǎn qǐchuáng.",
+"e": "I go to sleep at 1 am and get up at 8.",
+"s": "我凌晨一点睡觉，八点起床。",
+"t": "我凌晨一點睡覺，八點起床。"
+},
+"fix": "shuì jué → shuìjiào",
+"id": 300
+},
+{
+"p": "shēngbìng",
+"e": "to get sick",
+"s": "生病",
+"t": "生病",
+"type": "v",
+"lec": 16,
+"topic": "body",
+"ex": {
+"p": "Wǒ hěn shǎo shēngbìng.",
+"e": "I rarely get sick.",
+"s": "我很少生病。",
+"t": "我很少生病。"
+},
+"fix": "",
+"id": 301
+},
+{
+"p": "hěn shǎo",
+"e": "rarely",
+"s": "很少",
+"t": "很少",
+"type": "adv",
+"lec": 16,
+"topic": "timeframe",
+"ex": null,
+"fix": "",
+"id": 302
+},
+{
+"p": "xǐ",
+"e": "to wash",
+"s": "洗",
+"t": "洗",
+"type": "v",
+"lec": 16,
+"topic": "verbs",
+"ex": null,
+"fix": "",
+"id": 303
+},
+{
+"p": "zǎofàn",
+"e": "breakfast",
+"s": "早饭",
+"t": "早飯",
+"type": "n",
+"lec": 16,
+"topic": "food",
+"ex": null,
+"fix": "",
+"id": 304
+},
+{
+"p": "cóng",
+"e": "from",
+"s": "从",
+"t": "從",
+"type": "prep",
+"lec": 16,
+"topic": "position",
+"ex": {
+"p": "Wǒ cóng bàngōngshì chūqù hē chá.",
+"e": "I go out of the office for tea.",
+"s": "我从办公室出去喝茶。",
+"t": "我從辦公室出去喝茶。"
+},
+"fix": "",
+"id": 305
+},
+{
+"p": "bàngōngshì",
+"e": "office",
+"s": "办公室",
+"t": "辦公室",
+"type": "n",
+"lec": 16,
+"topic": "work",
+"ex": null,
+"fix": "",
+"id": 306
+},
+{
+"p": "xiūxi",
+"e": "to rest, have time off",
+"s": "休息",
+"t": "休息",
+"type": "v",
+"lec": 16,
+"topic": "activity",
+"ex": {
+"p": "Nǐ shì bu shì míngtiān xiūxi?",
+"e": "You're off tomorrow, right?",
+"s": "你是不是明天休息？",
+"t": "你是不是明天休息？"
+},
+"fix": "",
+"id": 307
+},
+{
+"p": "hòutiān",
+"e": "the day after tomorrow",
+"s": "后天",
+"t": "後天",
+"type": "n",
+"lec": 16,
+"topic": "timeframe",
+"ex": null,
+"fix": "",
+"id": 308
+},
+{
+"p": "shì bu shì",
+"e": "is it (true) that…?",
+"s": "是不是",
+"t": "是不是",
+"type": "question",
+"lec": 16,
+"topic": "questions",
+"ex": {
+"p": "Nǐ hěn shǎo shēngbìng, shì bu shì xǐhuan yùndòng?",
+"e": "You rarely get sick. Is it because you like exercise?",
+"s": "你很少生病，是不是喜欢运动？",
+"t": "你很少生病，是不是喜歡運動？"
+},
+"fix": "",
+"id": 309
+},
+{
 "p": "wǒ",
 "e": "I, me",
 "s": "我",
@@ -2534,7 +4419,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 180
+"id": 310
 },
 {
 "p": "nǐ",
@@ -2546,7 +4431,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 181
+"id": 311
 },
 {
 "p": "tā",
@@ -2558,7 +4443,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 182
+"id": 312
 },
 {
 "p": "wǒmen",
@@ -2570,7 +4455,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 183
+"id": 313
 },
 {
 "p": "shì",
@@ -2582,7 +4467,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 184
+"id": 314
 },
 {
 "p": "yǒu",
@@ -2594,7 +4479,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 185
+"id": 315
 },
 {
 "p": "méiyǒu",
@@ -2606,7 +4491,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 186
+"id": 316
 },
 {
 "p": "qù",
@@ -2618,7 +4503,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 187
+"id": 317
 },
 {
 "p": "chī",
@@ -2630,7 +4515,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 188
+"id": 318
 },
 {
 "p": "hěn",
@@ -2642,7 +4527,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 189
+"id": 319
 },
 {
 "p": "hǎo",
@@ -2654,7 +4539,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 190
+"id": 320
 },
 {
 "p": "ma",
@@ -2666,7 +4551,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 191
+"id": 321
 },
 {
 "p": "bù",
@@ -2678,7 +4563,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 192
+"id": 322
 },
 {
 "p": "nà",
@@ -2690,7 +4575,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 193
+"id": 323
 },
 {
 "p": "nàr",
@@ -2702,7 +4587,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 194
+"id": 324
 },
 {
 "p": "nǎlǐ",
@@ -2714,7 +4599,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 195
+"id": 325
 },
 {
 "p": "qǐngwèn",
@@ -2726,7 +4611,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 196
+"id": 326
 },
 {
 "p": "tiān",
@@ -2738,7 +4623,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 197
+"id": 327
 },
 {
 "p": "bàba",
@@ -2750,7 +4635,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 198
+"id": 328
 },
 {
 "p": "māma",
@@ -2762,7 +4647,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 199
+"id": 329
 },
 {
 "p": "hé",
@@ -2774,7 +4659,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 200
+"id": 330
 },
 {
 "p": "yě",
@@ -2786,19 +4671,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 201
-},
-{
-"p": "dōu",
-"e": "all, both",
-"s": "都",
-"t": "都",
-"type": "",
-"lec": 1,
-"topic": "basics",
-"ex": null,
-"fix": "added: basic word used in your examples",
-"id": 202
+"id": 331
 },
 {
 "p": "gè",
@@ -2810,7 +4683,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 203
+"id": 332
 },
 {
 "p": "liǎng",
@@ -2822,7 +4695,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 204
+"id": 333
 },
 {
 "p": "jǐ",
@@ -2834,7 +4707,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 205
+"id": 334
 },
 {
 "p": "suì",
@@ -2846,7 +4719,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 206
+"id": 335
 },
 {
 "p": "zì",
@@ -2858,7 +4731,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 207
+"id": 336
 },
 {
 "p": "kāfēi",
@@ -2870,7 +4743,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 208
+"id": 337
 },
 {
 "p": "gǒu",
@@ -2882,7 +4755,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 209
+"id": 338
 },
 {
 "p": "yuè",
@@ -2894,7 +4767,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 210
+"id": 339
 },
 {
 "p": "xīngqī",
@@ -2906,7 +4779,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 211
+"id": 340
 },
 {
 "p": "nián",
@@ -2918,7 +4791,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 212
+"id": 341
 },
 {
 "p": "kuài",
@@ -2930,7 +4803,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 213
+"id": 342
 },
 {
 "p": "niúròu",
@@ -2942,7 +4815,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 214
+"id": 343
 },
 {
 "p": "chuān",
@@ -2954,7 +4827,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 215
+"id": 344
 },
 {
 "p": "tuō",
@@ -2966,7 +4839,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 216
+"id": 345
 },
 {
 "p": "děng",
@@ -2978,7 +4851,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 217
+"id": 346
 },
 {
 "p": "zěnme",
@@ -2990,7 +4863,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 218
+"id": 347
 },
 {
 "p": "zhège",
@@ -3002,7 +4875,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 219
+"id": 348
 },
 {
 "p": "nàge",
@@ -3014,7 +4887,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 220
+"id": 349
 },
 {
 "p": "yī",
@@ -3026,7 +4899,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 221
+"id": 350
 },
 {
 "p": "èr",
@@ -3038,7 +4911,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 222
+"id": 351
 },
 {
 "p": "sān",
@@ -3050,7 +4923,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 223
+"id": 352
 },
 {
 "p": "sì",
@@ -3062,7 +4935,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 224
+"id": 353
 },
 {
 "p": "wǔ",
@@ -3074,7 +4947,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 225
+"id": 354
 },
 {
 "p": "liù",
@@ -3086,7 +4959,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 226
+"id": 355
 },
 {
 "p": "qī",
@@ -3098,7 +4971,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 227
+"id": 356
 },
 {
 "p": "bā",
@@ -3110,7 +4983,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 228
+"id": 357
 },
 {
 "p": "jiǔ",
@@ -3122,7 +4995,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 229
+"id": 358
 },
 {
 "p": "shí",
@@ -3134,7 +5007,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 230
+"id": 359
 },
 {
 "p": "líng",
@@ -3146,7 +5019,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 231
+"id": 360
 },
 {
 "p": "méi",
@@ -3158,7 +5031,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 232
+"id": 361
 },
 {
 "p": "xièxie",
@@ -3170,7 +5043,7 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 233
+"id": 362
 },
 {
 "p": "tā",
@@ -3182,6 +5055,6 @@
 "topic": "basics",
 "ex": null,
 "fix": "added: basic word used in your examples",
-"id": 234
+"id": 363
 }
 ]

@@ -1,0 +1,311 @@
+﻿pinyin,english,simplified,traditional,type,lecture,topic,example_pinyin,example_english,example_simplified,example_traditional,what_i_fixed
+gōngzuò,work; to work,工作,工作,n/v,2,work,Nǐ zài nǎlǐ gōngzuò?,Where do you work?,你在哪里工作？,你在哪裡工作？,
+huì,can (a learned skill); will (future),会,會,v,2,verbs,Wǒ huì shuō yìdiǎnr Zhōngwén.,I can speak a little Chinese.,我会说一点儿中文。,我會說一點兒中文。,added example
+shuō,"to speak, to say",说,說,v,2,verbs,,,,,
+Zhōngwén,Chinese (language),中文,中文,n,2,China,,,,,
+kěyǐ,"can, may (allowed / possible)",可以,可以,v,2,verbs,,,,,
+néng,can (be able / be allowed to),能,能,v,2,verbs,Wǒ néng zuò zhèr ma?,Can I sit here?,我能坐这儿吗？,我能坐這兒嗎？,zhè'er → zhèr
+xiǎng,to want to; to miss; to think,想,想,v,2,verbs,Wǒ xiǎng hē chá. / Wǒ xiǎngxiang.,I'd like to drink tea. / Let me think.,我想喝茶。/ 我想想。,我想喝茶。/ 我想想。,xiǎngxiǎng → xiǎngxiang (2nd syllable is neutral)
+hē,to drink,喝,喝,v,2,food,,,,,
+chá,tea,茶,茶,n,2,food,,,,,
+xiànzài,now,现在,現在,adv,2,timeframe,Xiànzài jiǔ diǎn èrshí fēn.,It's 9:20 now.,现在九点二十分。,現在九點二十分。,
+diǎn,o'clock (after a number),点,點,n,2,timeframe,Xiànzài shì shí'èr diǎn líng èr fēn.,It's 12:02 now.,现在是十二点零二分。,現在是十二點零二分。,English said 1.02 but 十二点 is 12; líng liǎng → líng èr is the usual way to say :02
+fēn,minute (of the clock time),分,分,n,2,timeframe,,,,,
+míngtiān,tomorrow,明天,明天,n,2,timeframe,Míngtiān de tiānqì zěnmeyàng?,How's the weather tomorrow?,明天的天气怎么样？,明天的天氣怎麼樣？,"was listed twice (lecture 2 and 3), merged"
+de,possessive particle ('s),的,的,particle,2,rules,Wǒ de shū,my book,我的书,我的書,type adj → particle
+tiānqì,weather,天气,天氣,n,2,weather,,,,,
+zěnmeyàng,how is it? / how about?,怎么样,怎麼樣,question,2,questions,Míngtiān de tiānqì zěnmeyàng?,How's the weather tomorrow?,明天的天气怎么样？,明天的天氣怎麼樣？,written as one word
+zhè,this,这,這,pronoun,2,rules,Zhè běn shū zěnmeyàng?,How is this book?,这本书怎么样？,這本書怎麼樣？,
+běn,measure word for books,本,本,measure,2,quantity,,,,,
+shū,book,书,書,n,2,objects,,,,,
+tā,she,她,她,pronoun,2,rules,Tā zài xué zuò Zhōngguó cài ne.,She is learning to cook Chinese food.,她在学做中国菜呢。,她在學做中國菜呢。,Zhōnggu → Zhōngguó
+zài,to be (doing something now); at / in,在,在,v,2,verbs,Tā zài kàn shū.,She is reading a book.,她在看书。,她在看書。,"meaning was 'is': 在 marks an action in progress, or a location"
+xué,"to learn, to study",学,學,v,2,verbs,,,,,
+xuéxiào,school,学校,學校,n,2,learn,Lǎoshī zài xuéxiào gōngzuò.,The teacher works at school.,老师在学校工作。,老師在學校工作。,
+zuò,"to do, to make (做菜 = to cook)",做,做,v,2,verbs,Wǒ huì zuò cài.,I can cook.,我会做菜。,我會做菜。,"meaning was 'cook': 做 alone is 'do/make', 做菜 is 'cook'"
+Zhōngguó,China,中国,中國,n,2,China,,,,,"meaning was 'chinese': 中国 = China, 中国人 = Chinese person"
+cài,dish; vegetables,菜,菜,n,2,food,,,,,
+ne,particle: 'and you?' / ongoing action,呢,呢,particle,2,rules,"Wǒ hěn hǎo, nǐ ne?","I'm fine, and you?",我很好，你呢？,我很好，你呢？,added example
+mǎi,to buy,买,買,v,2,verbs,Tā mǎi le bù shǎo yīfu.,She bought quite a lot of clothes.,她买了不少衣服。,她買了不少衣服。,yīfú → yīfu
+le,particle: completed action,了,了,particle,2,rules,Tā mǎi le bù shǎo yīfu.,She bought quite a lot of clothes.,她买了不少衣服。,她買了不少衣服。,"old example (她想买什么) had no 了, moved it to 什么"
+bù shǎo,quite a lot (lit. not few),不少,不少,adj,2,quantity,,,,,
+yīfu,clothes,衣服,衣服,n,2,objects,,,,,yīfú → yīfu (neutral tone)
+zuò,to sit; to take (transport),坐,坐,v,2,verbs,Wǒ shì zuò fēijī lái de.,I came by plane.,我是坐飞机来的。,我是坐飛機來的。,merged with the later 'zuò = sit' row
+fēijī,plane,飞机,飛機,n,2,travel,,,,,
+huǒchē,train,火车,火車,n,2,travel,Wǒ shì zuò huǒchē lái de.,I came by train.,我是坐火车来的。,我是坐火車來的。,
+lái,to come,来,來,v,2,travel,,,,,"was 'Lái de': 来 = come; 是…的 is a pattern, moved to Rules"
+búcuò,"not bad, pretty good",不错,不錯,adj,2,manners,,,,,bùcuò → búcuò (不 becomes bú before a 4th tone)
+duìbuqǐ,sorry,对不起,對不起,phrase,2,manners,,,,,Duìbùqǐ → duìbuqǐ (不 is neutral here)
+méi guānxi,"it's OK, no problem",没关系,沒關係,phrase,2,manners,,,,,guānxì → guānxi (neutral)
+yéye,grandpa (dad's side),爷爷,爺爺,n,3,family,,,,,Yéyé → yéye
+wàigōng,grandpa (mom's side),外公,外公,n,3,family,,,,,
+nǎinai,grandma (dad's side),奶奶,奶奶,n,3,family,,,,,
+wàipó,grandma (mom's side),外婆,外婆,n,3,family,,,,,
+zǔfùmǔ,grandparents,祖父母,祖父母,n,3,family,,,,,
+xiǎoxīn,be careful,小心,小心,v,3,manners,,,,,
+kāichē,to drive (a car),开车,開車,v,3,activity,,,,,
+háizi(men),child(ren),孩子(们),孩子(們),n,3,family,,,,,Háizǐ → háizi (子 at the end of a word is almost always neutral 'zi')
+jīnnián,this year,今年,今年,n,3,timeframe,,,,,
+qùnián,last year,去年,去年,n,3,timeframe,,,,,
+míngnián,next year,明年,明年,n,3,timeframe,,,,,
+zhège yuè,this month,这个月,這個月,n,3,timeframe,,,,,
+shàng ge yuè,last month,上个月,上個月,n,3,timeframe,,,,,gè → ge (neutral)
+xià ge yuè,next month,下个月,下個月,n,3,timeframe,,,,,gè → ge
+zhège xīngqī,this week,这个星期,這個星期,n,3,timeframe,,,,,xīngqí → xīngqī
+shàng ge xīngqī,last week,上个星期,上個星期,n,3,timeframe,,,,,xīngqí → xīngqī
+xià ge xīngqī,next week,下个星期,下個星期,n,3,timeframe,,,,,xīngqí → xīngqī
+jīntiān,today,今天,今天,n,3,timeframe,,,,,
+zuótiān,yesterday,昨天,昨天,n,3,timeframe,,,,,
+zǎoshang,morning,早上,早上,n,3,timeframe,,,,,
+xiàwǔ,afternoon,下午,下午,n,3,timeframe,,,,,
+wǎnshang,evening,晚上,晚上,n,3,timeframe,,,,,wǎnshàng → wǎnshang
+yèwǎn,night,夜晚,夜晚,n,3,timeframe,,,,,
+shàng,up; on; to get on,上,上,position,3,position,Chuān shàng yīfu.,Put on clothes.,穿上衣服。,穿上衣服。,example moved here from the bus row
+xià,down; under; to get off,下,下,position,3,position,Tuō xià yīfu.,Take off clothes.,脱下衣服。,脫下衣服。,example moved here from 下课
+zhuōzi,table,桌子,桌子,n,3,objects,Zhuōzi shang,on the table,桌子上,桌子上,zhuōzǐ → zhuōzi
+yǐzi,chair,椅子,椅子,n,3,objects,,,,,Yǐzǐ → yǐzi
+shàngkè,class starts; to go to class,上课,上課,v,3,learn,,,,,
+xiàkè,class ends,下课,下課,v,3,learn,,,,,
+shàng chē / xià chē,"get on / off (car, bus)",上车 / 下车,上車 / 下車,v,3,travel,,,,,
+kǒu,measure word for family members,口,口,measure,3,quantity,Wǒ jiā yǒu wǔ kǒu rén.,There are 5 people in my family.,我家有五口人。,我家有五口人。,Wǒjiā → Wǒ jiā
+jiā,family; home,家,家,n,3,family,,,,,
+rén,"person, people",人,人,n,3,people,,,,,
+gēge,older brother,哥哥,哥哥,n,3,family,,,,,Gēgē → gēge
+dìdi,younger brother,弟弟,弟弟,n,3,family,,,,,Dìdì → dìdi
+jiějie,older sister,姐姐,姐姐,n,3,family,,,,,Jiějiě → jiějie
+mèimei,younger sister,妹妹,妹妹,n,3,family,,,,,
+dú,to read (aloud),读,讀,v,3,learn,Zhège zì zěnme dú?,How do you read this character?,这个字怎么读？,這個字怎麼讀？,
+xiě,to write,写,寫,v,3,learn,,,,,
+Hànzì,Chinese characters,汉字,漢字,n,3,learn,,,,,
+tóngxué,classmate,同学,同學,n,3,learn,,,,,
+duō dà,how old (adults),多大,多大,question,4,questions,Nǐ duō dà le? – Wǒ sānshí suì.,How old are you? – I'm 30.,你多大了？– 我三十岁。,你多大了？– 我三十歲。,
+jǐ suì,how old (kids under ~10),几岁,幾歲,question,4,questions,Nǐ jǐ suì le? – Wǒ liù suì.,How old are you? – I'm 6.,你几岁了？– 我六岁。,你幾歲了？– 我六歲。,answer changed to a kid's age
+huǒguō,hot pot,火锅,火鍋,n,4,food,,,,,
+rì,day; date,日,日,n,4,timeframe,,,,,
+shuǐguǒ,fruit,水果,水果,n,4,food,,,,,
+píngguǒ,apple,苹果,蘋果,n,4,food,Tā zài mǎi píngguǒ.,He is buying apples.,他在买苹果。,他在買蘋果。,
+dàngāo,cake,蛋糕,蛋糕,n,4,food,,,,,
+yǒu shì,to be busy / have something on,有事,有事,phrase,4,activity,Nǐ jīntiān xiàwǔ yǒu shì ma?,Are you busy this afternoon?,你今天下午有事吗？,你今天下午有事嗎？,"was 做事 + 麼: the natural question is 有事吗 (and 吗, not 么, ends a yes/no question)"
+chūqù,to go out,出去,出去,v,4,activity,Jīntiān xiàwǔ wǒ xiǎng chūqù guàngguang.,This afternoon I'd like to go out for a walk.,今天下午我想出去逛逛。,今天下午我想出去逛逛。,
+guàngguang,"to stroll, wander around",逛逛,逛逛,v,4,activity,,,,,guàng guàng → guàngguang
+qǐng,please; to invite,请,請,v,4,manners,Qǐng zuò. / Qǐngwèn…,Please sit down. / Excuse me (may I ask)…,请坐。/ 请问…,請坐。/ 請問…,
+shénme,what,什么,什麼,question,4,questions,Tā xiǎng mǎi shénme?,What does she want to buy?,她想买什么？,她想買什麼？,
+fēnzhōng,minute(s) (duration),分钟,分鐘,n,4,timeframe,Děng wǔ fēnzhōng.,Wait five minutes.,等五分钟。,等五分鐘。,added example
+duōshao,how much / how many,多少,多少,question,4,questions,"Qǐngwèn, duōshao qián?","Excuse me, how much is it?",请问，多少钱？,請問，多少錢？,
+qián,money,钱,錢,n,4,objects,,,,,
+bēizi,cup,杯子,杯子,n,4,objects,Bēizi li yǒu kāfēi.,There is coffee in the cup.,杯子里有咖啡。,杯子裡有咖啡。,Bēizǐ → bēizi
+chūzūchē,taxi,出租车,計程車,n,4,travel,,,,,
+chē,"car, vehicle",车,車,n,4,travel,,,,,
+chūzū,to rent out,出租,出租,v,4,travel,,,,,
+zūchē,to rent a car; rental car,租车,租車,v,4,travel,,,,,
+diànhuà,telephone,电话,電話,n,4,objects,,,,,
+shǒujī,mobile phone,手机,手機,n,4,objects,,,,,
+diànnǎo,computer,电脑,電腦,n,4,objects,,,,,
+diànshì,TV,电视,電視,n,4,objects,,,,,
+diànyǐng,movie,电影,電影,n,4,activity,,,,,
+diànyǐngyuàn,cinema,电影院,電影院,n,4,place,,,,,
+kàn,"to look, watch, read",看,看,v,4,verbs,,,,,
+kànjiàn / kàndào,to see (to catch sight of),看见 / 看到,看見 / 看到,v,4,verbs,Wǒ kànjiàn tā le.,I saw him.,我看见他了。,我看見他了。,看盡 was the wrong character: it's 看见 (kànjiàn) or 看到 (kàndào)
+érzi,son,儿子,兒子,n,4,family,,,,,Érzǐ → érzi
+nǚ'ér,daughter,女儿,女兒,n,4,family,,,,,
+fàndiàn,restaurant; hotel,饭店,飯店,n,4,place,,,,,
+chāoshì,supermarket,超市,超市,n,4,place,,,,,"超市場 isn't a word: it's 超市 (chāoshì), long form 超级市场"
+shìchǎng,market,市场,市場,n,4,place,,,,,世昌 was the wrong characters: market is 市场
+shāngdiàn,shop,商店,商店,n,4,place,,,,,
+liàng,measure word for vehicles,辆,輛,measure,5,quantity,Wǒ mǎi le yí liàng chē.,I bought a car.,我买了一辆车。,我買了一輛車。,yī → yí before a 4th tone
+tái,"measure word for machines (TV, laptop)",台,臺,measure,5,quantity,Wǒ mǎi le yì tái diànshì.,I bought a TV.,我买了一台电视。,我買了一臺電視。,yī → yì before 1st/2nd/3rd tone
+zhǎo,to look for,找,找,v,5,verbs,,,,,"was 找了: the word is 找, 了 is the past particle"
+zhǎodào,to find,找到,找到,v,5,verbs,"Wǒ zhǎo le hěn jiǔ, zhōngyú zhǎodào le.",I looked for a long time and finally found it.,我找了很久，终于找到了。,我找了很久，終於找到了。,"和 can't join two sentences in Chinese (it only joins nouns), so the example was rewritten"
+lǎoshī,teacher,老师,老師,n,5,work,,,,,
+yīshēng,doctor,医生,醫生,n,5,work,,,,,
+gōngchéngshī,engineer,工程师,工程師,n,5,work,,,,,
+jiànzhùshī,architect,建筑师,建築師,n,5,work,,,,,Jiànzhú → jiànzhù (4th tone)
+zhǔguǎn,manager,主管,主管,n,5,work,,,,,
+yuángōng,employee,员工,員工,n,5,work,,,,,
+shīyè,unemployed; to lose one's job,失业,失業,adj,5,work,Tā shīyè le.,He lost his job.,他失业了。,他失業了。,
+xīn,new,新,新,adj,5,rules,Xīnnián kuàilè!,Happy New Year!,新年快乐！,新年快樂！,type adv → adj
+Shèngdàn,Christmas,圣诞,聖誕,n,5,holidays,Shèngdàn kuàilè!,Merry Christmas!,圣诞快乐！,聖誕快樂！,
+kuàilè,happy,快乐,快樂,adj,5,manners,,,,,meaning was 'merry': 快乐 = happy
+shénme shíhou,when,什么时候,什麼時候,question,5,questions,Nǐ shénme shíhou lái?,When are you coming?,你什么时候来？,你什麼時候來？,shíhòu → shíhou
+lǚyóu,to travel,旅游,旅遊,v,5,travel,Wǒ xiǎng qù lǚyóu.,I'd like to go travelling.,我想去旅游。,我想去旅遊。,
+yǎnjing,eyes,眼睛,眼睛,n,5,body,,,,,yǎnjīng → yǎnjing
+juéde,"to think, to feel",觉得,覺得,v,5,verbs,Nǐ juéde zěnmeyàng?,What do you think?,你觉得怎么样？,你覺得怎麼樣？,juédé → juéde
+qián,front; before,前,前,position,5,position,,,,,
+qiánmiàn,in front,前面,前面,position,5,position,,,,,
+hòu,back; after,后,後,position,5,position,,,,,
+hòumiàn,behind,后面,後面,position,5,position,,,,,
+de shíhou,when / at the time of,的时候,的時候,pattern,5,timeframe,"Zuótiān xiàwǔ sì diǎn de shíhou, wǒ qù le diànzǐ chǎnpǐn shāngdiàn.",Yesterday at 4 pm I went to an electronics store.,昨天下午四点的时候，我去了电子产品商店。,昨天下午四點的時候，我去了電子產品商店。,
+diànzǐ chǎnpǐn shāngdiàn,electronics store,电子产品商店,電子產品商店,n,5,place,,,,,
+wèishénme,why,为什么,為什麼,question,5,questions,,,,,Wèishéme → wèishénme
+yīnwèi,because,因为,因為,conj,5,questions,,,,,
+zhī,measure word for animals,只,只,measure,5,quantity,Yì zhī gǒu,a dog,一只狗,一隻狗,
+lǐ,inside,里,裡,position,5,position,Bēizi li yǒu kāfēi.,There is coffee in the cup.,杯子里有咖啡。,杯子裡有咖啡。,
+jiàn,"to see, to meet",见,見,v,6,activity,Míngtiān jiàn!,See you tomorrow!,明天见！,明天見！,added example
+pǎo de kuài,to run fast,跑得快,跑得快,v,6,verbs,Tā pǎo de hěn kuài.,He runs very fast.,他跑得很快。,他跑得很快。,跑快 → 跑得快 (得 links a verb to how it's done)
+rè,hot,热,熱,adj,6,weather,Zuótiān de tiānqì tài rè le.,Yesterday was too hot.,昨天的天气太热了。,昨天的天氣太熱了。,
+lěng,cold,冷,冷,adj,6,weather,,,,,
+shēntǐ,body; health,身体,身體,n,6,body,Tā shēntǐ bú tài hǎo.,He's not in good health.,他身体不太好。,他身體不太好。,example moved here from 件
+jiàn,measure word for clothes,件,件,measure,6,quantity,Wǒ mǎi le yí jiàn yīfu.,I bought a piece of clothing.,我买了一件衣服。,我買了一件衣服。,"old example didn't use 件, wrote a new one"
+tài,"too, very",太,太,adv,6,rules,"Zuótiān xiàwǔ wǔ diǎn de shíhou, wǒ zài fàndiàn chī le niúròu. Nà ge cài èrshí kuài qián, wǒ chī de hěn hǎo.","Yesterday at 5 pm I ate beef at a restaurant. The dish was 20 kuai, and I ate really well.",昨天下午五点的时候，我在饭店吃了牛肉。那个菜二十块钱，我吃得很好。,昨天下午五點的時候，我在飯店吃了牛肉。那個菜二十塊錢，我吃得很好。,"态 'feel' was the wrong word: 太 tài = too/very. Sentence fixed (qiàn → qián, de → 得)"
+zhèr,here,这儿,這兒,position,6,position,Zhèr yǒu rén ma?,Is anyone sitting here?,这儿有人吗？,這兒有人嗎？,
+nín,you (polite),您,您,pronoun,6,manners,"Nǎinai, nín qǐng zuò.","Grandma, please have a seat.",奶奶，您请坐。,奶奶，您請坐。,from your notes
+shuìjiào,to sleep,睡觉,睡覺,v,6,activity,Jiǔ diǎn qián wǒ zài shuìjiào.,Before 9 I'm (still) sleeping.,九点前我在睡觉。,九點前我在睡覺。,your note said 'at 9 early I wake up': 九点前 means 'before 9' and 睡觉 is 'to sleep'
+zuò fàn,to cook (a meal),做饭,做飯,v,6,food,Shí diǎn qián tā zài zuò fàn.,Before 10 she's cooking.,十点前她在做饭。,十點前她在做飯。,
+pīsà,pizza,披萨,披薩,n,6,food,"Sān diǎn hòu, wǒmen chī pīsà.","After 3, we eat pizza.",三点后，我们吃披萨。,三點後，我們吃披薩。,
+dāng … de shíhou,when … (at the time when),当…的时候,當…的時候,pattern,7,timeframe,Dāng wǒ shì xuésheng de shíhou…,When I was a student…,当我是学生的时候…,當我是學生的時候…,
+xuésheng,student,学生,學生,n,7,learn,Wǔ nián qián wǒ shì Tóngjì Dàxué de xuésheng.,Five years ago I was a student at Tongji University.,五年前我是同济大学的学生。,五年前我是同濟大學的學生。,xuéshēng → xuésheng (neutral)
+dàxué,university,大学,大學,n,7,learn,,,,,
+xià yǔ,to rain,下雨,下雨,v,7,weather,"Míngtiān huì xià yǔ, yě huì hěn lěng.","Tomorrow it will rain, and it will be very cold.",明天会下雨，也会很冷。,明天會下雨，也會很冷。,
+xiǎoyǔ,light rain,小雨,小雨,n,7,weather,,,,,
+dàyǔ,heavy rain,大雨,大雨,n,7,weather,Xià dàyǔ le!,It's pouring!,下大雨了！,下大雨了！,
+bàoyǔ,"rainstorm, downpour",暴雨,暴雨,n,7,weather,,,,,
+xià xuě,to snow,下雪,下雪,v,7,weather,,,,,
+dōngxi,"thing(s), stuff",东西,東西,n,7,objects,Wǒ bú huì qù shāngdiàn mǎi dōngxi.,I won't go to the shop to buy things.,我不会去商店买东西。,我不會去商店買東西。,
+duō,"many, much",多,多,adj,7,quantity,Tā mǎi le hěn duō shuǐguǒ.,She bought a lot of fruit.,她买了很多水果。,她買了很多水果。,
+shǎo,"few, little",少,少,adj,7,quantity,,,,,
+yìdiǎnr,"a little, a bit (uncountable)",一点儿,一點兒,quantity,7,quantity,Wǒ yào hē yìdiǎnr shuǐ.,I want to drink a bit of water.,我要喝一点儿水。,我要喝一點兒水。,yī diǎn ér → yìdiǎnr (the 儿 just adds an 'r' sound)
+jǐ ge,"a few, several (countable)",几个,幾個,quantity,7,quantity,Wǒ mǎi le jǐ ge píngguǒ.,I bought a few apples.,我买了几个苹果。,我買了幾個蘋果。,added example
+yǒudiǎnr,"a bit (+ adjective, usually negative)",有点儿,有點兒,adv,7,quantity,Wǒ yǒudiǎnr máng.,I'm a bit busy.,我有点儿忙。,我有點兒忙。,
+máng,busy,忙,忙,adj,7,work,,,,,
+yào,to want; will,要,要,v,7,verbs,,,,,
+shuǐ,water,水,水,n,7,food,,,,,
+mǐfàn,(cooked) rice,米饭,米飯,n,7,food,"Wǒ xiǎng chī mǐfàn, wǒ de māo yě xiǎng chī.","I want to eat rice, and my cat wants to eat too.",我想吃米饭，我的猫也想吃。,我想吃米飯，我的貓也想吃。,
+māo,cat,猫,貓,n,7,animals,,,,,
+fúzhuāngdiàn,"clothes shop, boutique",服装店,服裝店,n,7,place,"Zuótiān xiàwǔ liù diǎn de shíhou, wǒ qù fúzhuāngdiàn mǎi le yīfu.",Yesterday at 6 pm I went to a clothes shop and bought clothes.,昨天下午六点的时候，我去服装店买了衣服。,昨天下午六點的時候，我去服裝店買了衣服。,
+zhìnéng shǒujī,smartphone,智能手机,智慧手機,n,7,objects,Zhè shì yí ge zhìnéng shǒujī.,This is a smartphone.,这是一个智能手机。,這是一個智慧手機。,I read 'diàn huà shǒujī': smartphone is 智能手机 zhìnéng shǒujī (or just 手机). Check with your teacher
+xǐhuan,to like,喜欢,喜歡,v,7,verbs,Tā xǐhuan mǎi piàoliang de yīfu.,She likes buying pretty clothes.,她喜欢买漂亮的衣服。,她喜歡買漂亮的衣服。,xǐhuān → xǐhuan
+piàoliang,"beautiful, pretty",漂亮,漂亮,adj,7,objects,,,,,
+shàngwǔ,morning (before noon),上午,上午,n,7,timeframe,Nǚ'ér jīntiān shàngwǔ zài gěi māma dǎ diànhuà.,This morning my daughter is calling her mom.,女儿今天上午在给妈妈打电话。,女兒今天上午在給媽媽打電話。,
+dǎ diànhuà,to make a phone call,打电话,打電話,v,7,activity,,,,,
+gěi,to give; to / for (someone),给,給,v,7,verbs,,,,,
+dú shū,to read a book; to study,读书,讀書,v,7,learn,Wǒ méi zài dú shū.,I'm not reading.,我没在读书。,我沒在讀書。,"you corrected 不 → 没 yourself: right, 在 + verb is negated with 没"
+Shèngdàn jié,Christmas (holiday),圣诞节,聖誕節,n,8,holidays,Shèngdàn jié kuài dào le.,Christmas is almost here.,圣诞节快到了。,聖誕節快到了。,
+kuài … le,about to… (soon),快…了,快…了,pattern,8,timeframe,Shèngdàn jié kuài dào le.,Christmas is almost here.,圣诞节快到了。,聖誕節快到了。,
+dào,to arrive,到,到,v,8,verbs,,,,,
+jìhuà,plan,计划,計劃,n,8,activity,Nǐ yǒu shénme jìhuà ma?,Do you have any plans?,你有什么计划吗？,你有什麼計劃嗎？,
+kànwàng,to visit (someone),看望,看望,v,8,family,Jīntiān wǒ yào qù kànwàng wǒ de jiārén.,Today I'm going to visit my family.,今天我要去看望我的家人。,今天我要去看望我的家人。,
+jiārén,family members,家人,家人,n,8,family,,,,,
+shǒuxiān,first (of all),首先,首先,adv,8,timeframe,"Shǒuxiān chī fàn, ránhòu kàn diànyǐng, zuìhòu huí jiā.","First we eat, then watch a movie, and finally go home.",首先吃饭，然后看电影，最后回家。,首先吃飯，然後看電影，最後回家。,
+ránhòu,"then, after that",然后,然後,adv,8,timeframe,,,,,
+zuìhòu,"finally, at last",最后,最後,adv,8,timeframe,,,,,
+huí jiā,to go back home,回家,回家,v,8,activity,Wǒ yí ge xiǎoshí hòu huí jiā.,I'll go home in an hour.,我一个小时后回家。,我一個小時後回家。,
+xiǎoshí,hour (duration),小时,小時,n,8,timeframe,,,,,
+yìqǐ,together,一起,一起,adv,8,activity,Wǒ hé wǒ de péngyou yìqǐ tī zúqiú.,My friend and I play football together.,我和我的朋友一起踢足球。,我和我的朋友一起踢足球。,
+péngyou,friend,朋友,朋友,n,8,people,,,,,péngyǒu → péngyou (neutral)
+nǚ péngyou,girlfriend,女朋友,女朋友,n,8,people,Tā shì hé nǚ péngyou yìqǐ lái fàndiàn de.,He came to the restaurant with his girlfriend.,他是和女朋友一起来饭店的。,他是和女朋友一起來飯店的。,
+shàngxué,to go to school,上学,上學,v,8,learn,,,,,
+duō chī diǎnr,eat more!,多吃点儿,多吃點兒,phrase,8,food,,,,,
+Hànyǔ,Chinese (language),汉语,漢語,n,8,learn,Wǒ de Hànyǔ yìbānbān.,My Chinese is so-so.,我的汉语一般般。,我的漢語一般般。,
+yìbānbān,so-so,一般般,一般般,adj,8,manners,,,,,
+yìxiē,"some, a few",一些,一些,quantity,8,quantity,Wǒ yǒu yìxiē shū.,I have some books.,我有一些书。,我有一些書。,
+tīngjiàn,to hear,听见,聽見,v,10,verbs,Nǐ tīngjiàn le ma?,Did you hear it?,你听见了吗？,你聽見了嗎？,like 看见: 见 shows the result (you actually heard/saw it)
+zuì,the most,最,最,adv,9,rules,Jiǔ yuè qù Běijīng lǚyóu zuì hǎo.,September is the best time to visit Beijing.,九月去北京旅游最好。,九月去北京旅遊最好。,
+Běijīng,Beijing,北京,北京,n,9,place,,,,,
+Yìdàlì,Italy,意大利,義大利,n,9,place,Wǔ yuè qù Yìdàlì lǚyóu zuì hǎo.,May is the best time to travel to Italy.,五月去意大利旅游最好。,五月去義大利旅遊最好。,
+shuì,to sleep,睡,睡,v,9,activity,,,,,睡 = 目 (eye) + 垂 chuí (to droop): eyes drooping
+mī,to squint,眯,眯,v,9,body,,,,,眯 = 目 (eye) + 米: squinting in strong light
+mù,eye (radical 目),目,目,n,9,body,,,,,"看, 睡, 眯, 眼睛 all contain the eye 目"
+Yīngguó,"England, the UK",英国,英國,n,10,place,Wǒ qù Yīngguó lǚyóu le.,I went to the UK on holiday.,我去英国旅游了。,我去英國旅遊了。,I read 'yīng guó': check it's England
+wán,"to play (games, sport), have fun",玩,玩,v,10,activity,,,,,
+hǎowán,"fun, interesting",好玩,好玩,adj,10,activity,,,,,your note: 'interesting'. 好玩 is fun; 'interesting' is 有意思 yǒu yìsi
+zuì hǎo,the best,最好,最好,adj,10,rules,Wǒ juéde wǒ de nǚ péngyou zuì hǎo.,I think my girlfriend is the best.,我觉得我的女朋友最好。,我覺得我的女朋友最好。,
+yóuyǒng,to swim,游泳,游泳,v,10,sport,Wǒ zuì xǐhuan yóuyǒng.,I like swimming most.,我最喜欢游泳。,我最喜歡游泳。,
+jiù,old (not new),旧,舊,adj,10,objects,,,,,
+lí,away from (distance),离,離,prep,11,position,Wǒ jiā lí xuéxiào hěn jìn.,My home is close to the school.,我家离学校很近。,我家離學校很近。,
+jìn,"close, near",近,近,adj,11,position,,,,,
+yuǎn,far,远,遠,adj,11,position,,,,,
+tàng,"hot (to touch: drink, plate)",烫,燙,adj,11,food,Zhè bēi shuǐ tài tàng le.,This glass of water is too hot.,这杯水太烫了。,這杯水太燙了。,热 is for weather or how you feel
+dànshì,but,但是,但是,conj,11,rules,Dànshì wàimiàn xià yǔ le.,But it's raining outside.,但是外面下雨了。,但是外面下雨了。,
+wàimiàn,outside,外面,外面,position,11,position,,,,,
+bú yào,don't want; don't!,不要,不要,v,11,verbs,,,,,"不想 is the softer, more polite 'I don't want'"
+bēi,cup / glass of (measure word),杯,杯,measure,11,quantity,Zhè bēi shuǐ bù duō yě bù shǎo.,This glass of water is neither too much nor too little.,这杯水不多也不少。,這杯水不多也不少。,
+zài wǒ jiā,at my place,在我家,在我家,phrase,12,position,,,,,
+bié,don't (do something),别,別,adv,12,rules,Bié shuō!,Don't say it!,别说！,別說！,
+yùndòng,"sport, exercise",运动,運動,n,12,sport,Nǐ zuì xǐhuan zuò shénme yùndòng?,What sport do you like best?,你最喜欢做什么运动？,你最喜歡做什麼運動？,
+tī zúqiú,to play football,踢足球,踢足球,v,12,sport,Tāmen xiàwǔ yào qù tī zúqiú.,They're going to play football this afternoon.,他们下午要去踢足球。,他們下午要去踢足球。,踢 tī = to kick
+dǎ lánqiú,to play basketball,打篮球,打籃球,v,12,sport,,,,,
+jiàoshì,classroom,教室,教室,n,12,learn,,,,,
+tāmen,they,他们,他們,pronoun,12,rules,,,,,
+jièshào,to introduce (a person),介绍,介紹,v,12,verbs,"Wǒ gěi nǐ jièshào yíxià, zhè shì wǒ de péngyou.",Let me introduce you: this is my friend.,我给你介绍一下，这是我的朋友。,我給你介紹一下，這是我的朋友。,your note says 'recommend a person': 介绍 is really 'introduce'
+tuījiàn,"to recommend (a thing, service)",推荐,推薦,v,12,verbs,"Fúwù búcuò, wǒ tuījiàn.","The service is good, I recommend it.",服务不错，我推荐。,服務不錯，我推薦。,
+fúwù,service,服务,服務,n,12,place,,,,,
+ba,particle: suggestion (let's…),吧,吧,particle,12,rules,Wǒmen zǒu ba!,Let's go!,我们走吧！,我們走吧！,"吧 mostly makes a suggestion ('let's', 'OK?'), not just an exclamation"
+duì … shuō,to say to (someone),对…说,對…說,pattern,13,verbs,Wǒ duì tā shuō: “Xièxie.”,I said to him: “Thanks.”,我对他说：“谢谢。”,我對他說：“謝謝。”,
+cì,time(s) (how often),次,次,measure,13,quantity,Wǒ qù guo Běijīng liǎng cì.,I've been to Beijing twice.,我去过北京两次。,我去過北京兩次。,"twice is 两次 liǎng cì, not 二次"
+gēn,and; with,跟,跟,conj,13,rules,Wǒ gēn tā yìqǐ qù.,I'm going with him.,我跟他一起去。,我跟他一起去。,跟 and 和 both mean 'and/with'
+píng,bottle (measure word),瓶,瓶,measure,13,quantity,Tā xiǎng mǎi yì píng jiǔ gěi bàba.,He wants to buy a bottle of wine for his dad.,他想买一瓶酒给爸爸。,他想買一瓶酒給爸爸。,your note ends at 'gěi…': I added 'dad' as an example
+jiǔ,"alcohol, wine",酒,酒,n,13,food,,,,,
+guǒzhī,fruit juice,果汁,果汁,n,13,drinks,Nǐ zuì xǐhuan hē shénme? – Guǒzhī.,What do you like to drink most? – Juice.,你最喜欢喝什么？– 果汁。,你最喜歡喝什麼？– 果汁。,
+xīguā zhī,watermelon juice,西瓜汁,西瓜汁,n,13,drinks,,,,,
+xīguā,watermelon,西瓜,西瓜,n,13,food,,,,,
+chéngzhī,orange juice,橙汁,橙汁,n,13,drinks,,,,,
+cǎoméi,strawberry,草莓,草莓,n,13,food,,,,,
+cǎoméi zhī,strawberry juice,草莓汁,草莓汁,n,13,drinks,,,,,
+lánméi,blueberry,蓝莓,藍莓,n,13,food,,,,,
+mángguǒ,mango,芒果,芒果,n,13,food,,,,,
+yēzi,coconut,椰子,椰子,n,13,food,,,,,"I read 'yē rou': 椰肉 yēròu is coconut flesh, coconut itself is 椰子 yēzi"
+dàitì,"to replace, to take the place of",代替,代替,v,14,verbs,Wǒ dàitì tā qù.,I'll go in his place.,我代替他去。,我代替他去。,"代替 is 'in place of someone/something', not a general 'instead of'"
+tiào,to jump,跳,跳,v,14,sport,,,,,
+tiàowǔ,to dance,跳舞,跳舞,v,14,activity,,,,,
+cǎi,to step on,踩,踩,v,14,verbs,Bié cǎi!,Don't step on it!,别踩！,別踩！,
+zhuōyǐ,tables and chairs,桌椅,桌椅,n,14,objects,,,,,
+huài,broken; bad,坏,壞,adj,14,objects,Jiù diànnǎo huài le.,The old computer broke.,旧电脑坏了。,舊電腦壞了。,坏了 = stops working (machines)
+pò,"torn, broken (cloth, glass)",破,破,adj,14,objects,Jiù yīfu pò le.,The old clothes are torn.,旧衣服破了。,舊衣服破了。,破了 = torn / cracked
+chǒngwù,pet,宠物,寵物,n,14,animals,Nǐ yǒu chǒngwù ma?,Do you have a pet?,你有宠物吗？,你有寵物嗎？,
+huáng,yellow,黄,黃,adj,14,colours,,,,,
+hóng,red,红,紅,adj,14,colours,Zuótiān wǒ chuān le yí jiàn hóng T xù.,Yesterday I wore a red T-shirt.,昨天我穿了一件红T恤。,昨天我穿了一件紅T恤。,
+lán,blue,蓝,藍,adj,14,colours,,,,,
+T xù,T-shirt,T恤,T恤,n,14,objects,,,,,I read 'hóng xù': T-shirt is T恤 (T xù)
+bīnguǎn,hotel,宾馆,賓館,n,14,place,,,,,
+gōngsī,company,公司,公司,n,14,work,,,,,
+Mǎdélǐ,Madrid,马德里,馬德里,n,14,place,,,,,
+cuò,wrong,错,錯,adj,14,rules,Wǒ mǎi cuò le.,I bought the wrong thing.,我买错了。,我買錯了。,verb + 错 = do it wrong
+gōngjīn,kilogram,公斤,公斤,measure,14,quantity,liǎng gōngjīn píngguǒ,two kilos of apples,两公斤苹果,兩公斤蘋果,
+xīwàng,to hope,希望,希望,v,14,verbs,Wǒ xīwàng jīntiān néng mǎi dào píngguǒ.,I hope I can get apples today.,我希望今天能买到苹果。,我希望今天能買到蘋果。,
+bān,class (group of students),班,班,n,14,learn,Wǒmen bān yǒu jiǔshí duō ge xuésheng.,Our class has over 90 students.,我们班有九十多个学生。,我們班有九十多個學生。,
+hǎochī,"tasty, delicious",好吃,好吃,adj,14,food,Wǒ juéde zuì hǎochī de shì Zhōngguó cài.,I think Chinese food is the most delicious.,我觉得最好吃的是中国菜。,我覺得最好吃的是中國菜。,
+yīnggāi,should,应该,應該,v,14,verbs,Nǐ yīnggāi duō yùndòng.,You should exercise more.,你应该多运动。,你應該多運動。,
+zhǔnbèi,"to prepare, to get ready",准备,準備,v,14,verbs,Wǒ zài zhǔnbèi wǎnfàn.,I'm making dinner.,我在准备晚饭。,我在準備晚飯。,
+dōu,"all, both; (with 每) without exception",都,都,adv,14,rules,Wǒ měi nián dōu qù Zhōngguó.,I go to China every year.,我每年都去中国。,我每年都去中國。,
+dì èr,second,第二,第二,number,14,quantity,,,,,
+dì èr tiān,the next day,第二天,第二天,n,14,timeframe,,,,,
+dì yī,first,第一,第一,number,16,quantity,Zhè shì wǒ dì yī cì lái Zhōngguó.,This is my first time in China.,这是我第一次来中国。,這是我第一次來中國。,
+shíjiān,time,时间,時間,n,15,timeframe,Wǒ méi shíjiān.,I don't have time.,我没时间。,我沒時間。,
+guo,(have) ever done (experience),过,過,particle,15,rules,Nǐ qù guo Shànghǎi ma?,Have you ever been to Shanghai?,你去过上海吗？,你去過上海嗎？,
+Shànghǎi,Shanghai,上海,上海,n,15,place,,,,,
+Bālí,Paris,巴黎,巴黎,n,15,place,,,,,
+suǒyǐ,"so, therefore",所以,所以,conj,15,rules,"Yīnwèi xià yǔ le, suǒyǐ wǒ bù chūqù.","Because it's raining, I'm not going out.",因为下雨了，所以我不出去。,因為下雨了，所以我不出去。,
+chàng gē,to sing,唱歌,唱歌,v,15,activity,,,,,
+yún,cloud,云,雲,n,15,weather,,,,,"your note had 'panorama' for yún: 云 is cloud, a view is 风景 fēngjǐng"
+qǐ de zǎo,to get up early,起得早,起得早,phrase,15,activity,,,,,
+shàngbān,to go to work,上班,上班,v,16,work,Jīntiān wǒ zài jiā shàngbān.,Today I'm working from home.,今天我在家上班。,今天我在家上班。,"班 here is a work shift, not a class"
+xiàbān,to finish work,下班,下班,v,16,work,,,,,
+kāishǐ,to start,开始,開始,v,16,verbs,Wǒ jiǔ diǎn kāishǐ gōngzuò.,I start work at 9.,我九点开始工作。,我九點開始工作。,
+qǐchuáng,to get up (out of bed),起床,起床,v,16,activity,Wǒ měitiān liù diǎn qǐchuáng.,I get up at 6 every day.,我每天六点起床。,我每天六點起床。,
+měi,every,每,每,pronoun,16,rules,Wǒ měi ge yuè dōu xǐ wǒ de chē.,I wash my car every month.,我每个月都洗我的车。,我每個月都洗我的車。,每 … 都 = every … without exception
+nǎ,which,哪,哪,question,16,questions,Nǐ xǐhuan chī nǎ zhǒng shuǐguǒ?,Which kind of fruit do you like?,你喜欢吃哪种水果？,你喜歡吃哪種水果？,
+zhǒng,"kind, type",种,種,measure,16,quantity,Māo shì yì zhǒng dòngwù.,A cat is a kind of animal.,猫是一种动物。,貓是一種動物。,
+dòngwù,animal,动物,動物,n,16,animals,,,,,
+yòng,to use,用,用,v,16,verbs,Nǐ zěnme yòng Hànyǔ shuō “banana”?,How do you say “banana” in Chinese?,你怎么用汉语说“banana”？,你怎麼用漢語說“banana”？,answer: 香蕉 xiāngjiāo
+xiāngjiāo,banana,香蕉,香蕉,n,16,food,,,,,
+zhōng,"middle, medium",中,中,adj,16,quantity,Wǒ yào yì bēi zhōng bēi de.,I'll have a medium cup.,我要一杯中杯的。,我要一杯中杯的。,
+dàgē,eldest brother,大哥,大哥,n,16,family,,,,,
+èrgē,second-oldest brother,二哥,二哥,n,16,family,,,,,
+xiǎodì,youngest brother,小弟,小弟,n,16,family,,,,,
+hǎojiǔ bú jiàn,long time no see,好久不见,好久不見,phrase,16,manners,,,,,I read 'méi jiàn le': 'haven't seen you for ages' is 好久不见
+jiǎnféi,to lose weight,减肥,減肥,v,16,body,Wǒ yīnggāi jiǎnféi.,I should lose some weight.,我应该减肥。,我應該減肥。,
+pǎobù,"to run, jog",跑步,跑步,v,16,sport,Wǒ měitiān zǎoshang pǎobù.,I go running every morning.,我每天早上跑步。,我每天早上跑步。,
+pàokù,parkour,跑酷,跑酷,n,16,sport,,,,,pǎokù → pàokù
+pǎo quān,to run laps,跑圈,跑圈,v,16,sport,,,,,
+bàozhǐ,newspaper,报纸,報紙,n,16,objects,Wǒ mǎi le yí fèn bàozhǐ.,I bought a newspaper.,我买了一份报纸。,我買了一份報紙。,
+fèn,"measure word for newspapers, portions",份,份,measure,16,quantity,,,,,your note said 'pile': it's the measure word for newspapers/portions
+língchén,early morning (after midnight),凌晨,凌晨,n,16,timeframe,"Wǒ língchén yī diǎn shuìjiào, bā diǎn qǐchuáng.",I go to sleep at 1 am and get up at 8.,我凌晨一点睡觉，八点起床。,我凌晨一點睡覺，八點起床。,shuì jué → shuìjiào
+shēngbìng,to get sick,生病,生病,v,16,body,Wǒ hěn shǎo shēngbìng.,I rarely get sick.,我很少生病。,我很少生病。,
+hěn shǎo,rarely,很少,很少,adv,16,timeframe,,,,,
+xǐ,to wash,洗,洗,v,16,verbs,,,,,
+zǎofàn,breakfast,早饭,早飯,n,16,food,,,,,
+cóng,from,从,從,prep,16,position,Wǒ cóng bàngōngshì chūqù hē chá.,I go out of the office for tea.,我从办公室出去喝茶。,我從辦公室出去喝茶。,
+bàngōngshì,office,办公室,辦公室,n,16,work,,,,,
+xiūxi,"to rest, have time off",休息,休息,v,16,activity,Nǐ shì bu shì míngtiān xiūxi?,"You're off tomorrow, right?",你是不是明天休息？,你是不是明天休息？,
+hòutiān,the day after tomorrow,后天,後天,n,16,timeframe,,,,,
+shì bu shì,is it (true) that…?,是不是,是不是,question,16,questions,"Nǐ hěn shǎo shēngbìng, shì bu shì xǐhuan yùndòng?",You rarely get sick. Is it because you like exercise?,你很少生病，是不是喜欢运动？,你很少生病，是不是喜歡運動？,

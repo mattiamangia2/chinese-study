@@ -150,5 +150,349 @@
 "s": "下雨了。/ 下雪了。/ 下大雨了。",
 "t": "下雨了。/ 下雪了。/ 下大雨了。",
 "note": ""
+},
+{
+"rule": "是…的: how/when something happened",
+"p": "Tā shì kāichē lái shāngdiàn de.",
+"e": "She drove to the shop.",
+"s": "她是开车来商店的。",
+"t": "她是開車來商店的。",
+"note": ""
+},
+{
+"rule": "是…的: how/when something happened",
+"p": "Tā shì zuò chūzūchē lái fàndiàn de.",
+"e": "She came to the restaurant by taxi.",
+"s": "她是坐出租车来饭店的。",
+"t": "她是坐計程車來飯店的。",
+"note": ""
+},
+{
+"rule": "是…的: how/when something happened",
+"p": "Mattia shì zuótiān qù kàn diànyǐng de.",
+"e": "It was yesterday that Mattia went to the movies.",
+"s": "Mattia是昨天去看电影的。",
+"t": "Mattia是昨天去看電影的。",
+"note": "subject + 是 + when/how/where/who + verb + 的: stresses the detail"
+},
+{
+"rule": "是…的: how/when something happened",
+"p": "Mattia zuótiān qù kàn le diànyǐng.",
+"e": "Mattia went to the movies yesterday.",
+"s": "Mattia昨天去看了电影。",
+"t": "Mattia昨天去看了電影。",
+"note": "subject + time + verb + 了 + noun: just says it happened"
+},
+{
+"rule": "time + 前 / 后: before / after a time",
+"p": "Wǒ sìshí fēnzhōng hòu huí jiā.",
+"e": "I'll go home in 40 minutes.",
+"s": "我四十分钟后回家。",
+"t": "我四十分鐘後回家。",
+"note": ""
+},
+{
+"rule": "最: the most",
+"p": "Dàwèi de Hànyǔ zuì hǎo.",
+"e": "David's Chinese is the best.",
+"s": "大卫的汉语最好。",
+"t": "大衛的漢語最好。",
+"note": ""
+},
+{
+"rule": "最: the most",
+"p": "Tā de yǎnjing zuì piàoliang.",
+"e": "Her eyes are the most beautiful (thing about her).",
+"s": "她的眼睛最漂亮。",
+"t": "她的眼睛最漂亮。",
+"note": "can compare with other people or with the rest of her"
+},
+{
+"rule": "最: the most",
+"p": "Zhège píngguǒ zuì dà.",
+"e": "This apple is the biggest.",
+"s": "这个苹果最大。",
+"t": "這個蘋果最大。",
+"note": ""
+},
+{
+"rule": "觉得…怎么样: asking an opinion",
+"p": "Nǐ juéde nàge diànyǐng zěnmeyàng?",
+"e": "What did you think of that movie?",
+"s": "你觉得那个电影怎么样？",
+"t": "你覺得那個電影怎麼樣？",
+"note": ""
+},
+{
+"rule": "觉得…怎么样: asking an opinion",
+"p": "Nàge diànyǐng nǐ juéde zěnmeyàng?",
+"e": "That movie, what did you think?",
+"s": "那个电影你觉得怎么样？",
+"t": "那個電影你覺得怎麼樣？",
+"note": "the topic can go first"
+},
+{
+"rule": "为什么…? – 因为…",
+"p": "Nǐ wèishénme bù lái? – Yīnwèi wǒ hěn máng.",
+"e": "Why aren't you coming? – Because I'm busy.",
+"s": "你为什么不来？– 因为我很忙。",
+"t": "你為什麼不來？– 因為我很忙。",
+"note": ""
+},
+{
+"rule": "A 离 B 很近 / 很远",
+"p": "Wǒ jiā lí xuéxiào hěn jìn.",
+"e": "My home is close to the school.",
+"s": "我家离学校很近。",
+"t": "我家離學校很近。",
+"note": ""
+},
+{
+"rule": "A 离 B 很近 / 很远",
+"p": "Běijīng lí Yìdàlì hěn yuǎn.",
+"e": "Beijing is far from Italy.",
+"s": "北京离意大利很远。",
+"t": "北京離義大利很遠。",
+"note": ""
+},
+{
+"rule": "烫 vs 热",
+"p": "Zhè bēi chá tài tàng le! / Jīntiān tài rè le!",
+"e": "This tea is too hot! / It's too hot today!",
+"s": "这杯茶太烫了！/ 今天太热了！",
+"t": "這杯茶太燙了！/ 今天太熱了！",
+"note": "烫 = hot to touch (drinks, food); 热 = weather, feeling hot"
+},
+{
+"rule": "不…也不…: neither … nor …",
+"p": "Jīntiān de tiānqì bù lěng yě bú rè.",
+"e": "Today's weather is neither cold nor hot.",
+"s": "今天的天气不冷也不热。",
+"t": "今天的天氣不冷也不熱。",
+"note": ""
+},
+{
+"rule": "不…也不…: neither … nor …",
+"p": "Tā jīntiān bù chī yě bù hē.",
+"e": "Today he's neither eating nor drinking.",
+"s": "他今天不吃也不喝。",
+"t": "他今天不吃也不喝。",
+"note": ""
+},
+{
+"rule": "首先…然后…最后…",
+"p": "Shǒuxiān chī fàn, ránhòu kàn diànyǐng, zuìhòu huí jiā.",
+"e": "First we eat, then watch a movie, and finally go home.",
+"s": "首先吃饭，然后看电影，最后回家。",
+"t": "首先吃飯，然後看電影，最後回家。",
+"note": ""
+},
+{
+"rule": "一点儿 vs 几个 vs 有点儿",
+"p": "Wǒ yǒudiǎnr rè.",
+"e": "I feel a bit hot.",
+"s": "我有点儿热。",
+"t": "我有點兒熱。",
+"note": "有点儿 + adjective; 一点儿 + noun"
+},
+{
+"rule": "和 / 跟 = and, with",
+"p": "Wǒ hé tā = Wǒ gēn tā",
+"e": "me and him / with him",
+"s": "我和他 = 我跟他",
+"t": "我和他 = 我跟他",
+"note": "跟…说 = talk to; 和…一起 = together with"
+},
+{
+"rule": "对…说: say to someone",
+"p": "Wǒ duì tā shuō: “Míngtiān jiàn.”",
+"e": "I said to him: “See you tomorrow.”",
+"s": "我对他说：“明天见。”",
+"t": "我對他說：“明天見。”",
+"note": ""
+},
+{
+"rule": "3 ways to ask yes/no",
+"p": "Nǐ yào bu yào chī píngguǒ? / Nǐ yào chī píngguǒ ma? / Nǐ chī bu chī píngguǒ?",
+"e": "Do you want an apple?",
+"s": "你要不要吃苹果？/ 你要吃苹果吗？/ 你吃不吃苹果？",
+"t": "你要不要吃蘋果？/ 你要吃蘋果嗎？/ 你吃不吃蘋果？",
+"note": "verb + 不 + verb is the casual way"
+},
+{
+"rule": "不要 vs 不想",
+"p": "Wǒ bù xiǎng qù.",
+"e": "I don't really want to go.",
+"s": "我不想去。",
+"t": "我不想去。",
+"note": "不要 is blunt ('I don't want / don't!'); 不想 is softer and politer"
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "Nǐ jiā yǒu jǐ kǒu rén?",
+"e": "How many people are in your family?",
+"s": "你家有几口人？",
+"t": "你家有幾口人？",
+"note": "几 = how many / a few (under 10)"
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "shí jǐ ge rén / sìshí jǐ ge rén",
+"e": "10-something people / 40-something people",
+"s": "十几个人 / 四十几个人",
+"t": "十幾個人 / 四十幾個人",
+"note": "十几 = 11 to 19; 四十几 = 41 to 49"
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "jǐ shí ge rén",
+"e": "a few dozen people (20 to 90)",
+"s": "几十个人",
+"t": "幾十個人",
+"note": ""
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "Wǒmen bān yǒu jiǔshí duō ge xuésheng.",
+"e": "Our class has over 90 students.",
+"s": "我们班有九十多个学生。",
+"t": "我們班有九十多個學生。",
+"note": "round number + 多 + measure word = 'more than'"
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "yí ge duō xīngqī / sān ge duō xiǎoshí / liǎng ge duō yuè",
+"e": "over a week / over 3 hours / over 2 months",
+"s": "一个多星期 / 三个多小时 / 两个多月",
+"t": "一個多星期 / 三個多小時 / 兩個多月",
+"note": "with 1 to 9: number + 个 + 多 + noun"
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "shí nián duō / shí duō nián",
+"e": "a bit over 10 years / 10-to-20 years",
+"s": "十年多 / 十多年",
+"t": "十年多 / 十多年",
+"note": "多 after the noun = just a bit more; 多 before = in the next ten"
+},
+{
+"rule": "坏了 vs 破了",
+"p": "Diànnǎo huài le. / Yīfu pò le.",
+"e": "The computer is broken. / The clothes are torn.",
+"s": "电脑坏了。/ 衣服破了。",
+"t": "電腦壞了。/ 衣服破了。",
+"note": "坏 = stops working; 破 = torn, cracked"
+},
+{
+"rule": "最: the most",
+"p": "Wǒ juéde zuì hǎochī de shì Zhōngguó cài.",
+"e": "I think Chinese food is the most delicious.",
+"s": "我觉得最好吃的是中国菜。",
+"t": "我覺得最好吃的是中國菜。",
+"note": ""
+},
+{
+"rule": "verb + 过: have ever done",
+"p": "Nǐ qù guo Shànghǎi ma? – Qù guo liǎng cì.",
+"e": "Have you ever been to Shanghai? – Twice.",
+"s": "你去过上海吗？– 去过两次。",
+"t": "你去過上海嗎？– 去過兩次。",
+"note": ""
+},
+{
+"rule": "verb + 过: have ever done",
+"p": "Nǐ chī guo jǐ cì Zhōngguó cài?",
+"e": "How many times have you eaten Chinese food?",
+"s": "你吃过几次中国菜？",
+"t": "你吃過幾次中國菜？",
+"note": "the 'how many times' goes after 过, before the noun"
+},
+{
+"rule": "verb + 过: have ever done",
+"p": "Wǒ kàn guo yí cì nàge shǒujī.",
+"e": "I've seen that phone once.",
+"s": "我看过一次那个手机。",
+"t": "我看過一次那個手機。",
+"note": ""
+},
+{
+"rule": "每…都: every (no exception)",
+"p": "Wǒ měi nián dōu qù Zhōngguó.",
+"e": "I go to China every year.",
+"s": "我每年都去中国。",
+"t": "我每年都去中國。",
+"note": ""
+},
+{
+"rule": "每…都: every (no exception)",
+"p": "Wǒ měi ge xīngqī dōu zài jiā gōngzuò sì tiān.",
+"e": "Every week I work from home four days.",
+"s": "我每个星期都在家工作四天。",
+"t": "我每個星期都在家工作四天。",
+"note": "your note had '4 cì': for days use 天"
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "sān qiān duō kuài / èrshí'èr ge duō xiǎoshí",
+"e": "over 3,000 yuan / over 22 hours",
+"s": "三千多块 / 二十二个多小时",
+"t": "三千多塊 / 二十二個多小時",
+"note": ""
+},
+{
+"rule": "几 and 多: rough numbers",
+"p": "shí ge duō yuè",
+"e": "a bit over 10 months",
+"s": "十个多月",
+"t": "十個多月",
+"note": "months need 个: 十个多月, not 十月多 (十月 = October)"
+},
+{
+"rule": "从 … 出去: go out from",
+"p": "Wǒ cóng jiā li chūqù pǎobù.",
+"e": "I go out of the house to run.",
+"s": "我从家里出去跑步。",
+"t": "我從家裡出去跑步。",
+"note": ""
+},
+{
+"rule": "想 vs 要",
+"p": "Wǒ xiǎng qù. / Wǒ yào qù.",
+"e": "I'd like to go. / I'm going (I want to and will).",
+"s": "我想去。/ 我要去。",
+"t": "我想去。/ 我要去。",
+"note": "要 is stronger: you want it and you'll do it"
+},
+{
+"rule": "是不是: checking a guess",
+"p": "Nǐ shì bu shì míngtiān xiūxi?",
+"e": "You're off tomorrow, aren't you?",
+"s": "你是不是明天休息？",
+"t": "你是不是明天休息？",
+"note": ""
+},
+{
+"rule": "工作 / 上班 / 下班",
+"p": "Wǒ jiǔ diǎn shàngbān, liù diǎn xiàbān.",
+"e": "I start work at 9 and finish at 6.",
+"s": "我九点上班，六点下班。",
+"t": "我九點上班，六點下班。",
+"note": "工作 = work in general; 上班 = go to work; 下班 = finish work; 开始工作 = start working"
+},
+{
+"rule": "因为…所以…: because … so …",
+"p": "Yìdàlì lí Bālí hěn yuǎn, suǒyǐ wǒmen zuò fēijī qù Bālí.",
+"e": "Italy is far from Paris, so we flew to Paris.",
+"s": "意大利离巴黎很远，所以我们坐飞机去巴黎。",
+"t": "義大利離巴黎很遠，所以我們坐飛機去巴黎。",
+"note": ""
+},
+{
+"rule": "verb + 得 + how",
+"p": "Tā pǎo de hěn kuài.",
+"e": "He runs very fast.",
+"s": "他跑得很快。",
+"t": "他跑得很快。",
+"note": "not 跑步很快: with 得 use 跑 (or 跑步跑得很快)"
 }
 ]

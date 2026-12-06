@@ -11,8 +11,8 @@
 2,
 3,
 164,
-181,
-191
+311,
+321
 ],
 "new": []
 },
@@ -29,11 +29,11 @@
 69,
 112,
 119,
-180,
-181,
-184,
-195,
-221
+310,
+311,
+314,
+325,
+350
 ],
 "new": []
 },
@@ -47,11 +47,11 @@
 "words": [
 28,
 79,
-180,
-181,
-206,
-223,
-230
+310,
+311,
+335,
+352,
+359
 ],
 "new": []
 },
@@ -68,9 +68,9 @@
 37,
 76,
 77,
-180,
-192,
-219
+310,
+322,
+348
 ],
 "new": []
 },
@@ -83,10 +83,10 @@
 "e": "Excuse me, how do you read this character?",
 "words": [
 75,
-196,
-207,
-218,
-219
+326,
+336,
+347,
+348
 ],
 "new": []
 },
@@ -102,9 +102,9 @@
 70,
 89,
 148,
-185,
-186,
-191
+315,
+316,
+321
 ],
 "new": []
 },
@@ -119,8 +119,8 @@
 5,
 31,
 148,
-180,
-191
+310,
+321
 ],
 "new": []
 },
@@ -136,10 +136,10 @@
 78,
 107,
 117,
-180,
-182,
-184,
-201
+310,
+312,
+314,
+331
 ],
 "new": []
 },
@@ -154,11 +154,11 @@
 68,
 69,
 70,
-180,
-181,
-185,
-205,
-225
+310,
+311,
+315,
+334,
+354
 ],
 "new": []
 },
@@ -172,11 +172,11 @@
 "words": [
 71,
 74,
-180,
-185,
-200,
-203,
-221
+310,
+315,
+330,
+332,
+350
 ],
 "new": []
 },
@@ -192,12 +192,12 @@
 73,
 107,
 108,
-180,
-185,
-200,
-203,
-204,
-221
+310,
+315,
+330,
+332,
+333,
+350
 ],
 "new": []
 },
@@ -215,7 +215,8 @@
 39,
 40,
 41,
-180
+202,
+310
 ],
 "new": [
 {
@@ -223,12 +224,6 @@
 "t": "住",
 "p": "zhu4",
 "e": "to live; to dwell; to stay; to reside; to stop; (suffix indicating firmness,…"
-},
-{
-"s": "意大利",
-"t": "義大利",
-"p": "Yi4 da4 li4",
-"e": "Italy"
 }
 ]
 },
@@ -243,10 +238,10 @@
 13,
 42,
 145,
-180,
-189,
-190,
-202
+267,
+310,
+319,
+320
 ],
 "new": []
 },
@@ -262,12 +257,12 @@
 44,
 46,
 72,
-180,
-182,
-191,
-192,
-206,
-226
+310,
+312,
+321,
+322,
+335,
+355
 ],
 "new": []
 },
@@ -283,10 +278,10 @@
 10,
 11,
 58,
-205,
-222,
-223,
-230
+334,
+351,
+352,
+359
 ],
 "new": []
 },
@@ -304,10 +299,10 @@
 86,
 87,
 88,
-180,
-181,
-186,
-191
+310,
+311,
+316,
+321
 ],
 "new": []
 },
@@ -325,8 +320,8 @@
 103,
 104,
 105,
-183,
-187
+313,
+317
 ],
 "new": []
 },
@@ -341,8 +336,8 @@
 51,
 127,
 128,
-181,
-187
+311,
+317
 ],
 "new": []
 },
@@ -359,8 +354,8 @@
 28,
 47,
 48,
-180,
-187
+310,
+317
 ],
 "new": [
 {
@@ -382,9 +377,9 @@
 52,
 53,
 167,
-180,
-189,
-192
+310,
+319,
+322
 ],
 "new": []
 },
@@ -400,17 +395,12 @@
 21,
 49,
 57,
-180,
-202
+267,
+283,
+310,
+327
 ],
-"new": [
-{
-"s": "每天",
-"t": "每天",
-"p": "mei3 tian1",
-"e": "every day; everyday"
-}
-]
+"new": []
 },
 {
 "id": 21,
@@ -422,9 +412,9 @@
 "words": [
 34,
 91,
-180,
-217,
-225
+310,
+346,
+354
 ],
 "new": [
 {
@@ -448,7 +438,7 @@
 60,
 102,
 105,
-180
+310
 ],
 "new": []
 },
@@ -463,8 +453,8 @@
 54,
 125,
 126,
-184,
-221
+314,
+350
 ],
 "new": []
 },
@@ -478,9 +468,9 @@
 "words": [
 55,
 82,
-184,
-205,
-210
+314,
+334,
+339
 ],
 "new": []
 },
@@ -496,8 +486,8 @@
 7,
 8,
 90,
-180,
-181
+310,
+311
 ],
 "new": []
 },
@@ -512,8 +502,8 @@
 85,
 92,
 93,
-196,
-219
+326,
+348
 ],
 "new": []
 },
@@ -531,8 +521,8 @@
 84,
 85,
 110,
-180,
-200
+310,
+330
 ],
 "new": []
 },
@@ -549,20 +539,15 @@
 35,
 81,
 109,
-183,
-187,
-188,
-189,
-190,
-220
+230,
+313,
+317,
+318,
+319,
+320,
+349
 ],
 "new": [
-{
-"s": "吧",
-"t": "吧",
-"p": "ba1",
-"e": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe…"
-},
 {
 "s": "啊",
 "t": "啊",
@@ -615,7 +600,7 @@
 30,
 124,
 146,
-221
+350
 ],
 "new": [
 {
@@ -641,9 +626,9 @@
 114,
 124,
 130,
-180,
-181,
-221
+310,
+311,
+350
 ],
 "new": []
 },
@@ -663,7 +648,7 @@
 94,
 100,
 134,
-180
+310
 ],
 "new": []
 },
@@ -681,8 +666,8 @@
 64,
 115,
 116,
-180,
-189
+310,
+319
 ],
 "new": [
 {
@@ -726,10 +711,10 @@
 31,
 33,
 34,
-180,
-181,
-184,
-218
+310,
+311,
+314,
+347
 ],
 "new": []
 },
@@ -744,17 +729,11 @@
 31,
 67,
 95,
-183,
-187
+230,
+313,
+317
 ],
-"new": [
-{
-"s": "吧",
-"t": "吧",
-"p": "ba1",
-"e": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe…"
-}
-]
+"new": []
 },
 {
 "id": 37,
@@ -770,10 +749,10 @@
 97,
 98,
 162,
-185,
-189,
-191,
-194
+315,
+319,
+321,
+324
 ],
 "new": [
 {
@@ -796,8 +775,8 @@
 31,
 32,
 128,
-180,
-187
+310,
+317
 ],
 "new": []
 },
@@ -813,8 +792,8 @@
 96,
 113,
 132,
-185,
-221
+315,
+350
 ],
 "new": []
 },
@@ -828,8 +807,8 @@
 "words": [
 62,
 67,
-183,
-221
+313,
+350
 ],
 "new": [
 {
@@ -850,10 +829,10 @@
 "words": [
 118,
 120,
-180,
-184,
-198,
-199
+310,
+314,
+328,
+329
 ],
 "new": []
 },
@@ -868,9 +847,9 @@
 13,
 121,
 122,
-183,
-189,
-190
+313,
+319,
+320
 ],
 "new": [
 {
@@ -894,17 +873,11 @@
 93,
 123,
 138,
-182,
-186
+258,
+312,
+316
 ],
-"new": [
-{
-"s": "公司",
-"t": "公司",
-"p": "gong1 si1",
-"e": "company; firm; corporation; CL:家[jia1]"
-}
-]
+"new": []
 },
 {
 "id": 44,
@@ -921,9 +894,9 @@
 24,
 137,
 138,
-180,
-181,
-187
+310,
+311,
+317
 ],
 "new": []
 },
@@ -938,9 +911,9 @@
 13,
 99,
 121,
-181,
-185,
-191
+311,
+315,
+321
 ],
 "new": []
 },
@@ -957,7 +930,7 @@
 14,
 15,
 144,
-189
+319
 ],
 "new": []
 },
@@ -975,8 +948,8 @@
 87,
 143,
 147,
-180,
-192
+310,
+322
 ],
 "new": []
 },
@@ -993,10 +966,10 @@
 129,
 145,
 147,
-180,
-181,
-190,
-192
+310,
+311,
+320,
+322
 ],
 "new": [
 {
@@ -1017,8 +990,8 @@
 "words": [
 72,
 142,
-180,
-192
+310,
+322
 ],
 "new": [
 {
@@ -1054,8 +1027,8 @@
 144,
 146,
 162,
-215,
-221
+344,
+350
 ],
 "new": []
 },
@@ -1070,10 +1043,10 @@
 10,
 65,
 66,
-205,
-222,
-229,
-230
+334,
+351,
+358,
+359
 ],
 "new": []
 },
@@ -1090,7 +1063,7 @@
 76,
 77,
 117,
-183
+313
 ],
 "new": [
 {
@@ -1114,9 +1087,9 @@
 17,
 18,
 78,
-180,
-184,
-193
+310,
+314,
+323
 ],
 "new": []
 },
@@ -1134,7 +1107,7 @@
 24,
 25,
 26,
-180
+310
 ],
 "new": []
 },
@@ -1153,9 +1126,9 @@
 61,
 64,
 106,
-180,
-181,
-191
+310,
+311,
+321
 ],
 "new": []
 },
@@ -1171,8 +1144,8 @@
 12,
 28,
 141,
-180,
-181
+310,
+311
 ],
 "new": []
 },
@@ -1188,10 +1161,10 @@
 7,
 94,
 140,
-181,
-185,
-191,
-208
+311,
+315,
+321,
+337
 ],
 "new": []
 },
@@ -1206,11 +1179,11 @@
 69,
 139,
 140,
-181,
-185,
-205,
-209,
-221
+311,
+315,
+334,
+338,
+350
 ],
 "new": []
 },
@@ -1228,8 +1201,8 @@
 90,
 124,
 126,
-181,
-212
+311,
+341
 ],
 "new": []
 },
@@ -1246,7 +1219,7 @@
 109,
 134,
 141,
-183
+313
 ],
 "new": []
 },
@@ -1278,9 +1251,9 @@
 7,
 66,
 133,
-183,
-187,
-208
+313,
+317,
+337
 ],
 "new": []
 },
@@ -1295,9 +1268,9 @@
 28,
 80,
 108,
-181,
-206,
-224
+311,
+335,
+353
 ],
 "new": []
 },
@@ -1314,8 +1287,8 @@
 50,
 96,
 113,
-180,
-221
+310,
+350
 ],
 "new": []
 },
@@ -1334,8 +1307,8 @@
 106,
 117,
 131,
-180,
-197
+310,
+327
 ],
 "new": []
 },
@@ -1351,9 +1324,9 @@
 55,
 143,
 144,
-189,
-190,
-192
+319,
+320,
+322
 ],
 "new": [
 {
@@ -1375,7 +1348,7 @@
 13,
 15,
 145,
-181
+311
 ],
 "new": []
 },
@@ -1391,9 +1364,9 @@
 70,
 89,
 148,
-185,
-191,
-232
+315,
+321,
+361
 ],
 "new": []
 },
@@ -1423,8 +1396,8 @@
 5,
 102,
 105,
-180,
-191
+310,
+321
 ],
 "new": []
 },
@@ -1441,9 +1414,9 @@
 27,
 94,
 112,
-180,
-203,
-221
+310,
+332,
+350
 ],
 "new": []
 },
@@ -1459,10 +1432,10 @@
 164,
 168,
 169,
-181,
-190,
-191,
-233
+311,
+320,
+321,
+362
 ],
 "new": []
 },
@@ -1477,16 +1450,10 @@
 28,
 87,
 160,
-183
+230,
+313
 ],
-"new": [
-{
-"s": "吧",
-"t": "吧",
-"p": "ba1",
-"e": "bar (loanword) (serving drinks, or providing Internet access etc); to puff (on a pipe…"
-}
-]
+"new": []
 },
 {
 "id": 74,
@@ -1503,8 +1470,8 @@
 135,
 158,
 161,
-180,
-192
+310,
+322
 ],
 "new": []
 },
@@ -1521,9 +1488,9 @@
 171,
 174,
 175,
-180,
-189,
-234
+310,
+319,
+363
 ],
 "new": []
 },
@@ -1539,9 +1506,11 @@
 135,
 155,
 179,
-180,
-184,
-202
+267,
+283,
+310,
+314,
+327
 ],
 "new": [
 {
@@ -1555,12 +1524,6 @@
 "t": "生",
 "p": "sheng1",
 "e": "to be born; to give birth; life; to grow; raw; uncooked; student"
-},
-{
-"s": "每天",
-"t": "每天",
-"p": "mei3 tian1",
-"e": "every day; everyday"
 }
 ]
 },
@@ -1579,8 +1542,8 @@
 176,
 177,
 178,
-180,
-181
+310,
+311
 ],
 "new": []
 },
@@ -1595,8 +1558,8 @@
 59,
 151,
 152,
-183,
-188
+313,
+318
 ],
 "new": [
 {
@@ -1620,8 +1583,8 @@
 139,
 140,
 165,
-181,
-185
+311,
+315
 ],
 "new": []
 },
@@ -1637,9 +1600,9 @@
 13,
 170,
 171,
-180,
-188,
-201
+310,
+318,
+331
 ],
 "new": []
 },
@@ -1657,8 +1620,8 @@
 147,
 172,
 175,
-189,
-219
+319,
+348
 ],
 "new": [
 {
@@ -1688,9 +1651,9 @@
 27,
 124,
 173,
-180,
-203,
-221
+310,
+332,
+350
 ],
 "new": []
 },
@@ -1721,9 +1684,9 @@
 "words": [
 28,
 156,
-181,
-185,
-191
+311,
+315,
+321
 ],
 "new": [
 {
@@ -1745,18 +1708,1621 @@
 117,
 154,
 162,
-163,
+263,
+302,
+313,
+315,
+319
+],
+"new": []
+},
+{
+"id": 86,
+"sit": "Time and plans",
+"s": "圣诞节快到了，你有什么计划吗？",
+"t": "聖誕節快到了，你有什麼計劃嗎？",
+"p": "Shèngdàn jié kuài dào le, nǐ yǒu shénme jìhuà ma?",
+"e": "Christmas is almost here. Do you have any plans?",
+"words": [
+28,
+90,
+180,
+182,
 183,
-185,
-189
+311,
+315,
+321
 ],
 "new": [
 {
-"s": "班",
-"t": "班",
-"p": "ban1",
-"e": "team; class; grade; (military) squad; work shift; CL:個|个[ge4]; classifier for groups…"
+"s": "快",
+"t": "快",
+"p": "kuai4",
+"e": "rapid; quick; speed; rate; soon; almost; to make haste; clever; sharp (of knives or…"
 }
 ]
+},
+{
+"id": 87,
+"sit": "Family",
+"s": "今天我要去看望我的家人。",
+"t": "今天我要去看望我的家人。",
+"p": "Jīntiān wǒ yào qù kànwàng wǒ de jiārén.",
+"e": "Today I'm going to visit my family.",
+"words": [
+13,
+55,
+168,
+184,
+185,
+310,
+317
+],
+"new": []
+},
+{
+"id": 88,
+"sit": "Time and plans",
+"s": "我一个小时后回家。",
+"t": "我一個小時後回家。",
+"p": "Wǒ yí ge xiǎoshí hòu huí jiā.",
+"e": "I'll go home in an hour.",
+"words": [
+133,
+189,
+190,
+310,
+332,
+350
+],
+"new": []
+},
+{
+"id": 89,
+"sit": "Travel and transport",
+"s": "她是开车来商店的。",
+"t": "她是開車來商店的。",
+"p": "Tā shì kāichē lái shāngdiàn de.",
+"e": "She drove to the shop.",
+"words": [
+13,
+19,
+34,
+44,
+112,
+314
+],
+"new": []
+},
+{
+"id": 90,
+"sit": "Travel and transport",
+"s": "他是和女朋友一起来饭店的。",
+"t": "他是和女朋友一起來飯店的。",
+"p": "Tā shì hé nǚ péngyou yìqǐ lái fàndiàn de.",
+"e": "He came to the restaurant with his girlfriend.",
+"words": [
+13,
+34,
+109,
+191,
+193,
+312,
+314,
+330
+],
+"new": []
+},
+{
+"id": 91,
+"sit": "Meeting people",
+"s": "你的汉语怎么样？– 一般般，还不错。",
+"t": "你的漢語怎麼樣？– 一般般，還不錯。",
+"p": "Nǐ de Hànyǔ zěnmeyàng? – Yìbānbān, hái búcuò.",
+"e": "How's your Chinese? – So-so, not bad.",
+"words": [
+13,
+15,
+35,
+196,
+197,
+311
+],
+"new": [
+{
+"s": "还",
+"t": "還",
+"p": "hai2",
+"e": "still; still in progress; still more; yet; even more; in addition; fairly; passably…"
+}
+]
+},
+{
+"id": 92,
+"sit": "Food and shopping",
+"s": "多吃点儿！",
+"t": "多吃點兒！",
+"p": "Duō chī diǎnr!",
+"e": "Eat more!",
+"words": [
+195
+],
+"new": []
+},
+{
+"id": 93,
+"sit": "Travel and transport",
+"s": "什么时候去意大利旅游最好？– 五月。",
+"t": "什麼時候去義大利旅遊最好？– 五月。",
+"p": "Shénme shíhou qù Yìdàlì lǚyóu zuì hǎo? – Wǔ yuè.",
+"e": "When's the best time to visit Italy? – May.",
+"words": [
+127,
+128,
+202,
+209,
+317,
+339,
+354
+],
+"new": []
+},
+{
+"id": 94,
+"sit": "Weather and health",
+"s": "一月北京的天气太冷了，七月太热了。",
+"t": "一月北京的天氣太冷了，七月太熱了。",
+"p": "Yī yuè Běijīng de tiānqì tài lěng le, qī yuè tài rè le.",
+"e": "In January Beijing is too cold; in July it's too hot.",
+"words": [
+13,
+14,
+28,
+143,
+144,
+147,
+201,
+339,
+350,
+356
+],
+"new": []
+},
+{
+"id": 95,
+"sit": "Meeting people",
+"s": "我的中国朋友会写很多汉字。",
+"t": "我的中國朋友會寫很多漢字。",
+"p": "Wǒ de Zhōngguó péngyou huì xiě hěn duō Hànzì.",
+"e": "My Chinese friend can write lots of characters.",
+"words": [
+1,
+13,
+24,
+76,
+77,
+162,
+192,
+310,
+319
+],
+"new": []
+},
+{
+"id": 96,
+"sit": "Time and plans",
+"s": "你觉得那个电影怎么样？– 很好玩！",
+"t": "你覺得那個電影怎麼樣？– 很好玩！",
+"p": "Nǐ juéde nàge diànyǐng zěnmeyàng? – Hěn hǎowán!",
+"e": "What did you think of that movie? – Really fun!",
+"words": [
+15,
+103,
+130,
+208,
+311,
+319,
+349
+],
+"new": []
+},
+{
+"id": 97,
+"sit": "Sport",
+"s": "你最喜欢做什么运动？– 我最喜欢游泳。",
+"t": "你最喜歡做什麼運動？– 我最喜歡游泳。",
+"p": "Nǐ zuì xǐhuan zuò shénme yùndòng? – Wǒ zuì xǐhuan yóuyǒng.",
+"e": "What sport do you like best? – Swimming.",
+"words": [
+23,
+90,
+174,
+200,
+210,
+222,
+310,
+311
+],
+"new": []
+},
+{
+"id": 98,
+"sit": "Sport",
+"s": "他们下午要去踢足球，我们也去吧！",
+"t": "他們下午要去踢足球，我們也去吧！",
+"p": "Tāmen xiàwǔ yào qù tī zúqiú, wǒmen yě qù ba!",
+"e": "They're going to play football this afternoon. Let's go too!",
+"words": [
+58,
+168,
+223,
+226,
+230,
+313,
+317,
+331
+],
+"new": []
+},
+{
+"id": 99,
+"sit": "Sport",
+"s": "我在教室里看到了一个同学，他喜欢打篮球。",
+"t": "我在教室裡看到了一個同學，他喜歡打籃球。",
+"p": "Wǒ zài jiàoshì li kàndào le yí ge tóngxué, tā xǐhuan dǎ lánqiú.",
+"e": "In the classroom I saw a classmate; he likes playing basketball.",
+"words": [
+20,
+28,
+78,
+106,
+140,
+174,
+224,
+225,
+310,
+312,
+332,
+350
+],
+"new": []
+},
+{
+"id": 100,
+"sit": "Around town",
+"s": "我家离超市很近，离学校很远。",
+"t": "我家離超市很近，離學校很遠。",
+"p": "Wǒ jiā lí chāoshì hěn jìn, lí xuéxiào hěn yuǎn.",
+"e": "My home is close to the supermarket and far from school.",
+"words": [
+22,
+69,
+110,
+212,
+213,
+214,
+310,
+319
+],
+"new": []
+},
+{
+"id": 101,
+"sit": "Food and shopping",
+"s": "小心，这杯茶太烫了！",
+"t": "小心，這杯茶太燙了！",
+"p": "Xiǎoxīn, zhè bēi chá tài tàng le!",
+"e": "Careful, this tea is too hot!",
+"words": [
+8,
+16,
+28,
+43,
+147,
+215,
+219
+],
+"new": []
+},
+{
+"id": 102,
+"sit": "Weather and health",
+"s": "我想出去，但是外面下雨了。",
+"t": "我想出去，但是外面下雨了。",
+"p": "Wǒ xiǎng chūqù, dànshì wàimiàn xià yǔ le.",
+"e": "I want to go out, but it's raining outside.",
+"words": [
+6,
+28,
+87,
+156,
+216,
+217,
+310
+],
+"new": []
+},
+{
+"id": 103,
+"sit": "Food and shopping",
+"s": "这个苹果不大也不小，最好吃。",
+"t": "這個蘋果不大也不小，最好吃。",
+"p": "Zhège píngguǒ bú dà yě bù xiǎo, zuì hǎochī.",
+"e": "This apple is neither big nor small, and it's the tastiest.",
+"words": [
+84,
+209,
+318,
+322,
+331,
+348
+],
+"new": [
+{
+"s": "大",
+"t": "大",
+"p": "da4",
+"e": "big; large; great; older (than another person); eldest (as in 大姐[da4 jie3]); greatly;…"
+},
+{
+"s": "小",
+"t": "小",
+"p": "xiao3",
+"e": "small; tiny; few; young"
+}
+]
+},
+{
+"id": 104,
+"sit": "Food and shopping",
+"s": "这家饭店的服务不错，我推荐。",
+"t": "這家飯店的服務不錯，我推薦。",
+"p": "Zhè jiā fàndiàn de fúwù búcuò, wǒ tuījiàn.",
+"e": "This restaurant's service is good, I recommend it.",
+"words": [
+13,
+16,
+35,
+69,
+109,
+228,
+229,
+310
+],
+"new": []
+},
+{
+"id": 105,
+"sit": "Meeting people",
+"s": "我给你介绍一下，这是我的朋友。",
+"t": "我給你介紹一下，這是我的朋友。",
+"p": "Wǒ gěi nǐ jièshào yíxià, zhè shì wǒ de péngyou.",
+"e": "Let me introduce you: this is my friend.",
+"words": [
+13,
+16,
+62,
+178,
+192,
+227,
+310,
+311,
+314,
+350
+],
+"new": []
+},
+{
+"id": 106,
+"sit": "Food and shopping",
+"s": "你要不要喝一点儿酒？– 不想，谢谢。",
+"t": "你要不要喝一點兒酒？– 不想，謝謝。",
+"p": "Nǐ yào bu yào hē yìdiǎnr jiǔ? – Bù xiǎng, xièxie.",
+"e": "Would you like a little wine? – No thanks.",
+"words": [
+6,
+7,
+164,
+168,
+218,
+235,
+311,
+322,
+362
+],
+"new": []
+},
+{
+"id": 107,
+"sit": "Time and plans",
+"s": "我去过北京两次。",
+"t": "我去過北京兩次。",
+"p": "Wǒ qù guo Běijīng liǎng cì.",
+"e": "I've been to Beijing twice.",
+"words": [
+201,
+232,
+272,
+310,
+317,
+333
+],
+"new": []
+},
+{
+"id": 108,
+"sit": "Meeting people",
+"s": "我对他说：“别说了，我们一起去吧！”",
+"t": "我對他說：“別說了，我們一起去吧！”",
+"p": "Wǒ duì tā shuō: “Bié shuō le, wǒmen yìqǐ qù ba!”",
+"e": "I said to him: “Stop talking, let's go together!”",
+"words": [
+2,
+28,
+191,
+221,
+230,
+310,
+312,
+313,
+317
+],
+"new": [
+{
+"s": "对",
+"t": "對",
+"p": "dui4",
+"e": "right; correct; towards; at; for; concerning; regarding; to treat (sb a certain way);…"
+}
+]
+},
+{
+"id": 109,
+"sit": "Time and plans",
+"s": "首先吃饭，然后看电影，最后回家。",
+"t": "首先吃飯，然後看電影，最後回家。",
+"p": "Shǒuxiān chī fàn, ránhòu kàn diànyǐng, zuìhòu huí jiā.",
+"e": "First we eat, then watch a movie, and finally go home.",
+"words": [
+103,
+105,
+186,
+187,
+188,
+189,
+318
+],
+"new": [
+{
+"s": "饭",
+"t": "飯",
+"p": "fan4",
+"e": "cooked rice; CL:碗[wan3]; meal; CL:頓|顿[dun4]; (loanword) fan; devotee"
+}
+]
+},
+{
+"id": 110,
+"sit": "At school",
+"s": "你听见老师说什么了吗？",
+"t": "你聽見老師說什麼了嗎？",
+"p": "Nǐ tīngjiàn lǎoshī shuō shénme le ma?",
+"e": "Did you hear what the teacher said?",
+"words": [
+2,
+28,
+90,
+117,
+199,
+311,
+321
+],
+"new": []
+},
+{
+"id": 111,
+"sit": "Food and shopping",
+"s": "你最喜欢喝什么？– 我最喜欢喝西瓜汁。",
+"t": "你最喜歡喝什麼？– 我最喜歡喝西瓜汁。",
+"p": "Nǐ zuì xǐhuan hē shénme? – Wǒ zuì xǐhuan hē xīguā zhī.",
+"e": "What do you like to drink most? – Watermelon juice.",
+"words": [
+7,
+90,
+174,
+200,
+237,
+310,
+311
+],
+"new": []
+},
+{
+"id": 112,
+"sit": "Food and shopping",
+"s": "我要一杯橙汁，不要草莓汁。",
+"t": "我要一杯橙汁，不要草莓汁。",
+"p": "Wǒ yào yì bēi chéngzhī, bú yào cǎoméi zhī.",
+"e": "I'll have an orange juice, not strawberry.",
+"words": [
+168,
+218,
+219,
+239,
+241,
+310,
+350
+],
+"new": []
+},
+{
+"id": 113,
+"sit": "Food and shopping",
+"s": "我买错了：我想买两公斤苹果，可是买了一个西瓜。",
+"t": "我買錯了：我想買兩公斤蘋果，可是買了一個西瓜。",
+"p": "Wǒ mǎi cuò le: wǒ xiǎng mǎi liǎng gōngjīn píngguǒ, kěshì mǎi le yí ge xīguā.",
+"e": "I bought the wrong thing: I wanted two kilos of apples but bought a watermelon.",
+"words": [
+6,
+27,
+28,
+84,
+238,
+260,
+261,
+310,
+332,
+333,
+350
+],
+"new": [
+{
+"s": "可是",
+"t": "可是",
+"p": "ke3 shi4",
+"e": "but; however; (used for emphasis) indeed"
+}
+]
+},
+{
+"id": 114,
+"sit": "Work",
+"s": "星期一晚上八点的时候，我去了马德里的宾馆，因为我的公司要我去。",
+"t": "星期一晚上八點的時候，我去了馬德里的賓館，因為我的公司要我去。",
+"p": "Xīngqīyī wǎnshang bā diǎn de shíhou, wǒ qù le Mǎdélǐ de bīnguǎn, yīnwèi wǒ de gōngsī yào wǒ qù.",
+"e": "On Monday at 8 pm I went to a hotel in Madrid, because my company wanted me to go.",
+"words": [
+10,
+13,
+28,
+59,
+135,
+138,
+168,
+257,
+258,
+259,
+310,
+317,
+340,
+350,
+357
+],
+"new": []
+},
+{
+"id": 115,
+"sit": "Food and shopping",
+"s": "在马德里，我买了一个牛肉菜给我的哥哥。",
+"t": "在馬德里，我買了一個牛肉菜給我的哥哥。",
+"p": "Zài Mǎdélǐ, wǒ mǎi le yí ge niúròu cài gěi wǒ de gēge.",
+"e": "In Madrid I bought a beef dish for my older brother.",
+"words": [
+13,
+20,
+25,
+27,
+28,
+71,
+178,
+259,
+310,
+332,
+343,
+350
+],
+"new": []
+},
+{
+"id": 116,
+"sit": "Family",
+"s": "你有宠物吗？– 有，我有一只黄猫。",
+"t": "你有寵物嗎？– 有，我有一隻黃貓。",
+"p": "Nǐ yǒu chǒngwù ma? – Yǒu, wǒ yǒu yì zhī huáng māo.",
+"e": "Do you have a pet? – Yes, a ginger cat.",
+"words": [
+139,
+171,
+252,
+253,
+310,
+311,
+315,
+321,
+350
+],
+"new": []
+},
+{
+"id": 117,
+"sit": "Around town",
+"s": "别踩桌椅！",
+"t": "別踩桌椅！",
+"p": "Bié cǎi zhuōyǐ!",
+"e": "Don't stand on the tables and chairs!",
+"words": [
+221,
+248,
+249
+],
+"new": []
+},
+{
+"id": 118,
+"sit": "Around town",
+"s": "我的旧电脑坏了，我想买一台新的。",
+"t": "我的舊電腦壞了，我想買一臺新的。",
+"p": "Wǒ de jiù diànnǎo huài le, wǒ xiǎng mǎi yì tái xīn de.",
+"e": "My old computer broke; I want to buy a new one.",
+"words": [
+6,
+13,
+27,
+28,
+101,
+114,
+124,
+211,
+250,
+310,
+350
+],
+"new": []
+},
+{
+"id": 119,
+"sit": "Around town",
+"s": "今天晚上我们一起去跳舞吧！",
+"t": "今天晚上我們一起去跳舞吧！",
+"p": "Jīntiān wǎnshang wǒmen yìqǐ qù tiàowǔ ba!",
+"e": "Let's go dancing together tonight!",
+"words": [
+55,
+59,
+191,
+230,
+247,
+313,
+317
+],
+"new": []
+},
+{
+"id": 120,
+"sit": "Time and plans",
+"s": "我在中国住了十多年。",
+"t": "我在中國住了十多年。",
+"p": "Wǒ zài Zhōngguó zhù le shí duō nián.",
+"e": "I lived in China for over ten years.",
+"words": [
+20,
+24,
+28,
+162,
+310,
+341,
+359
+],
+"new": [
+{
+"s": "住",
+"t": "住",
+"p": "zhu4",
+"e": "to live; to dwell; to stay; to reside; to stop; (suffix indicating firmness,…"
+}
+]
+},
+{
+"id": 121,
+"sit": "Time and plans",
+"s": "我等了三个多小时！",
+"t": "我等了三個多小時！",
+"p": "Wǒ děng le sān ge duō xiǎoshí!",
+"e": "I waited over three hours!",
+"words": [
+28,
+162,
+190,
+310,
+332,
+346,
+352
+],
+"new": []
+},
+{
+"id": 122,
+"sit": "Food and shopping",
+"s": "我觉得最好吃的是中国菜。",
+"t": "我覺得最好吃的是中國菜。",
+"p": "Wǒ juéde zuì hǎochī de shì Zhōngguó cài.",
+"e": "I think Chinese food is the most delicious.",
+"words": [
+13,
+24,
+25,
+130,
+209,
+310,
+314,
+318
+],
+"new": []
+},
+{
+"id": 123,
+"sit": "Food and shopping",
+"s": "我希望今天能买到芒果和蓝莓。",
+"t": "我希望今天能買到芒果和藍莓。",
+"p": "Wǒ xīwàng jīntiān néng mǎi dào mángguǒ hé lánméi.",
+"e": "I hope I can get mangoes and blueberries today.",
+"words": [
+5,
+27,
+55,
+182,
+242,
+243,
+262,
+310,
+330
+],
+"new": []
+},
+{
+"id": 124,
+"sit": "Family",
+"s": "昨天我穿了一件红T恤，我女朋友穿了一件蓝的。",
+"t": "昨天我穿了一件紅T恤，我女朋友穿了一件藍的。",
+"p": "Zuótiān wǒ chuān le yí jiàn hóng T xù, wǒ nǚ péngyou chuān le yí jiàn lán de.",
+"e": "Yesterday I wore a red T-shirt; my girlfriend wore a blue one.",
+"words": [
+13,
+28,
+56,
+146,
+193,
+254,
+255,
+310,
+344,
+350
+],
+"new": [
+{
+"s": "恤",
+"t": "恤",
+"p": "xu4",
+"e": "anxiety; sympathy; to sympathize; to give relief; to compensate"
+}
+]
+},
+{
+"id": 125,
+"sit": "Around town",
+"s": "这个椰子太大了！",
+"t": "這個椰子太大了！",
+"p": "Zhège yēzi tài dà le!",
+"e": "This coconut is huge!",
+"words": [
+28,
+147,
+244,
+348
+],
+"new": [
+{
+"s": "大",
+"t": "大",
+"p": "da4",
+"e": "big; large; great; older (than another person); eldest (as in 大姐[da4 jie3]); greatly;…"
+}
+]
+},
+{
+"id": 126,
+"sit": "At school",
+"s": "我们班有九十多个学生，十几个是意大利人。",
+"t": "我們班有九十多個學生，十幾個是義大利人。",
+"p": "Wǒmen bān yǒu jiǔshí duō ge xuésheng, shí jǐ ge shì Yìdàlì rén.",
+"e": "Our class has over 90 students; a dozen or so are Italian.",
+"words": [
+70,
+154,
+162,
+165,
+202,
+263,
+313,
+314,
+315,
+332,
+358,
+359
+],
+"new": []
+},
+{
+"id": 127,
+"sit": "Time and plans",
+"s": "快下雨了，我们回家吧。",
+"t": "快下雨了，我們回家吧。",
+"p": "Kuài xià yǔ le, wǒmen huí jiā ba.",
+"e": "It's about to rain, let's go home.",
+"words": [
+28,
+156,
+189,
+230,
+313
+],
+"new": [
+{
+"s": "快",
+"t": "快",
+"p": "kuai4",
+"e": "rapid; quick; speed; rate; soon; almost; to make haste; clever; sharp (of knives or…"
+}
+]
+},
+{
+"id": 128,
+"sit": "At school",
+"s": "你几点上学？– 八点。",
+"t": "你幾點上學？– 八點。",
+"p": "Nǐ jǐ diǎn shàngxué? – Bā diǎn.",
+"e": "What time do you go to school? – Eight.",
+"words": [
+10,
+194,
+311,
+334,
+357
+],
+"new": []
+},
+{
+"id": 129,
+"sit": "Food and shopping",
+"s": "我买了一些水果和一瓶酒。",
+"t": "我買了一些水果和一瓶酒。",
+"p": "Wǒ mǎi le yìxiē shuǐguǒ hé yì píng jiǔ.",
+"e": "I bought some fruit and a bottle of wine.",
+"words": [
+27,
+28,
+83,
+198,
+234,
+235,
+310,
+330,
+350
+],
+"new": []
+},
+{
+"id": 130,
+"sit": "Travel and transport",
+"s": "去年我去英国玩了一个多星期。",
+"t": "去年我去英國玩了一個多星期。",
+"p": "Qùnián wǒ qù Yīngguó wán le yí ge duō xīngqī.",
+"e": "Last year I spent over a week in the UK.",
+"words": [
+28,
+47,
+162,
+206,
+207,
+310,
+317,
+332,
+340,
+350
+],
+"new": []
+},
+{
+"id": 131,
+"sit": "Around town",
+"s": "我的手机太旧了。",
+"t": "我的手機太舊了。",
+"p": "Wǒ de shǒujī tài jiù le.",
+"e": "My phone is too old.",
+"words": [
+13,
+28,
+100,
+147,
+211,
+310
+],
+"new": []
+},
+{
+"id": 132,
+"sit": "Meeting people",
+"s": "明天在我家吃饭，好吗？",
+"t": "明天在我家吃飯，好嗎？",
+"p": "Míngtiān zài wǒ jiā chī fàn, hǎo ma?",
+"e": "Dinner at my place tomorrow, OK?",
+"words": [
+12,
+220,
+318,
+320,
+321
+],
+"new": [
+{
+"s": "饭",
+"t": "飯",
+"p": "fan4",
+"e": "cooked rice; CL:碗[wan3]; meal; CL:頓|顿[dun4]; (loanword) fan; devotee"
+}
+]
+},
+{
+"id": 133,
+"sit": "Meeting people",
+"s": "我跟老师说了，她说没关系。",
+"t": "我跟老師說了，她說沒關係。",
+"p": "Wǒ gēn lǎoshī shuō le, tā shuō méi guānxi.",
+"e": "I talked to the teacher; she said it's fine.",
+"words": [
+2,
+19,
+28,
+37,
+117,
+233,
+310
+],
+"new": []
+},
+{
+"id": 134,
+"sit": "Weather and health",
+"s": "我很累，我想睡了。",
+"t": "我很累，我想睡了。",
+"p": "Wǒ hěn lèi, wǒ xiǎng shuì le.",
+"e": "I'm tired, I want to sleep.",
+"words": [
+6,
+28,
+203,
+310,
+319
+],
+"new": [
+{
+"s": "累",
+"t": "累",
+"p": "lei3",
+"e": "to accumulate; to involve or implicate (Taiwan pr. [lei4]); continuous; repeated"
+}
+]
+},
+{
+"id": 135,
+"sit": "Travel and transport",
+"s": "去年，我和我的女朋友一起去巴黎旅游。",
+"t": "去年，我和我的女朋友一起去巴黎旅遊。",
+"p": "Qùnián, wǒ hé wǒ de nǚ péngyou yìqǐ qù Bālí lǚyóu.",
+"e": "Last year my girlfriend and I went on a trip to Paris.",
+"words": [
+13,
+47,
+128,
+191,
+193,
+274,
+310,
+317,
+330
+],
+"new": []
+},
+{
+"id": 136,
+"sit": "Travel and transport",
+"s": "意大利离巴黎很远，所以我们坐飞机去巴黎。",
+"t": "義大利離巴黎很遠，所以我們坐飛機去巴黎。",
+"p": "Yìdàlì lí Bālí hěn yuǎn, suǒyǐ wǒmen zuò fēijī qù Bālí.",
+"e": "Italy is far from Paris, so we flew there.",
+"words": [
+31,
+32,
+202,
+212,
+214,
+274,
+275,
+313,
+317,
+319
+],
+"new": []
+},
+{
+"id": 137,
+"sit": "Travel and transport",
+"s": "我女朋友在飞机上唱歌，外面的云很漂亮。",
+"t": "我女朋友在飛機上唱歌，外面的雲很漂亮。",
+"p": "Wǒ nǚ péngyou zài fēijī shang chàng gē, wàimiàn de yún hěn piàoliang.",
+"e": "My girlfriend sang on the plane; the clouds outside were beautiful.",
+"words": [
+13,
+20,
+32,
+61,
+175,
+193,
+217,
+276,
+277,
+310,
+319
+],
+"new": []
+},
+{
+"id": 138,
+"sit": "Food and shopping",
+"s": "昨天我起得很早，因为我和女朋友要一起去超市买手机。",
+"t": "昨天我起得很早，因為我和女朋友要一起去超市買手機。",
+"p": "Zuótiān wǒ qǐ de hěn zǎo, yīnwèi wǒ hé nǚ péngyou yào yìqǐ qù chāoshì mǎi shǒujī.",
+"e": "Yesterday I got up early because my girlfriend and I were going to buy a phone.",
+"words": [
+27,
+56,
+100,
+110,
+138,
+168,
+191,
+193,
+310,
+317,
+319,
+330
+],
+"new": [
+{
+"s": "起",
+"t": "起",
+"p": "qi3",
+"e": "to rise; to raise; to get up; to set out; to start; to appear; to launch; to initiate…"
+},
+{
+"s": "得",
+"t": "得",
+"p": "de2",
+"e": "to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented;…"
+},
+{
+"s": "早",
+"t": "早",
+"p": "zao3",
+"e": "early; morning; Good morning!; long ago; prematurely"
+}
+]
+},
+{
+"id": 139,
+"sit": "Food and shopping",
+"s": "我看过一次那个手机，所以我喜欢那个手机。",
+"t": "我看過一次那個手機，所以我喜歡那個手機。",
+"p": "Wǒ kàn guo yí cì nàge shǒujī, suǒyǐ wǒ xǐhuan nàge shǒujī.",
+"e": "I'd seen that phone once, so I liked it.",
+"words": [
+100,
+105,
+174,
+232,
+272,
+275,
+310,
+349,
+350
+],
+"new": []
+},
+{
+"id": 140,
+"sit": "Time and plans",
+"s": "六个多月后，我要去中国。",
+"t": "六個多月後，我要去中國。",
+"p": "Liù ge duō yuè hòu, wǒ yào qù Zhōngguó.",
+"e": "In just over six months I'm going to China.",
+"words": [
+24,
+133,
+162,
+168,
+310,
+317,
+332,
+339,
+355
+],
+"new": []
+},
+{
+"id": 141,
+"sit": "Time and plans",
+"s": "我每天六点起床，九点上班。",
+"t": "我每天六點起床，九點上班。",
+"p": "Wǒ měitiān liù diǎn qǐchuáng, jiǔ diǎn shàngbān.",
+"e": "I get up at 6 every day and start work at 9.",
+"words": [
+10,
+279,
+282,
+283,
+310,
+327,
+355,
+358
+],
+"new": []
+},
+{
+"id": 142,
+"sit": "Work",
+"s": "今天我在家上班，没时间出去。",
+"t": "今天我在家上班，沒時間出去。",
+"p": "Jīntiān wǒ zài jiā shàngbān, méi shíjiān chūqù.",
+"e": "Today I'm working from home and have no time to go out.",
+"words": [
+20,
+55,
+69,
+87,
+271,
+279,
+310,
+361
+],
+"new": []
+},
+{
+"id": 143,
+"sit": "Weather and health",
+"s": "你很少生病，是不是喜欢运动？– 对，我每天早上跑步。",
+"t": "你很少生病，是不是喜歡運動？– 對，我每天早上跑步。",
+"p": "Nǐ hěn shǎo shēngbìng, shì bu shì xǐhuan yùndòng? – Duì, wǒ měitiān zǎoshang pǎobù.",
+"e": "You rarely get sick. Do you like exercise? – Yes, I run every morning.",
+"words": [
+57,
+174,
+222,
+283,
+295,
+301,
+302,
+309,
+310,
+311,
+327
+],
+"new": [
+{
+"s": "对",
+"t": "對",
+"p": "dui4",
+"e": "right; correct; towards; at; for; concerning; regarding; to treat (sb a certain way);…"
+}
+]
+},
+{
+"id": 144,
+"sit": "Weather and health",
+"s": "我应该减肥，所以我准备开始跑步。",
+"t": "我應該減肥，所以我準備開始跑步。",
+"p": "Wǒ yīnggāi jiǎnféi, suǒyǐ wǒ zhǔnbèi kāishǐ pǎobù.",
+"e": "I should lose weight, so I'm getting ready to start running.",
+"words": [
+265,
+266,
+275,
+281,
+294,
+295,
+310
+],
+"new": []
+},
+{
+"id": 145,
+"sit": "Work",
+"s": "我从办公室出去喝茶。",
+"t": "我從辦公室出去喝茶。",
+"p": "Wǒ cóng bàngōngshì chūqù hē chá.",
+"e": "I'm popping out of the office for tea.",
+"words": [
+7,
+8,
+87,
+305,
+306,
+310
+],
+"new": []
+},
+{
+"id": 146,
+"sit": "Food and shopping",
+"s": "你要大杯还是中杯？– 中杯。",
+"t": "你要大杯還是中杯？– 中杯。",
+"p": "Nǐ yào dà bēi háishi zhōng bēi? – Zhōng bēi.",
+"e": "Large or medium? – Medium.",
+"words": [
+168,
+219,
+289,
+311
+],
+"new": [
+{
+"s": "大",
+"t": "大",
+"p": "da4",
+"e": "big; large; great; older (than another person); eldest (as in 大姐[da4 jie3]); greatly;…"
+},
+{
+"s": "还是",
+"t": "還是",
+"p": "hai2 shi5",
+"e": "still (as before); had better; unexpectedly; or"
+}
+]
+},
+{
+"id": 147,
+"sit": "Meeting people",
+"s": "好久不见！你去过上海吗？",
+"t": "好久不見！你去過上海嗎？",
+"p": "Hǎojiǔ bú jiàn! Nǐ qù guo Shànghǎi ma?",
+"e": "Long time no see! Have you ever been to Shanghai?",
+"words": [
+272,
+273,
+293,
+311,
+317,
+321
+],
+"new": []
+},
+{
+"id": 148,
+"sit": "Family",
+"s": "我大哥今年四十岁，我小弟才二十岁。",
+"t": "我大哥今年四十歲，我小弟才二十歲。",
+"p": "Wǒ dàgē jīnnián sìshí suì, wǒ xiǎodì cái èrshí suì.",
+"e": "My eldest brother is 40 this year; my youngest is only 20.",
+"words": [
+46,
+290,
+292,
+310,
+335,
+351,
+353,
+359
+],
+"new": [
+{
+"s": "才",
+"t": "才",
+"p": "cai2",
+"e": "ability; talent; sb of a certain type; a capable individual; then and only then; just…"
+}
+]
+},
+{
+"id": 149,
+"sit": "Time and plans",
+"s": "我每个月都洗我的车。",
+"t": "我每個月都洗我的車。",
+"p": "Wǒ měi ge yuè dōu xǐ wǒ de chē.",
+"e": "I wash my car every month.",
+"words": [
+13,
+96,
+267,
+283,
+303,
+310,
+332,
+339
+],
+"new": []
+},
+{
+"id": 150,
+"sit": "Food and shopping",
+"s": "你喜欢吃哪种水果？– 香蕉。",
+"t": "你喜歡吃哪種水果？– 香蕉。",
+"p": "Nǐ xǐhuan chī nǎ zhǒng shuǐguǒ? – Xiāngjiāo.",
+"e": "Which fruit do you like? – Bananas.",
+"words": [
+83,
+174,
+284,
+285,
+288,
+311,
+318
+],
+"new": []
+},
+{
+"id": 151,
+"sit": "Around town",
+"s": "猫是一种动物。",
+"t": "貓是一種動物。",
+"p": "Māo shì yì zhǒng dòngwù.",
+"e": "A cat is a kind of animal.",
+"words": [
+171,
+285,
+286,
+314,
+350
+],
+"new": []
+},
+{
+"id": 152,
+"sit": "Time and plans",
+"s": "你是不是后天休息？",
+"t": "你是不是後天休息？",
+"p": "Nǐ shì bu shì hòutiān xiūxi?",
+"e": "You're off the day after tomorrow, right?",
+"words": [
+307,
+308,
+309,
+311
+],
+"new": []
+},
+{
+"id": 153,
+"sit": "Food and shopping",
+"s": "我早上吃早饭的时候看报纸。",
+"t": "我早上吃早飯的時候看報紙。",
+"p": "Wǒ zǎoshang chī zǎofàn de shíhou kàn bàozhǐ.",
+"e": "I read the paper over breakfast.",
+"words": [
+57,
+105,
+135,
+298,
+304,
+310,
+318
+],
+"new": []
+},
+{
+"id": 154,
+"sit": "Weather and health",
+"s": "我凌晨一点睡觉，第二天很累。",
+"t": "我凌晨一點睡覺，第二天很累。",
+"p": "Wǒ língchén yī diǎn shuìjiào, dì èr tiān hěn lèi.",
+"e": "I went to sleep at 1 am, so the next day I was tired.",
+"words": [
+10,
+150,
+269,
+300,
+310,
+319,
+350
+],
+"new": [
+{
+"s": "累",
+"t": "累",
+"p": "lei3",
+"e": "to accumulate; to involve or implicate (Taiwan pr. [lei4]); continuous; repeated"
+}
+]
+},
+{
+"id": 155,
+"sit": "Meeting people",
+"s": "这是我第一次来中国。",
+"t": "這是我第一次來中國。",
+"p": "Zhè shì wǒ dì yī cì lái Zhōngguó.",
+"e": "This is my first time in China.",
+"words": [
+16,
+24,
+34,
+232,
+270,
+310,
+314
+],
+"new": []
+},
+{
+"id": 156,
+"sit": "Meeting people",
+"s": "你怎么用汉语说“banana”？– 香蕉。",
+"t": "你怎麼用漢語說“banana”？– 香蕉。",
+"p": "Nǐ zěnme yòng Hànyǔ shuō “banana”? – Xiāngjiāo.",
+"e": "How do you say “banana” in Chinese? – Xiāngjiāo.",
+"words": [
+2,
+196,
+287,
+288,
+311,
+347
+],
+"new": []
+},
+{
+"id": 157,
+"sit": "Sport",
+"s": "他喜欢跑酷，我喜欢跑圈。",
+"t": "他喜歡跑酷，我喜歡跑圈。",
+"p": "Tā xǐhuan pàokù, wǒ xǐhuan pǎo quān.",
+"e": "He likes parkour; I like running laps.",
+"words": [
+174,
+296,
+297,
+310,
+312
+],
+"new": []
+},
+{
+"id": 158,
+"sit": "Food and shopping",
+"s": "我喜欢吃草莓，你呢？",
+"t": "我喜歡吃草莓，你呢？",
+"p": "Wǒ xǐhuan chī cǎoméi, nǐ ne?",
+"e": "I like strawberries. And you?",
+"words": [
+26,
+174,
+240,
+310,
+311,
+318
+],
+"new": []
+},
+{
+"id": 159,
+"sit": "Food and shopping",
+"s": "我要一杯果汁。",
+"t": "我要一杯果汁。",
+"p": "Wǒ yào yì bēi guǒzhī.",
+"e": "A glass of juice, please.",
+"words": [
+168,
+219,
+236,
+310,
+350
+],
+"new": []
+},
+{
+"id": 160,
+"sit": "Around town",
+"s": "我代替你去吧。",
+"t": "我代替你去吧。",
+"p": "Wǒ dàitì nǐ qù ba.",
+"e": "Let me go instead of you.",
+"words": [
+230,
+245,
+310,
+311,
+317
+],
+"new": []
+},
+{
+"id": 161,
+"sit": "Around town",
+"s": "我的衣服破了，我想买一件新T恤。",
+"t": "我的衣服破了，我想買一件新T恤。",
+"p": "Wǒ de yīfu pò le, wǒ xiǎng mǎi yí jiàn xīn T xù.",
+"e": "My clothes are torn; I want a new T-shirt.",
+"words": [
+6,
+13,
+27,
+28,
+30,
+124,
+146,
+251,
+310,
+350
+],
+"new": [
+{
+"s": "恤",
+"t": "恤",
+"p": "xu4",
+"e": "anxiety; sympathy; to sympathize; to give relief; to compensate"
+}
+]
+},
+{
+"id": 162,
+"sit": "Sport",
+"s": "他跳得很高。",
+"t": "他跳得很高。",
+"p": "Tā tiào de hěn gāo.",
+"e": "He jumps really high.",
+"words": [
+246,
+312,
+319
+],
+"new": [
+{
+"s": "得",
+"t": "得",
+"p": "de2",
+"e": "to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented;…"
+},
+{
+"s": "高",
+"t": "高",
+"p": "gao1",
+"e": "high; tall; above average; loud; your (honorific)"
+}
+]
+},
+{
+"id": 163,
+"sit": "Food and shopping",
+"s": "这家饭店的菜很好吃。",
+"t": "這家飯店的菜很好吃。",
+"p": "Zhè jiā fàndiàn de cài hěn hǎochī.",
+"e": "The food at this restaurant is delicious.",
+"words": [
+13,
+16,
+25,
+69,
+109,
+264,
+319
+],
+"new": []
 }
 ]
