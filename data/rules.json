@@ -590,5 +590,61 @@
 "s": "休息一下。/ 休息一会儿。",
 "t": "休息一下。/ 休息一會兒。",
 "note": ""
+},
+{
+"rule": "是…的 vs 了",
+"p": "Wǒ zuótiān mǎi le zhège bēizi. / Zhège bēizi shì zuótiān mǎi de.",
+"e": "I bought this cup yesterday. / This cup was bought yesterday (that's when).",
+"s": "我昨天买了这个杯子。/ 这个杯子是昨天买的。",
+"t": "我昨天買了這個杯子。/ 這個杯子是昨天買的。",
+"note": "了 = it happened; 是…的 = stresses when/where/how it happened"
+},
+{
+"rule": "double objects: 给 / 送 / 找",
+"p": "Wǒ gěi tā yì běn shū. / Tā sòng wǒ yí kuài shǒubiǎo. / Tā zhǎo wǒ shí kuài qián.",
+"e": "I give him a book. / She gave me a watch. / He gave me 10 yuan change.",
+"s": "我给他一本书。/ 她送我一块手表。/ 他找我十块钱。",
+"t": "我給他一本書。/ 她送我一塊手錶。/ 他找我十塊錢。",
+"note": "verb + person + thing"
+},
+{
+"rule": "让 / 请 / 叫 + someone + do",
+"p": "Māma ràng wǒ xiūxi. / Wǒ qǐng nǐ chī fàn. / Lǎoshī jiào wǒmen xiě Hànzì.",
+"e": "Mom makes me rest. / I'm treating you to dinner. / The teacher tells us to write characters.",
+"s": "妈妈让我休息。/ 我请你吃饭。/ 老师叫我们写汉字。",
+"t": "媽媽讓我休息。/ 我請你吃飯。/ 老師叫我們寫漢字。",
+"note": "subject + 让/请/叫 + person + verb"
+},
+{
+"rule": "doubling verbs: 'a little'",
+"p": "kànkan / xiūxi xiūxi / yóuyou yǒng / tiàotiao wǔ",
+"e": "have a look / rest a bit / have a swim / have a dance",
+"s": "看看 / 休息休息 / 游游泳 / 跳跳舞",
+"t": "看看 / 休息休息 / 遊游泳 / 跳跳舞",
+"note": "AA, ABAB for 2-syllable verbs, AAB for verb+object words like 游泳"
+},
+{
+"rule": "来没来 vs 来不来",
+"p": "Tā lái méi lái? / Tā lái bu lái?",
+"e": "Did he come? / Is he coming?",
+"s": "他来没来？/ 他来不来？",
+"t": "他來沒來？/ 他來不來？",
+"note": "verb + 没 + verb = past; verb + 不 + verb = now/future"
+},
+{
+"rule": "the measure word 张 and 块",
+"p": "yì zhāng bàozhǐ / yí kuài shǒubiǎo / yí kuài dàngāo",
+"e": "a newspaper / a watch / a slice of cake",
+"s": "一张报纸 / 一块手表 / 一块蛋糕",
+"t": "一張報紙 / 一塊手錶 / 一塊蛋糕",
+"note": "张 = flat paper things; 块 = pieces, watches"
+},
+{
+"rule": "看 vs 读",
+"p": "kàn bàozhǐ / dú bàozhǐ",
+"e": "read the paper (silently) / read it aloud",
+"s": "看报纸 / 读报纸",
+"t": "看報紙 / 讀報紙",
+"note": ""
 }
 ]

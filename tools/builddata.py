@@ -20,7 +20,10 @@ for p,e,s in basics:
     if s in have: continue
     have.add(s)
     words.append(dict(p=p,e=e,s=s,t=cc.convert(s),type='',lec=1,topic='basics',ex=None,fix='added: basic word used in your examples'))
-for i,w in enumerate(words): w['id']=i
+from hints import HINTS
+for i,w in enumerate(words):
+    w['id']=i
+    if w['s'] in HINTS: w['hint']=HINTS[w['s']]
 # segmentation
 D=json.load(open('/home/user/work/dict.json'))
 dd={}

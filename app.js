@@ -201,7 +201,8 @@ function nextQuestion() {
     card.innerHTML = `<div class="q">${mode === 'py' ? 'Write the pinyin (tones optional)' : 'What does it mean in English?'}</div>
       <div class="prompt zh">${esc(zh(w))}</div>${zhSub(w)}
       <input class="answer-input" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${mode === 'py' ? 'e.g. zuotian' : 'e.g. yesterday'}">
-      <div class="row"><button class="btn" id="checkBtn">Check</button><button class="btn ghost" id="dunno">Show me</button></div><div id="after"></div>`;
+      <div class="row"><button class="btn" id="checkBtn">Check</button>${w.hint ? '<button class="btn ghost" id="hintBtn">💡 Hint</button>' : ''}<button class="btn ghost" id="dunno">Show me</button></div><div id="hintBox"></div><div id="after"></div>`;
+    const hb = $('#hintBtn'); if (hb) hb.onclick = () => { $('#hintBox').innerHTML = `<div class="hint-box">💡 ${esc(w.hint)}</div>`; hb.remove(); inp.focus(); };
     const inp = $('#ans');
     setTimeout(() => inp.focus(), 50);
     const go = () => {
@@ -226,6 +227,7 @@ function finish(ok, toneWarn, canOverride) {
   const ov = $('#override'); if (ov) ov.onclick = () => { S.stats.wrong--; grade(w, true, true); ov.remove(); after.querySelector('.verdict').className = 'verdict ok'; after.querySelector('.verdict').textContent = 'Counted as correct ✓'; };
   const cb = $('#checkBtn'); if (cb) cb.remove();
   const dn = $('#dunno'); if (dn) dn.remove();
+  const hb2 = $('#hintBtn'); if (hb2) hb2.remove(); const hbox = $('#hintBox'); if (hbox) hbox.innerHTML = '';
   $('#nextBtn').focus({ preventScroll: true });
   if (cur.mode !== 'py') speak(zh(w));
 }
@@ -243,7 +245,7 @@ function renderStats() {
 function wordReveal(w) {
   return `<div class="reveal"><div class="big zh">${esc(zh(w))} ${spk(zh(w))}</div>
     ${zhOther(w) !== zh(w) ? `<div class="q zh">${S.script === 'trad' ? 'Simplified' : 'Traditional'}: ${esc(zhOther(w))}</div>` : ''}
-    <div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div>${exBlock(w.ex)}</div>`;
+    <div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div>${w.hint ? `<div class="hint-box">💡 ${esc(w.hint)}</div>` : ''}${exBlock(w.ex)}</div>`;
 }
 function exBlock(ex) {
   if (!ex || !(ex.s || ex.t)) return '';
@@ -271,7 +273,7 @@ function renderWords() {
     return `<div class="word" data-k="${esc(k)}"><div class="big zh">${esc(zh(w))}${zhSub(w)}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>
       <div class="dots" title="How well you know it">${'<b>●</b>'.repeat(b)}${'●'.repeat(5 - b)}</div></div>
       ${openWord === k ? `<div class="detail">${zhOther(w) !== zh(w) ? `<span class="zh">${esc(zhOther(w))}</span> · ` : ''}${w.type ? `<span class="tag">${esc(w.type)}</span>` : ''}${w.topic ? `<span class="tag">${esc(w.topic)}</span>` : ''}<span class="tag">${lecLabel(w.lec)}</span> ${spk(zh(w))}
-        ${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}</div>` : ''}`;
+        ${w.hint ? `<div class="hint-box">💡 ${esc(w.hint)}</div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}</div>` : ''}`;
   }).join('') || '<div class="empty">Nothing found. Try the Add tab.</div>';
 }
 $('#wordSearch').oninput = () => renderWords();
@@ -366,6 +368,7 @@ function openAddDialog(w) {
     <label>Meaning in English</label><input id="f_e" value="${esc(w.e)}">
     <label>Lecture</label><input id="f_l" type="number" inputmode="numeric" value="${lastLec}">
     <label>Topic (optional)</label><input id="f_topic" value="">
+    <label>Memory hint (optional, e.g. 'a man at his desk, busy coding')</label><input id="f_hint" value="">
     <label>Example sentence (optional, any format)</label><textarea id="f_ex" rows="2"></textarea>
     <div class="row"><button class="btn ghost" id="f_cancel">Cancel</button><button class="btn" id="f_save">Save</button></div>`;
   const dlg = $('#dlg'); dlg.showModal();
@@ -373,7 +376,7 @@ function openAddDialog(w) {
   $('#f_cancel').onclick = () => dlg.close();
   $('#f_save').onclick = () => {
     const nw = { s: $('#f_s').value.trim(), t: $('#f_t').value.trim() || $('#f_s').value.trim(), p: numToMarks($('#f_p').value.trim()), e: $('#f_e').value.trim(),
-      lec: +$('#f_l').value || 0, topic: $('#f_topic').value.trim(), type: '', ex: null, note: $('#f_ex').value.trim(), mine: true, added: new Date().toISOString().slice(0, 10) };
+      lec: +$('#f_l').value || 0, topic: $('#f_topic').value.trim(), type: '', ex: null, note: $('#f_ex').value.trim(), hint: $('#f_hint').value.trim() || undefined, mine: true, added: new Date().toISOString().slice(0, 10) };
     if (!nw.s && !nw.p) { toast('Add at least characters or pinyin'); return; }
     if (!nw.s) nw.s = nw.t = '?';
     S.mine = S.mine.filter(x => x.s !== nw.s || nw.s === '?'); S.mine.push(nw); store.set('mine', S.mine); store.set('lastLec', nw.lec);
@@ -391,7 +394,7 @@ function renderMine() {
 }
 $('#myWords').onclick = e => { const b = e.target.closest('[data-del]'); if (!b) return; S.mine.splice(+b.dataset.del, 1); store.set('mine', S.mine); renderMine(); };
 $('#exportMine').onclick = async () => {
-  const text = 'New words for my Chinese app:\n' + S.mine.map(w => `${w.s} | ${w.p} | ${w.e} | lecture ${w.lec}${w.topic ? ' | ' + w.topic : ''}${w.note ? ' | example: ' + w.note : ''}`).join('\n');
+  const text = 'New words for my Chinese app:\n' + S.mine.map(w => `${w.s} | ${w.p} | ${w.e} | lecture ${w.lec}${w.topic ? ' | ' + w.topic : ''}${w.hint ? ' | hint: ' + w.hint : ''}${w.note ? ' | example: ' + w.note : ''}`).join('\n');
   if (navigator.share) { try { await navigator.share({ text }); return; } catch {} }
   try { await navigator.clipboard.writeText(text); toast('Copied. Paste it in your chat with Claude'); }
   catch { $('#dlgBody').innerHTML = `<h2 style="margin-top:0">Copy this to Claude</h2><textarea rows="10">${esc(text)}</textarea><div class="row"><button class="btn" onclick="document.getElementById('dlg').close()">Done</button></div>`; $('#dlg').showModal(); }

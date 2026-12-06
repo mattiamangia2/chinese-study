@@ -1,5 +1,5 @@
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 const DATA = ['data/words.json', 'data/sentences.json', 'data/rules.json'];
 self.addEventListener('install', e => {
