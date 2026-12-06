@@ -1,12 +1,83 @@
 # 学 Chinese Study
 
-A small phone app (PWA) for studying Chinese: vocabulary, a quiz with spaced repetition, conversation sentences, grammar rules, and an "Add word" screen with a built-in dictionary that fixes pinyin tones.
+A small phone app for learning Chinese, built around my own lecture notes. It runs in the browser, installs on the home screen, and works offline.
 
-- `data/words.json`, `data/sentences.json`, `data/rules.json`: the study content.
-- `data/dict.json`: dictionary for the Add screen, built from [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0), ranked by word frequency.
-- Progress and words added on the phone are stored in the browser (localStorage).
+**Open it:** https://mattiamangia2.github.io/chinese-study/ (on Android: browser menu → *Add to Home screen*)
 
-Hosted with GitHub Pages. Open the page in the phone browser and choose "Add to Home screen".
+It has six tabs:
 
-## Write tab
-Stroke-order practice uses [Hanzi Writer](https://hanziwriter.org) (MIT, `lib/`) with stroke data from `hanzi-writer-data` (Arphic Public License, `data/strokes/ARPHICPL.TXT`). After adding words, run `tools/strokes.py` to copy data for new characters.
+| | |
+|---|---|
+| 🎯 **Quiz** | Flashcards with spaced repetition |
+| ✍️ **Write** | Learn to write characters stroke by stroke |
+| 📖 **Words** | Every word from the lectures, searchable |
+| 💬 **Sentences** | Everyday sentences built from the words I know |
+| 📐 **Rules** | Grammar patterns with examples |
+| ➕ **Add** | Add new words from pinyin typed without tones |
+
+---
+
+## 🎯 Quiz
+
+You get a random character and type its **pinyin** or its **English** meaning. You can also go the other way: read the English and pick the right character. Tones are optional: `mang`, `mang2` and `máng` all count, and if the syllables are right but the tones are wrong, it tells you so. Words you miss come back sooner, and words you know well come back less often. You can pick which lectures to practise.
+
+Many characters have a **💡 memory hint** taken from my notes (忙 = "a man at his desk, busy coding!").
+
+<p>
+<img src="docs/screenshots/quiz.png" width="230" alt="Quiz: write the pinyin, with a memory hint">
+<img src="docs/screenshots/quiz-pick.png" width="230" alt="Quiz: pick the character for an English word">
+</p>
+
+## ✍️ Write
+
+Learn to write each character with your finger, in three steps:
+
+1. **Watch:** the character draws itself so you can see the stroke order.
+2. **Trace:** write over a light grey outline, and each stroke is checked as you go.
+3. **From memory:** an empty grid where you only see the pinyin, the meaning and the word with a □. It counts your mistakes and gives a hint if you get stuck.
+
+Characters you write well skip straight to step 3 next time. The ones you struggle with come back soon. In *Words*, every word also has a **Practise writing** button.
+
+<p>
+<img src="docs/screenshots/write-watch.png" width="230" alt="Write step 1: watch the stroke order">
+<img src="docs/screenshots/write-trace.png" width="230" alt="Write step 2: trace over the outline">
+<img src="docs/screenshots/write-recall.png" width="230" alt="Write step 3: write from memory">
+</p>
+
+## 📖 Words and 💬 Sentences
+
+**Words** has everything from the lectures. Search it by pinyin (no tones needed), English or characters, or filter it by lecture. Tap a word to see an example, your memory hint, what was corrected from the original notes, and a 🔊 button to hear it.
+
+**Sentences** has practical sentences for real conversations, grouped by situation, using the words from the lectures. In **Practice** mode you see only the English: say the sentence out loud, then tap to check. Words in a sentence that aren't in your list yet are marked *new*, and you can add them with one tap.
+
+<p>
+<img src="docs/screenshots/words.png" width="230" alt="Word list with details">
+<img src="docs/screenshots/sentences.png" width="230" alt="Conversation sentences">
+<img src="docs/screenshots/sentences-practice.png" width="230" alt="Sentence practice mode">
+</p>
+
+## 📐 Rules and ➕ Add
+
+**Rules** collects the grammar patterns from class (是…的, 每…都, 几 and 多, 一点儿 vs 有点儿…), each with examples and short notes.
+
+**Add**: type pinyin the way you hear it (`shijian`, `shi jian` or `shi2jian1`). It looks the word up in a built-in dictionary, gives you the correct characters and tones, and saves it on your phone. Tap **Send to Claude** to pass new words along so they can be checked and get example sentences.
+
+<p>
+<img src="docs/screenshots/rules.png" width="230" alt="Grammar rules">
+<img src="docs/screenshots/add.png" width="230" alt="Add a word from pinyin without tones">
+</p>
+
+---
+
+## Settings
+
+Tap ⚙︎ to choose the characters: **both** (simplified big, traditional small underneath), simplified only, or traditional only. You can also back up or restore your progress there. Progress is saved on the phone itself.
+
+## How it's made
+
+Plain HTML, CSS and JavaScript, with no build step, hosted on GitHub Pages. A service worker keeps it working offline.
+
+- `data/words.json`, `data/sentences.json`, `data/rules.json`: the study content, generated by `tools/builddata.py` from `tools/vocabulary.csv`, `tools/rules.csv`, `tools/sentences.py` and `tools/hints.py`.
+- `data/dict.json`: the Add dictionary, built from [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0) and ranked by word frequency (`tools/dict.py`).
+- `data/strokes/`: stroke data from `hanzi-writer-data` (Arphic Public License, see `data/strokes/ARPHICPL.TXT`), drawn with [Hanzi Writer](https://hanziwriter.org) (MIT, `lib/`). After adding words, run `tools/strokes.py` to copy data for any new characters.
+- To ship changes to phones, bump `VERSION` in `sw.js`.
