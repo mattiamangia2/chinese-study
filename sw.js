@@ -1,5 +1,5 @@
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'write.js', 'lib/hanzi-writer.min.js'];
 const DATA = ['data/words.json', 'data/sentences.json', 'data/rules.json'];
 self.addEventListener('install', e => {

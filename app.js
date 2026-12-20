@@ -144,7 +144,14 @@ function showTab(name) {
 }
 
 /* ---------- QUIZ ---------- */
-const MODES = [['py', '汉字 → pinyin'], ['en', '汉字 → English'], ['pick', 'English → 汉字'], ['mix', 'Mixed']];
+const MODES = [['py', '汉字 → pinyin'], ['en', '汉字 → English'], ['pick', 'English → 汉字'], ['pe', 'pinyin → English'], ['ep', 'English → pinyin'], ['mix', 'Mixed']];
+// typed-answer modes: what is shown, and what is asked
+const TYPED = {
+  py: { q: 'Write the pinyin (tones optional)', ph: 'e.g. zuotian' },
+  en: { q: 'What does it mean in English?', ph: 'e.g. yesterday' },
+  pe: { q: 'What does it mean in English?', ph: 'e.g. yesterday' },
+  ep: { q: 'Write it in pinyin (tones optional)', ph: 'e.g. zuotian' },
+};
 const BOX_WAIT = [0, 10 * 60e3, 864e5, 3 * 864e5, 7 * 864e5, 21 * 864e5];
 let cur = null, lastKey = null;
 
@@ -184,7 +191,7 @@ function nextQuestion() {
   const card = $('#quizCard');
   if (!w) { card.innerHTML = '<div class="empty">No words in this selection.</div>'; return; }
   lastKey = wkey(w);
-  let mode = S.mode === 'mix' ? ['py', 'en', 'pick'][Math.random() * 3 | 0] : S.mode;
+  let mode = S.mode === 'mix' ? ['py', 'en', 'pick', 'pe', 'ep'][Math.random() * 5 | 0] : S.mode;
   cur = { w, mode, done: false };
   if (mode === 'pick') {
     const pool = allWords().filter(x => x.s !== w.s);
@@ -199,10 +206,15 @@ function nextQuestion() {
       finish(ok);
     };
   } else {
-    card.innerHTML = `<div class="q">${mode === 'py' ? 'Write the pinyin (tones optional)' : 'What does it mean in English?'}</div>
-      <div class="prompt zh">${esc(zh(w))}</div>${zhSub(w)}
-      <input class="answer-input" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${mode === 'py' ? 'e.g. zuotian' : 'e.g. yesterday'}">
-      <div class="row"><button class="btn" id="checkBtn">Check</button>${w.hint ? '<button class="btn ghost" id="hintBtn">💡 Hint</button>' : ''}<button class="btn ghost" id="dunno">Show me</button></div><div id="hintBox"></div><div id="after"></div>`;
+    const T = TYPED[mode];
+    // the character hints would give the answer away when no character is shown
+    const showHint = w.hint && (mode === 'py' || mode === 'en');
+    const prompt = mode === 'pe' ? `<div class="prompt pinyin">${esc(w.p)} ${spk(zh(w))}</div>`
+      : mode === 'ep' ? `<div class="prompt en">${esc(w.e)}</div>`
+      : `<div class="prompt zh">${esc(zh(w))}</div>${zhSub(w)}`;
+    card.innerHTML = `<div class="q">${T.q}</div>${prompt}
+      <input class="answer-input" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${T.ph}">
+      <div class="row"><button class="btn" id="checkBtn">Check</button>${showHint ? '<button class="btn ghost" id="hintBtn">💡 Hint</button>' : ''}<button class="btn ghost" id="dunno">Show me</button></div><div id="hintBox"></div><div id="after"></div>`;
     const hb = $('#hintBtn'); if (hb) hb.onclick = () => { $('#hintBox').innerHTML = `<div class="hint-box">💡 ${esc(w.hint)}</div>`; hb.remove(); inp.focus(); };
     const inp = $('#ans');
     setTimeout(() => inp.focus(), 50);
@@ -210,7 +222,16 @@ function nextQuestion() {
       if (cur.done) return nextQuestion();
       const v = inp.value.trim(); if (!v) return;
       if (mode === 'py') { const r = checkPinyin(v, w.p); finish(r.ok, r.toneWarn); }
-      else finish(checkEnglish(v, w.e), false, true);
+      else if (mode === 'ep') {
+        // other words with the same English also count (e.g. two words for "to be")
+        const same = allWords().filter(x => x === w || enNorm(x.e) === enNorm(w.e));
+        const rs = same.map(x => checkPinyin(v, x.p)), r = rs.find(x => x.ok && !x.toneWarn) || rs.find(x => x.ok) || rs[0];
+        finish(r.ok, r.toneWarn, true);
+      } else {
+        // pinyin alone can be ambiguous: accept the meaning of any word with the same pinyin
+        const same = mode === 'pe' ? allWords().filter(x => x === w || x.p === w.p) : [w];
+        finish(same.some(x => checkEnglish(v, x.e)), false, true);
+      }
     };
     $('#checkBtn').onclick = go;
     inp.onkeydown = e => { if (e.key === 'Enter') go(); };
