@@ -19,6 +19,7 @@ nav button span{font-size:20px}nav button.active{color:var(--red);font-weight:60
 .quiz-card{text-align:center;min-height:300px}
 .quiz-card .prompt{font-size:72px;line-height:1.2;margin:10px 0 4px}
 .quiz-card .prompt.en{font-size:26px;margin:24px 0 10px}
+.quiz-card .prompt.pinyin{font-size:40px;margin:22px 0 10px}
 .quiz-card .q{color:var(--mute);font-size:14px}
 .answer-input{width:100%;font-size:20px;padding:12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);text-align:center;margin-top:12px}
 .answer-input:focus{outline:none;border-color:var(--red)}

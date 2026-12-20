@@ -19,7 +19,7 @@ It has six tabs:
 
 ## 🎯 Quiz
 
-You get a random character and type its **pinyin** or its **English** meaning. You can also go the other way: read the English and pick the right character. Tones are optional: `mang`, `mang2` and `máng` all count, and if the syllables are right but the tones are wrong, it tells you so. Words you miss come back sooner, and words you know well come back less often. You can pick which lectures to practise.
+You get a random character and type its **pinyin** or its **English** meaning. You can also go the other way: read the English and pick the right character. To check your vocabulary without the characters, there are two more modes: **pinyin → English** (you see `xiàwǔ` and type "afternoon") and **English → pinyin** (you see "to speak" and type `shuo`). Tones are optional: `mang`, `mang2` and `máng` all count, and if the syllables are right but the tones are wrong, it tells you so. Words you miss come back sooner, and words you know well come back less often. You can pick which lectures to practise.
 
 Many characters have a **💡 memory hint** taken from my notes (忙 = "a man at his desk, busy coding!").
 
