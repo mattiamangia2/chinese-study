@@ -1,153 +1,241 @@
 'use strict';
-/* ---------- WRITE: stroke-order practice with Hanzi Writer ----------
-   For each character: 1) watch the stroke order, 2) trace over the grey outline,
-   3) write it from memory. Characters you already wrote well go straight to step 3. */
+/* ---------- WRITE: lesson pages, stroke by stroke, with Hanzi Writer ----------
+   A lesson is a page of up to 6 words. Each word is a card: picture, pinyin, English and one box per character.
+   Round 1 (trace): write over the grey character. Round 2 (memory): same words, empty boxes. Only round 2 is graded.
+   Characters that were already written well start directly from memory. */
+const LESSON_SIZE = 6;
 const WS = {
   prog: store.get('wprog', {}),   // char -> {b: level 0-5, d: due}
-  lectures: store.get('wlectures', []),
-  word: null, idx: 0, step: null, writer: null, mistakes: 0, hinted: false,
+  lesson: null,                   // {title, pick, words, round, cards, graded}
+  trad: null,                     // which script to write; null = follow Settings
 };
 const W_WAIT = [0, 10 * 60e3, 864e5, 3 * 864e5, 7 * 864e5, 21 * 864e5];
-const isHan = c => /[㐀-鿿]/.test(c);
-const wChars = w => [...zh(w)].filter(isHan);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const wTrad = () => WS.trad ?? S.script === 'trad';
+const wText = w => wTrad() ? (w.t || w.s) : w.s;
+const wChars = w => [...wText(w)].filter(isHan);
+const charLevel = c => (WS.prog[c] || {}).b || 0;
+const isDue = c => !WS.prog[c] || WS.prog[c].d <= Date.now();
+const wordLevel = w => Math.min(...wChars(w).map(charLevel));
+const writable = () => allWords().filter(w => wChars(w).length && !w.s.includes('?'));
+const TOPIC_NAMES = { basics: 'Basics', verbs: 'Verbs', timeframe: 'Time', quantity: 'Quantity', rules: 'Grammar', activity: 'Activities', learn: 'Learning', colours: 'Colours' };
+const topicName = t => TOPIC_NAMES[t] || t[0].toUpperCase() + t.slice(1);
 
-function writePool() {
-  const all = allWords().filter(w => wChars(w).length && !w.s.includes('?'));
-  return WS.lectures.length ? all.filter(w => WS.lectures.includes(w.lec)) : all;
-}
-function charLevel(c) { return (WS.prog[c] || {}).b || 0; }
-function pickWriteWord() {
-  const pool = writePool(); if (!pool.length) return null;
-  const now = Date.now();
-  const due = pool.filter(w => wChars(w).some(c => !WS.prog[c] || WS.prog[c].d <= now) && w !== WS.word);
-  const list = due.length ? due : pool;
-  const weights = list.map(w => 6 - Math.min(...wChars(w).map(charLevel)));
-  let r = Math.random() * weights.reduce((a, b) => a + b, 0);
-  for (let i = 0; i < list.length; i++) { r -= weights[i]; if (r <= 0) return list[i]; }
-  return list[list.length - 1];
-}
-
+/* ---------- home: choose a lesson ---------- */
 function renderWriteChrome() {
-  const lecs = lectureList();
-  $('#writeLectures').innerHTML = `<button data-l="all" class="${WS.lectures.length ? '' : 'on'}">All</button>` +
-    lecs.map(l => `<button data-l="${l}" class="${WS.lectures.includes(l) ? 'on' : ''}">${lecLabel(l)}</button>`).join('');
-  $('#writeLectures').onclick = e => {
-    const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.l === 'all') WS.lectures = [];
-    else { const l = +b.dataset.l; WS.lectures = WS.lectures.includes(l) ? WS.lectures.filter(x => x !== l) : [...WS.lectures, l]; }
-    store.set('wlectures', WS.lectures); renderWriteChrome(); nextWriteWord();
+  if (WS.lesson) return;            // keep the page you are writing on
+  $('#writeLesson').innerHTML = '';
+  const all = writable(), chars = [...new Set(all.flatMap(wChars))], good = chars.filter(c => charLevel(c) >= 3).length;
+  const today = chooseWords(all, true);
+  const topics = [...new Set(all.map(w => w.topic).filter(Boolean))];
+  const tile = t => {
+    const ws = all.filter(w => w.topic === t), done = ws.filter(w => wordLevel(w) >= 1).length;
+    const cover = PICS.topics[t] ? `<img src="${picSrc(PICS.topics[t])}" alt="">` : '';
+    return `<button class="topic" data-topic="${esc(t)}">${cover}<b>${esc(topicName(t))}</b><small>${done}/${ws.length} words</small><div class="bar"><i style="width:${done / ws.length * 100}%"></i></div></button>`;
   };
-  if (!WS.word) nextWriteWord();
-  renderWriteStats();
-  cacheStrokes();
+  $('#writeHome').innerHTML = `
+    <div class="card today"><h2>Today's page</h2><p class="hint">Words to review, plus a few new ones.</p>
+      <div class="pics">${today.map(w => pic(w, 'mini')).join('')}</div>
+      <button class="btn" id="startToday">${icon('write')} Start writing</button>
+      <div class="bar"><i style="width:${good / chars.length * 100}%"></i></div><div class="stats">${good}/${chars.length} characters you can write well</div></div>
+    <h2>Topics</h2><div class="topics">${topics.map(tile).join('')}</div>
+    <h2>Lectures</h2><div class="chips wrap">${lectureList().map(l => `<button data-lec="${l}">${lecLabel(l)}</button>`).join('')}</div>`;
+  $('#startToday').onclick = () => startLesson("Today's page", () => chooseWords(writable(), true));
+  $('#writeHome').onclick = e => {
+    const b = e.target.closest('[data-topic],[data-lec]'); if (!b) return;
+    const { topic, lec } = b.dataset;
+    if (topic) startLesson(topicName(topic), () => chooseWords(writable().filter(w => w.topic === topic)));
+    else startLesson(lecLabel(+lec), () => chooseWords(writable().filter(w => w.lec === +lec)));
+  };
+  cacheAssets();
 }
-function renderWriteStats() {
-  const chars = new Set(allWords().flatMap(wChars));
-  const good = [...chars].filter(c => charLevel(c) >= 3).length;
-  $('#writeStats').textContent = `${good}/${chars.size} characters you can write well`;
-}
-function nextWriteWord(word) {
-  WS.word = word || pickWriteWord(); WS.idx = 0;
-  if (!WS.word) { $('#writeCard').innerHTML = '<div class="empty">No words in this selection.</div>'; return; }
-  startChar();
-}
-function startChar() {
-  const c = wChars(WS.word)[WS.idx];
-  WS.step = charLevel(c) === 0 ? 'watch' : 'recall';
-  renderWriteStep();
-}
-function wordPrompt() {
-  // show the word with the current character as a box, so you know which one to write
-  const chars = [...zh(WS.word)]; let k = -1;
-  const shown = chars.map(ch => { if (!isHan(ch)) return esc(ch); k++; return k === WS.idx ? '<span class="blank">□</span>' : (k < WS.idx ? esc(ch) : '<span class="later">' + esc(ch) + '</span>'); }).join('');
-  return `<div class="wprompt"><div class="zh wword">${WS.step === 'recall' ? shown : esc(zh(WS.word))}</div>
-    <div class="py">${esc(WS.word.p)}</div><div class="en">${esc(WS.word.e)}</div></div>`;
-}
-const STEP_TEXT = {
-  watch: ['1 · Watch', 'Watch the stroke order.'],
-  trace: ['2 · Trace', 'Write over the grey character with your finger.'],
-  recall: ['3 · From memory', 'Now write it without help.'],
-};
-function renderWriteStep() {
-  const c = wChars(WS.word)[WS.idx], total = wChars(WS.word).length;
-  const [title, sub] = STEP_TEXT[WS.step];
-  $('#writeCard').innerHTML = `${wordPrompt()}
-    <div class="wstep"><b>${title}</b>${total > 1 ? ` · character ${WS.idx + 1} of ${total}` : ''}<div class="q">${sub}</div></div>
-    <div id="wbox" class="wbox">${gridSvg()}</div>
-    <div id="wmsg" class="verdict"></div>
-    <div class="row" id="wbtns"></div>`;
-  WS.mistakes = 0; WS.hinted = false;
-  const size = Math.min(300, window.innerWidth - 70);
-  const box = $('#wbox'); box.style.width = box.style.height = size + 'px';
-  WS.writer = HanziWriter.create('wbox', c, {
-    width: size, height: size, padding: 12,
-    showCharacter: false, showOutline: WS.step === 'trace',
-    strokeColor: getComputedStyle(document.body).color, outlineColor: '#cfc8bc', drawingColor: getComputedStyle(document.body).color,
-    radicalColor: '#c82828', drawingWidth: 22, strokeAnimationSpeed: 1, delayBetweenStrokes: 250,
-    charDataLoader: (ch, onLoad, onError) => fetch('data/strokes/' + ch + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { WS.strokes = d.strokes.length; onLoad(d); }).catch(onError),
-    onLoadCharDataError: () => { $('#wmsg').textContent = 'No stroke data for this character yet.'; wButtons([['Skip', nextChar]]); },
-  });
-  if (WS.step === 'watch') {
-    WS.writer.animateCharacter();
-    wButtons([['↻ Replay', () => WS.writer.animateCharacter(), 'ghost'], ['I\'m ready →', () => { WS.step = 'trace'; renderWriteStep(); }]]);
-  } else {
-    WS.writer.quiz({
-      showHintAfterMisses: WS.step === 'trace' ? 1 : 3,
-      leniency: 1.1,
-      onMistake: s => { WS.mistakes++; if (s.mistakesOnStroke >= 3) WS.hinted = true; },
-      onComplete: s => writeDone(s.totalMistakes),
-    });
-    wButtons([['💡 Show me how', () => { WS.hinted = true; showNextStroke(); }, 'ghost']]);
-  }
-}
-function showNextStroke() {
-  // Hanzi Writer shows a hint itself after misses; this replays the animation as extra help
-  WS.writer.cancelQuiz(); WS.writer.showOutline();
-  WS.writer.animateCharacter({ onComplete: () => { WS.writer.hideCharacter(); WS.writer.quiz({ showHintAfterMisses: 1, onMistake: () => WS.mistakes++, onComplete: s => writeDone(s.totalMistakes) }); } });
-}
-function wButtons(list) {
-  $('#wbtns').innerHTML = list.map(([t, , cls], i) => `<button class="btn ${cls || ''}" data-i="${i}">${t}</button>`).join('');
-  $('#wbtns').onclick = e => { const b = e.target.closest('button'); if (b) list[+b.dataset.i][1](); };
-}
-function writeDone(totalMistakes) {
-  const c = wChars(WS.word)[WS.idx];
-  const strokes = WS.strokes || 8;
-  const msg = $('#wmsg');
-  if (WS.step === 'trace') {
-    msg.className = 'verdict ok'; msg.textContent = 'Nice! Now from memory.';
-    wButtons([['Next →', () => { WS.step = 'recall'; renderWriteStep(); }]]);
-    return;
-  }
-  // recall: good if few mistakes and no help
-  const good = !WS.hinted && totalMistakes <= Math.max(1, Math.round(strokes * 0.2));
-  const p = WS.prog[c] || { b: 0, d: 0 };
-  p.b = good ? Math.min(5, p.b + 1) : 0; p.d = Date.now() + W_WAIT[p.b];
-  WS.prog[c] = p; store.set('wprog', WS.prog); renderWriteStats();
-  msg.className = 'verdict ' + (good ? 'ok' : totalMistakes ? 'warn' : 'ok');
-  msg.textContent = good ? (totalMistakes ? `Correct ✓ (${totalMistakes} small slip${totalMistakes > 1 ? 's' : ''})` : 'Perfect ✓') : `Done, with ${totalMistakes} mistake${totalMistakes === 1 ? '' : 's'}. You'll see it again soon.`;
-  speak(c);
-  const last = WS.idx >= wChars(WS.word).length - 1;
-  wButtons([['↻ Again', () => { WS.step = good ? 'recall' : 'trace'; renderWriteStep(); }, 'ghost'], [last ? 'Next word →' : 'Next character →', nextChar]]);
-}
-function nextChar() {
-  if (WS.idx < wChars(WS.word).length - 1) { WS.idx++; startChar(); }
-  else nextWriteWord();
-}
-function gridSvg() {
-  // 米字格 practice grid
-  return `<svg class="wgrid" viewBox="0 0 100 100" preserveAspectRatio="none"><rect x="0.5" y="0.5" width="99" height="99" fill="none" stroke="#c8282855"/>
-    <line x1="0" y1="50" x2="100" y2="50"/><line x1="50" y1="0" x2="50" y2="100"/><line x1="0" y1="0" x2="100" y2="100"/><line x1="100" y1="0" x2="0" y2="100"/></svg>`;
+function chooseWords(pool, mixed) {
+  const due = w => wChars(w).some(isDue), seen = w => wChars(w).some(c => WS.prog[c]);
+  // weakest first; sort is stable, so new words come in the order of the lectures
+  const review = pool.filter(w => seen(w) && due(w)).sort((a, b) => wordLevel(a) - wordLevel(b));
+  let fresh = pool.filter(w => !seen(w));
+  if (mixed) fresh = fresh.filter(hasPic);
+  const list = [...review.slice(0, mixed ? 4 : LESSON_SIZE), ...fresh];
+  // nothing due and nothing new: take the ones that come due soonest
+  const soon = w => Math.min(...wChars(w).map(c => (WS.prog[c] || { d: 0 }).d));
+  const rest = pool.filter(w => !list.includes(w)).sort((a, b) => soon(a) - soon(b));
+  return [...list, ...rest].slice(0, LESSON_SIZE);
 }
 // practise a specific word from the Words tab
-function practiseWriting(w) { showTab('write'); nextWriteWord(w); }
+function practiseWriting(w) { startLesson('Practise', () => [w]); showTab('write'); }
 
-// fetch stroke data for every character once, so writing works offline
-async function cacheStrokes() {
-  const chars = [...new Set(allWords().flatMap(w => [...w.s + w.t].filter(isHan)))];
-  const done = new Set(store.get('strokesCached', []));
-  const todo = chars.filter(c => !done.has(c));
-  for (let i = 0; i < todo.length; i += 8) {
-    await Promise.all(todo.slice(i, i + 8).map(c => fetch('data/strokes/' + c + '.json').then(r => { if (r.ok) done.add(c); }).catch(() => {})));
+/* ---------- lesson page ---------- */
+function startLesson(title, pick) {
+  const words = pick(); if (!words.length) { toast('No words here yet'); return; }
+  WS.lesson = { title, pick, words, graded: {}, results: new Map() };
+  startRound(words.every(w => wordLevel(w) >= 1) ? 'memory' : 'trace');
+}
+function closeLesson() { WS.lesson = null; renderWriteChrome(); window.scrollTo(0, 0); }
+function startRound(round) {
+  const L = WS.lesson; L.round = round;
+  $('#writeHome').innerHTML = '';
+  const seg = (name, opts) => `<div class="seg" data-seg="${name}">${opts.map(([v, l, on]) => `<button data-v="${v}" class="${on ? 'on' : ''}" aria-pressed="${!!on}">${l}</button>`).join('')}</div>`;
+  $('#writeLesson').innerHTML = `
+    <div class="lbar"><div class="lrow"><button class="icon-btn" id="lBack" aria-label="Back">${icon('back')}</button>
+        <div class="ltitle"><b>${esc(L.title)}</b><small id="lCount"></small></div>
+        <button class="btn small" id="lDone">${icon('check')} Complete</button></div>
+      <div class="lrow">${seg('round', [['trace', 'Trace', round === 'trace'], ['memory', 'From memory', round === 'memory']])}
+        ${seg('script', [['s', '简', !wTrad()], ['t', '繁', wTrad()]])}</div></div>
+    ${L.words.map(cardHtml).join('')}
+    <div class="lend" id="lEnd"></div>`;
+  drawKai($('#writeLesson'));
+  L.cards = L.words.map((w, i) => makeCard(w, $('#wc' + i), round));
+  $('#lBack').onclick = closeLesson;
+  $('#lDone').onclick = endRound;
+  $('#writeLesson').querySelectorAll('[data-seg]').forEach(s => s.onclick = e => {
+    const b = e.target.closest('button'); if (!b || b.classList.contains('on')) return;
+    if (s.dataset.seg === 'script') { WS.trad = b.dataset.v === 't'; startRound(L.round); } else startRound(b.dataset.v);
+  });
+  updateCount();
+  window.scrollTo(0, 0);
+}
+function cardHtml(w, i) {
+  const memory = WS.lesson.round === 'memory', main = wText(w), other = wTrad() ? w.s : w.t;
+  const head = memory ? [...main].map(c => isHan(c) ? '<span class="blank"></span>' : esc(c)).join('') : kai(main);
+  const tool = (act, ic, label, cls = '') => `<button data-act="${act}" class="${cls}">${icon(ic)}<small>${label}</small></button>`;
+  return `<article class="card wcard" id="wc${i}">
+    <div class="whead zh">${head}</div>
+    ${!memory && S.script === 'both' && other && other !== main ? `<div class="wother zh">${esc(other)}</div>` : ''}
+    <div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div>
+    <div class="tools">${tool('strokes', 'strokes', 'Strokes')}${tool('undo', 'undo', 'Undo')}${tool('clear', 'clear', 'Clear', 'red')}${tool('speak', 'speak', 'Listen')}${w.hint ? tool('hint', 'hint', 'Hint') : ''}</div>
+    <div class="whint"></div>
+    <div class="cells"></div>
+    <div class="wmsg" role="status"></div>
+    <button class="round" data-act="done" aria-label="Done, next word">${icon('check')}</button>
+  </article>`;
+}
+function cellLayout(n) {
+  // phone: two big boxes per row, so there is room for a finger. Wide screen: picture and boxes in one row.
+  const W = Math.min(window.innerWidth, 720) - 46, gap = 8;
+  if (window.innerWidth >= 600) return { cols: Math.min(n + 1, 4), size: Math.min(170, (W - 3 * gap) / Math.min(n + 1, 4)), wide: false };
+  return { cols: 2, size: (W - gap) / 2, wide: n % 2 === 0 };
+}
+function makeCard(w, el, round) {
+  const chars = wChars(w), { cols, size, wide } = cellLayout(chars.length), px = Math.floor(size);
+  const card = { w, el, boxes: [], history: [], done: false };
+  const cells = el.querySelector('.cells');
+  cells.style.gridTemplateColumns = `repeat(${cols}, ${px}px)`;
+  cells.innerHTML = pic(w, wide ? 'cell wide' : 'cell') + chars.map(() => `<div class="wbox" style="width:${px}px;height:${px}px">${gridSvg()}</div>`).join('');
+  card.boxes = [...cells.querySelectorAll('.wbox')].map((boxEl, i) => makeBox(card, boxEl, chars[i], px, round));
+  el.onclick = e => { const b = e.target.closest('[data-act]'); if (b) cardAction(card, b.dataset.act); };
+  return card;
+}
+const loadChar = (c, ok, fail) => getStrokes(c).then(ok, fail);
+function makeBox(card, el, c, px, round) {
+  const box = { el, c, px, n: 0, total: 0, mistakes: 0, helped: false, done: false };
+  box.writer = HanziWriter.create(el, c, {
+    width: px, height: px, padding: px * .07, showCharacter: false, showOutline: round === 'trace',
+    strokeColor: css('--ink'), drawingColor: css('--ink'), outlineColor: css('--guide'), highlightColor: css('--blue'),
+    drawingWidth: 38, strokeFadeDuration: 150, charDataLoader: loadChar,
+    onLoadCharDataSuccess: d => { box.total = d.strokes.length; },
+    onLoadCharDataError: () => { box.done = box.skip = true; el.insertAdjacentHTML('beforeend', '<small class="nodata">No strokes for this one yet</small>'); refreshCard(card); },
+  });
+  box.start = () => box.writer.quiz({
+    quizStartStrokeNum: box.n, leniency: 1.2, showHintAfterMisses: round === 'trace' ? 1 : 3, highlightOnComplete: false,
+    onMistake: s => { box.mistakes++; if (round === 'memory' && s.mistakesOnStroke >= 3) box.helped = true; },
+    onCorrectStroke: () => { box.n++; card.history.push(box); },
+    onComplete: () => { box.done = true; if (round === 'memory') gradeBox(box); refreshCard(card); },
+  });
+  box.start();
+  return box;
+}
+function restartBox(box, n) { box.writer.cancelQuiz(); box.n = n; box.done = false; box.start(); }
+function cardAction(card, act) {
+  const memory = WS.lesson.round === 'memory';
+  if (act === 'speak') speak(wText(card.w).replace('…', ''));
+  if (act === 'hint') card.el.querySelector('.whint').innerHTML = `<div class="hint-box">${icon('hint')}<span>${esc(card.w.hint)}</span></div>`;
+  if (act === 'strokes') { if (memory) card.boxes.forEach(b => { if (!b.done) b.helped = true; }); showStrokes(card); }
+  if (act === 'undo') {
+    const box = card.history.pop(); if (!box) return;
+    card.done = false; restartBox(box, box.n - 1); refreshCard(card);
   }
-  store.set('strokesCached', [...done]);
+  if (act === 'clear') { card.history = []; card.done = false; card.boxes.forEach(b => { if (!b.skip) restartBox(b, 0); }); refreshCard(card); }
+  if (act === 'done') {
+    if (!card.boxes.every(b => b.done)) { toast(memory ? 'Stuck? Tap Strokes to see how it is written' : 'Write over the grey strokes first'); return; }
+    card.done = true; refreshCard(card); speak(wText(card.w).replace('…', ''));
+    const all = WS.lesson.cards, at = all.indexOf(card), next = all.slice(at).find(c => !c.done) || all.find(c => !c.done);
+    scrollToEl(next ? next.el : $('#lEnd'));
+  }
+}
+function scrollToEl(el) {
+  const top = el.getBoundingClientRect().top + scrollY - document.querySelector('header').offsetHeight - ($('.lbar') ? $('.lbar').offsetHeight : 0) - 6;
+  window.scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+}
+// draws each character in blue on a layer above the box, then takes the layer away; what you wrote stays
+async function showStrokes(card) {
+  if (card.showing) return; card.showing = true;
+  for (const b of card.boxes) {
+    if (b.skip) continue;
+    const layer = document.createElement('div'); layer.className = 'demo'; b.el.append(layer);
+    const demo = HanziWriter.create(layer, b.c, { width: b.px, height: b.px, padding: b.px * .07, showCharacter: false, showOutline: true, outlineColor: css('--guide'),
+      strokeColor: css('--blue'), strokeAnimationSpeed: 1.3, delayBetweenStrokes: 160, charDataLoader: loadChar });
+    await demo.animateCharacter(); await new Promise(r => setTimeout(r, 450));
+    layer.remove();
+    if (!b.el.isConnected) break;   // the page was closed meanwhile
+  }
+  card.showing = false;
+}
+function refreshCard(card) {
+  if (!WS.lesson || !WS.lesson.cards) return;
+  const ready = card.boxes.every(b => b.done), msg = card.el.querySelector('.wmsg');
+  card.el.classList.toggle('ready', ready); card.el.classList.toggle('finished', card.done);
+  msg.textContent = '';
+  if (ready && WS.lesson.round === 'memory') {
+    const slips = card.boxes.reduce((n, b) => n + b.mistakes, 0), good = card.boxes.every(boxGood);
+    WS.lesson.results.set(card.w, { good, slips });
+    msg.className = 'wmsg ' + (good ? 'ok' : 'warn');
+    msg.textContent = good ? (slips ? `Correct, ${slips} small slip${slips > 1 ? 's' : ''}` : 'Perfect') : 'You will see this one again soon';
+  }
+  updateCount();
+}
+function updateCount() {
+  const L = WS.lesson, n = L.cards.filter(c => c.done).length, all = n === L.cards.length;
+  $('#lCount').textContent = `${n} of ${L.cards.length} words`;
+  $('#lEnd').innerHTML = !all ? '' : `<div class="card"><b>${L.round === 'trace' ? 'All traced. Now the same words without the grey guide.' : 'Page finished.'}</b><div class="row"><button class="btn" id="lNext">${L.round === 'trace' ? 'Write from memory' : 'See how it went'} ${icon('next')}</button></div></div>`;
+  if (all) $('#lNext').onclick = endRound;
+}
+const boxGood = b => b.skip || (!b.helped && b.mistakes <= Math.max(1, Math.round(b.total * .2)));
+function gradeBox(b) {
+  // once per page: a character that appears in two words cannot climb two levels, but a miss always counts
+  const good = boxGood(b), G = WS.lesson.graded;
+  if (G[b.c] === false || (G[b.c] && good)) return;
+  G[b.c] = good;
+  const lvl = good ? Math.min(5, charLevel(b.c) + 1) : 0;
+  WS.prog[b.c] = { b: lvl, d: Date.now() + W_WAIT[lvl] }; store.set('wprog', WS.prog);
+}
+function endRound() {
+  const L = WS.lesson;
+  if (L.round === 'trace') return startRound('memory');
+  if (!L.results.size) return closeLesson();
+  const row = w => {
+    const r = L.results.get(w);
+    return `<div class="word">${pic(w, 'small')}<div class="big zh">${esc(wText(w))}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>
+      <span class="tag ${!r ? '' : r.good ? 'ok' : 'warn'}">${!r ? 'skipped' : r.good ? 'got it' : 'again soon'}</span></div>`;
+  };
+  $('#writeLesson').innerHTML = `<div class="card summary"><h2>${[...L.results.values()].filter(r => r.good).length} of ${L.words.length} from memory</h2>${L.words.map(row).join('')}
+    <div class="row"><button class="btn ghost" id="lHome">All topics</button><button class="btn" id="lMore">${L.words.length === 1 ? 'Again' : 'Next page'} ${icon('next')}</button></div></div>`;
+  $('#lHome').onclick = closeLesson;
+  $('#lMore').onclick = () => startLesson(L.title, L.pick);
+  window.scrollTo(0, 0);
+}
+function gridSvg() {
+  return `<svg class="wgrid" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H100M50 0V100"/></svg>`;
+}
+
+// fetch stroke data and pictures once, so everything works offline
+async function cacheAssets() {
+  if (cacheAssets.busy) return; cacheAssets.busy = true;
+  const chars = [...new Set(allWords().flatMap(w => [...w.s + w.t].filter(isHan)))].map(c => 'data/strokes/' + c + '.json');
+  const urls = [...chars, ...new Set([...Object.values(PICS.words), ...Object.values(PICS.topics)].map(picSrc))];
+  const done = new Set(store.get('assetsCached1', []));
+  const todo = urls.filter(u => !done.has(u));
+  for (let i = 0; i < todo.length; i += 8) {
+    await Promise.all(todo.slice(i, i + 8).map(u => fetch(u).then(r => { if (r.ok) done.add(u); }).catch(() => {})));
+  }
+  store.set('assetsCached1', [...done]); cacheAssets.busy = false;
 }

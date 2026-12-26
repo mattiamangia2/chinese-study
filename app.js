@@ -9,6 +9,42 @@ const store = {
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 1800); }
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+const icon = n => `<svg class="i"><use href="#i-${n}"/></svg>`;
+
+/* ---------- pictures ---------- */
+let PICS = { words: {}, topics: {} };   // word -> file in img/pics (made by tools/pictures.js)
+const picSrc = f => `img/pics/${f}.webp`;
+const hasPic = w => !!PICS.words[w.s];
+function pic(w, cls = '') {
+  return hasPic(w) ? `<span class="pic ${cls}"><img src="${picSrc(PICS.words[w.s])}" alt="" loading="lazy"></span>`
+    : `<span class="pic none ${cls}"><small>${w.mine ? 'your word' : 'grammar word'}</small></span>`;
+}
+// words you can really picture, used to illustrate sentences and rules
+const CONCRETE = new Set(['food', 'drinks', 'objects', 'family', 'place', 'animals', 'sport', 'weather', 'travel', 'body', 'activity', 'holidays', 'China', 'work', 'colours']);
+const concrete = w => hasPic(w) && (CONCRETE.has(w.topic) || '咖啡 狗 牛肉 爸爸 妈妈'.split(' ').includes(w.s));
+const picStrip = ws => ws.length ? `<div class="pics">${ws.map(w => pic(w, 'mini')).join('')}</div>` : '';
+function wordsIn(text, max) {
+  const out = [];
+  for (const w of WORDS.filter(concrete).sort((a, b) => b.s.length - a.s.length)) {
+    if (text.includes(w.s)) { out.push([text.indexOf(w.s), w]); text = text.replaceAll(w.s, ' '.repeat(w.s.length)); }
+  }
+  return out.sort((a, b) => a[0] - b[0]).slice(0, max).map(x => x[1]);
+}
+
+/* ---------- brush characters ----------
+   Draws characters from the stroke data, so they look handwritten and match the Write tab.
+   Until the data arrives (or if there is none) the normal font shows. */
+const isHan = c => /[㐀-鿿]/.test(c);
+const strokeData = {};
+const getStrokes = c => strokeData[c] = strokeData[c] || fetch('data/strokes/' + c + '.json').then(r => { if (!r.ok) throw new Error('no strokes'); return r.json(); }).catch(e => { delete strokeData[c]; throw e; });
+const kai = text => [...text].map(c => isHan(c) ? `<span class="kai" data-kai="${c}">${c}</span>` : esc(c)).join('');
+function drawKai(root) {
+  root.querySelectorAll('[data-kai]').forEach(el => {
+    const c = el.dataset.kai; el.removeAttribute('data-kai');
+    getStrokes(c).then(d => { el.innerHTML = `<svg viewBox="0 0 1024 1024" role="img" aria-label="${c}"><g transform="translate(0 900) scale(1 -1)">${d.strokes.map(p => `<path d="${p}"/>`).join('')}</g></svg>`; }).catch(() => {});
+  });
+}
+
 /* ---------- pinyin ---------- */
 const TONES = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', v: 'ǖǘǚǜ' };
 function markSyllable(syl, tone) {
@@ -126,7 +162,7 @@ function speak(text) {
   u.lang = u.voice ? u.voice.lang : lang; u.rate = 0.8;
   speechSynthesis.speak(u);
 }
-const spk = text => `<button class="speak" data-say="${esc(text)}" aria-label="Listen">🔊</button>`;
+const spk = text => `<button class="speak" data-say="${esc(text)}" aria-label="Listen">${icon('speak')}</button>`;
 document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.stopPropagation(); speak(b.dataset.say); } });
 
 /* ---------- tabs ---------- */
@@ -196,8 +232,9 @@ function nextQuestion() {
   if (mode === 'pick') {
     const pool = allWords().filter(x => x.s !== w.s);
     const opts = shuffle([w, ...shuffle(pool.slice()).slice(0, 3)]);
-    card.innerHTML = `<div class="q">Which one means…</div><div class="prompt en">${esc(w.e)}</div>
-      <div class="choices">${opts.map(o => `<button class="zh" data-s="${esc(o.s)}">${esc(zh(o))}</button>`).join('')}</div><div id="after"></div>`;
+    card.innerHTML = `<div class="q">Which one means…</div>${pic(w)}<div class="prompt en">${esc(w.e)}</div>
+      <div class="choices">${opts.map(o => `<button class="zh" data-s="${esc(o.s)}">${kai(zh(o))}</button>`).join('')}</div><div id="after"></div>`;
+    drawKai(card);
     card.querySelector('.choices').onclick = e => {
       const b = e.target.closest('button'); if (!b || cur.done) return;
       const ok = b.dataset.s === w.s;
@@ -210,12 +247,13 @@ function nextQuestion() {
     // the character hints would give the answer away when no character is shown
     const showHint = w.hint && (mode === 'py' || mode === 'en');
     const prompt = mode === 'pe' ? `<div class="prompt pinyin">${esc(w.p)} ${spk(zh(w))}</div>`
-      : mode === 'ep' ? `<div class="prompt en">${esc(w.e)}</div>`
-      : `<div class="prompt zh">${esc(zh(w))}</div>${zhSub(w)}`;
+      : mode === 'ep' ? `${pic(w)}<div class="prompt en">${esc(w.e)}</div>`
+      : `${mode === 'py' ? pic(w) : ''}<div class="prompt zh">${kai(zh(w))}</div>${zhSub(w)}`; // the picture would give the English away
     card.innerHTML = `<div class="q">${T.q}</div>${prompt}
       <input class="answer-input" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${T.ph}">
-      <div class="row"><button class="btn" id="checkBtn">Check</button>${showHint ? '<button class="btn ghost" id="hintBtn">💡 Hint</button>' : ''}<button class="btn ghost" id="dunno">Show me</button></div><div id="hintBox"></div><div id="after"></div>`;
-    const hb = $('#hintBtn'); if (hb) hb.onclick = () => { $('#hintBox').innerHTML = `<div class="hint-box">💡 ${esc(w.hint)}</div>`; hb.remove(); inp.focus(); };
+      <div class="row"><button class="btn" id="checkBtn">Check</button>${showHint ? `<button class="btn ghost" id="hintBtn">${icon('hint')} Hint</button>` : ''}<button class="btn ghost" id="dunno">Show me</button></div><div id="hintBox"></div><div id="after"></div>`;
+    drawKai(card);
+    const hb = $('#hintBtn'); if (hb) hb.onclick = () => { $('#hintBox').innerHTML = `<div class="hint-box">${icon('hint')}<span>${esc(w.hint)}</span></div>`; hb.remove(); inp.focus(); };
     const inp = $('#ans');
     setTimeout(() => inp.focus(), 50);
     const go = () => {
@@ -244,7 +282,8 @@ function finish(ok, toneWarn, canOverride) {
   const after = $('#after');
   const verdict = ok ? (toneWarn ? `<div class="verdict warn">Right word, check the tones</div>` : `<div class="verdict ok">Correct ✓</div>`) : `<div class="verdict bad">Not quite</div>`;
   after.innerHTML = verdict + wordReveal(w) +
-    `<div class="row">${!ok && canOverride ? '<button class="btn ghost small" id="override">I was right</button>' : ''}<button class="btn" id="nextBtn">Next →</button></div>`;
+    `<div class="row">${!ok && canOverride ? '<button class="btn ghost small" id="override">I was right</button>' : ''}<button class="btn" id="nextBtn">Next ${icon('next')}</button></div>`;
+  drawKai(after);
   $('#nextBtn').onclick = nextQuestion;
   const ov = $('#override'); if (ov) ov.onclick = () => { S.stats.wrong--; grade(w, true, true); ov.remove(); after.querySelector('.verdict').className = 'verdict ok'; after.querySelector('.verdict').textContent = 'Counted as correct ✓'; };
   const cb = $('#checkBtn'); if (cb) cb.remove();
@@ -262,12 +301,13 @@ function grade(w, ok, isOverride) {
 }
 function renderStats() {
   const all = allWords(), learned = all.filter(w => (S.progress[wkey(w)] || {}).b >= 3).length;
-  $('#quizStats').innerHTML = `Streak ${S.stats.streak} · best ${S.stats.best} · ${learned}/${all.length} words well known`;
+  $('#quizStats').innerHTML = `<div class="bar"><i style="width:${all.length ? learned / all.length * 100 : 0}%"></i></div>Streak ${S.stats.streak} · best ${S.stats.best} · ${learned}/${all.length} words well known`;
 }
 function wordReveal(w) {
-  return `<div class="reveal"><div class="big zh">${esc(zh(w))} ${spk(zh(w))}</div>
+  const shown = cur && ['pick', 'ep', 'py'].includes(cur.mode);
+  return `<div class="reveal">${shown ? '' : pic(w)}<div class="big zh">${kai(zh(w))} ${spk(zh(w))}</div>
     ${zhOther(w) !== zh(w) ? `<div class="q zh">${S.script === 'trad' ? 'Simplified' : 'Traditional'}: ${esc(zhOther(w))}</div>` : ''}
-    <div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div>${w.hint ? `<div class="hint-box">💡 ${esc(w.hint)}</div>` : ''}${exBlock(w.ex)}</div>`;
+    <div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div>${w.hint ? `<div class="hint-box">${icon('hint')}<span>${esc(w.hint)}</span></div>` : ''}${exBlock(w.ex)}</div>`;
 }
 function exBlock(ex) {
   if (!ex || !(ex.s || ex.t)) return '';
@@ -292,10 +332,10 @@ function renderWords() {
   $('#wordList').innerHTML = list.map(w => {
     const p = S.progress[wkey(w)], b = p ? p.b : 0;
     const k = wkey(w);
-    return `<div class="word" data-k="${esc(k)}"><div class="big zh">${esc(zh(w))}${zhSub(w)}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>
+    return `<div class="word" data-k="${esc(k)}">${pic(w, 'small')}<div class="big zh">${esc(zh(w))}${zhSub(w)}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>
       <div class="dots" title="How well you know it">${'<b>●</b>'.repeat(b)}${'●'.repeat(5 - b)}</div></div>
       ${openWord === k ? `<div class="detail">${zhOther(w) !== zh(w) ? `<span class="zh">${esc(zhOther(w))}</span> · ` : ''}${w.type ? `<span class="tag">${esc(w.type)}</span>` : ''}${w.topic ? `<span class="tag">${esc(w.topic)}</span>` : ''}<span class="tag">${lecLabel(w.lec)}</span> ${spk(zh(w))}
-        ${w.hint ? `<div class="hint-box">💡 ${esc(w.hint)}</div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}<div class="row" style="justify-content:flex-start"><button class="btn ghost small" data-practise="${esc(k)}">✍️ Practise writing</button></div></div>` : ''}`;
+        ${w.hint ? `<div class="hint-box">${icon('hint')}<span>${esc(w.hint)}</span></div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}<div class="row" style="justify-content:flex-start"><button class="btn ghost small" data-practise="${esc(k)}">${icon('write')} Practise writing</button></div></div>` : ''}`;
   }).join('') || '<div class="empty">Nothing found. Try the Add tab.</div>';
 }
 $('#wordSearch').oninput = () => renderWords();
@@ -313,7 +353,8 @@ function renderSentences() {
   $('#sentList').innerHTML = list.map(s => {
     const hide = practice && !revealed.has(s.id);
     const nw = s.new && s.new.length ? `<div class="newwords">${s.new.map(n => `<button data-new='${esc(JSON.stringify(n))}' class="zh">${esc(zh(n))} <small>new</small></button>`).join('')}</div>` : '';
-    return `<div class="card sent" data-id="${s.id}">
+    const pics = picStrip(s.words.map(i => WORDS[i]).filter(w => w && concrete(w)).slice(0, 3));
+    return `<div class="card sent" data-id="${s.id}">${pics}
       ${practice ? `<div class="practice-en">${esc(s.e)}</div>` : ''}
       <div class="${hide ? 'hidden' : ''}">
         <div class="zh">${esc(zh(s))} ${spk(zh(s))}</div>${zhSub(s)}
@@ -338,7 +379,7 @@ function renderRules() {
   const groups = {};
   RULES.forEach(r => (groups[r.rule] = groups[r.rule] || []).push(r));
   $('#ruleList').innerHTML = Object.entries(groups).map(([rule, rs]) => `<div class="card"><h2 style="margin-top:0">${esc(rule)}</h2>
-    ${rs.map(r => `<div class="ex"><div class="zh">${esc(zh(r))} ${spk(zh(r))}</div>${zhSub(r)}<div class="py">${esc(r.p)}</div><div class="en">${esc(r.e)}</div>${r.note ? `<div class="fix">${esc(r.note)}</div>` : ''}</div>`).join('')}</div>`).join('');
+    ${rs.map(r => `<div class="ex">${picStrip(wordsIn(r.s, 2))}<div class="zh">${esc(zh(r))} ${spk(zh(r))}</div>${zhSub(r)}<div class="py">${esc(r.p)}</div><div class="en">${esc(r.e)}</div>${r.note ? `<div class="fix">${esc(r.note)}</div>` : ''}</div>`).join('')}</div>`).join('');
 }
 
 /* ---------- ADD ---------- */
@@ -427,12 +468,16 @@ $('#settingsBtn').onclick = () => {
   $('#dlgBody').innerHTML = `<h2 style="margin-top:0">Settings</h2>
     <label>Characters</label>
     <select id="s_script"><option value="both">Both (simplified big, traditional small)</option><option value="simp">Simplified only (学, 这)</option><option value="trad">Traditional only (學, 這)</option></select>
+    <label>Look</label>
+    <select id="s_theme"><option value="paper">White paper</option><option value="auto">Follow the phone (dark at night)</option></select>
     <label>Your progress</label>
     <div class="row" style="justify-content:flex-start"><button class="btn ghost small" id="s_backup">Back up</button><button class="btn ghost small" id="s_restore">Restore</button><button class="btn ghost small" id="s_reset">Reset quiz progress</button></div>
     <p class="hint">Progress is saved on this phone only. Back up before clearing browser data.</p>
     <div class="row"><button class="btn" id="s_close">Done</button></div>`;
   $('#s_script').value = S.script;
   $('#s_script').onchange = e => { S.script = e.target.value; store.set('script', S.script); refreshAll(); };
+  $('#s_theme').value = store.get('theme', 'paper');
+  $('#s_theme').onchange = e => { store.set('theme', e.target.value); applyTheme(); };
   $('#s_close').onclick = () => $('#dlg').close();
   $('#s_reset').onclick = () => { if (confirm('Reset all quiz progress?')) { S.progress = {}; S.stats = { right: 0, wrong: 0, streak: 0, best: 0 }; saveProgress(); store.set('stats', S.stats); refreshAll(); toast('Progress reset'); } };
   $('#s_backup').onclick = async () => {
@@ -446,15 +491,18 @@ $('#settingsBtn').onclick = () => {
   };
   $('#dlg').showModal();
 };
+function applyTheme() { document.documentElement.dataset.theme = store.get('theme', 'paper'); }
 function refreshAll() {
   const active = document.querySelector('nav button.active').dataset.tab;
+  WS.trad = null; WS.lesson = null;   // the writing page starts again with the new settings
   cur = null; renderQuizChrome(); showTab(active);
 }
 
 /* ---------- boot ---------- */
 (async function boot() {
   const get = n => fetch('data/' + n + '.json').then(r => r.json());
-  [WORDS, SENTS, RULES] = await Promise.all([get('words'), get('sentences'), get('rules')]);
+  applyTheme();
+  [WORDS, SENTS, RULES, PICS] = await Promise.all([get('words'), get('sentences'), get('rules'), get('pictures').catch(() => PICS)]);
   renderQuizChrome();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
   if ('speechSynthesis' in window) speechSynthesis.getVoices();
