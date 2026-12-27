@@ -1,10 +1,10 @@
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'v7';
+const VERSION = 'v8';
 // Pictures and stroke data almost never change, so they live in their own cache that survives updates.
 // Bump this one only when existing pictures are redrawn.
 const ASSETS = 'assets-1';
-const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'write.js', 'lib/hanzi-writer.min.js'];
-const DATA = ['data/words.json', 'data/sentences.json', 'data/rules.json', 'data/pictures.json'];
+const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'write.js', 'families.js', 'lib/hanzi-writer.min.js'];
+const DATA = ['data/words.json', 'data/sentences.json', 'data/rules.json', 'data/pictures.json', 'data/families.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.concat(DATA))).then(() => self.skipWaiting()));
 });

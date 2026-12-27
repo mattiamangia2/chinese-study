@@ -10,6 +10,8 @@
      'day:-1' 'week:0' 'month:1' 'year:1'   calendar strip, 0 = now
      'ball:front'       where the ball is compared to the box
      'dots:7'           a number
+     'lamp:desk'        lamps, for the word families
+   Pictures for word families are listed in tools/families.js; a word that is also here keeps this picture.
    A word that is not here (mostly grammar particles) gets a plain tile in the app. */
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
@@ -68,6 +70,11 @@ const PICS = {
 const COVERS = { basics: 'waving-hand', verbs: 'person-running', timeframe: 'spiral-calendar', quantity: 'abacus', rules: 'puzzle-piece', food: 'steaming-bowl', objects: 'package', family: 'man|woman|child', activity: 'person-bouncing-ball',
   place: 'world-map', position: 'ball:above', learn: 'books', work: 'briefcase', body: 'flexed-biceps', weather: 'sun-behind-rain-cloud', questions: 'red-question-mark', manners: 'folded-hands', travel: 'airplane', sport: 'soccer-ball', colours: 'artist-palette',
   people: 'busts-in-silhouette', drinks: 'bubble-tea', animals: 'panda', holidays: 'red-envelope', China: 'flag:cn' };
+
+// word families: a picture for every main character and for the words that have none above
+const FAMS = require('./families.js').parse(), HEADS = {}, FAM = {};
+for (const f of FAMS) { HEADS[f.c] = f.pic; for (const w of f.words) if (!PICS[w.s]) FAM[w.s] = FAM[w.s] || w.spec; }
+const ALL = [PICS, COVERS, HEADS, FAM].flatMap(o => Object.values(o));
 
 /* ---------- drawing ---------- */
 const lib = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
@@ -134,8 +141,18 @@ const FLAGS = {
 };
 function star(cx, cy, r, f) { return `<polygon fill="${f}" points="${[...Array(10)].map((_, i) => { const a = i * Math.PI / 5, q = i % 2 ? r * .4 : r; return `${cx + q * Math.sin(a)},${cy - q * Math.cos(a)}`; }).join(' ')}"/>`; }
 const TABLE = '<path d="M18 44h10v40h-8zM72 44h10l-2 40h-8z" fill="#a86f2d"/><rect x="6" y="32" width="88" height="14" rx="5" fill="#d99a4e"/><rect x="6" y="32" width="88" height="6" rx="3" fill="#ebb876"/>';
+const LIGHT = '#ffd45e', BEAM = '#ffe9a8';
+function lamp(kind) {
+  const line = (d, w = 5) => `<path d="${d}" fill="none" stroke="${NAVY}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return {
+    desk: () => `<path d="M46 40L84 47L92 82H40z" fill="${BEAM}"/>` + rect(12, 82, 48, 8, NAVY) + line('M34 82L18 52L44 26') + `<circle cx="18" cy="52" r="5" fill="${RED}"/><circle cx="64" cy="43" r="8" fill="${LIGHT}"/><path d="M42 39C44 18 62 8 76 17S88 38 87 47z" fill="${RED}"/>`,
+    street: () => `<path d="M36 90L47 52H65L88 90z" fill="#7d8899"/><path d="M57 56v7M59 68v8M61 81v8" stroke="#fff" stroke-width="3"/><path d="M46 20H74L92 90H30z" fill="${BEAM}" opacity=".6"/>` + line('M18 90V28C18 16 26 12 36 12H46') + rect(42, 7, 36, 10, NAVY) + `<path d="M46 17H74a14 7 0 0 1-28 0z" fill="${LIGHT}"/>`,
+    car: () => `<path d="M24 60L2 48V84zM76 60L98 48V84z" fill="${BEAM}"/>` + rect(20, 72, 14, 16, '#3a4352') + rect(66, 72, 14, 16, '#3a4352') + `<path d="M30 24H70L80 48H20z" fill="${RED}"/><path d="M34 29H66L72 47H28z" fill="#cfe6fb"/>` + rect(14, 46, 72, 32, RED, 8) + rect(38, 60, 24, 9, '#a92c33', 3) + `<circle cx="26" cy="61" r="9" fill="#fff"/><circle cx="26" cy="61" r="6.5" fill="${LIGHT}"/><circle cx="74" cy="61" r="9" fill="#fff"/><circle cx="74" cy="61" r="6.5" fill="${LIGHT}"/>`,
+    tower: () => `<path d="M54 26L98 10V44z" fill="${BEAM}"/><path d="M38 36H60L68 84H30z" fill="#fff" stroke="#aebfd6" stroke-width="2"/><path d="M36.3 46H61.7L64 60H34zM32 72H66L68 84H30z" fill="${RED}"/>` + rect(39, 18, 20, 16, LIGHT, 2, `stroke="${NAVY}" stroke-width="2.5"`) + rect(33, 33, 32, 5, NAVY, 2) + `<path d="M34 19L49 6L64 19z" fill="${NAVY}"/><path d="M8 86q7-7 14 0t14 0 14 0 14 0 14 0 14 0" fill="none" stroke="#4a90d9" stroke-width="5" stroke-linecap="round"/>`,
+  }[kind]();
+}
 const SPECIAL = {
-  day: v => strip('day', +v), week: v => strip('week', +v), month: v => strip('month', +v), year: v => strip('year', +v), dots: v => dots(+v), ball,
+  day: v => strip('day', +v), week: v => strip('week', +v), month: v => strip('month', +v), year: v => strip('year', +v), dots: v => dots(+v), ball, lamp,
   flag: v => `<clipPath id="fl"><rect x="8" y="24" width="84" height="52" rx="6"/></clipPath><g clip-path="url(#fl)">${FLAGS[v]}</g><rect x="8" y="24" width="84" height="52" rx="6" fill="none" stroke="#0002" stroke-width="1.5"/>`,
   cal: v => rect(14, 14, 72, 72, '#fff', 10, 'stroke="#aebfd6" stroke-width="3"') + `<path d="M14 38V24a10 10 0 0 1 10-10h52a10 10 0 0 1 10 10v14z" fill="${RED}"/>` + text(v, 50, 70, 26, NAVY),
   num: v => rect(6, 28, 88, 44, NAVY, 10) + text(v, 50, 61, 32),
@@ -162,13 +179,13 @@ function draw(spec) {
 }
 (async () => {
   const bad = []; // report every wrong emoji name at once
-  for (const s of [...Object.values(PICS), ...Object.values(COVERS)]) try { draw(s); } catch (e) { bad.push(s + ' (' + e.message + ')'); }
+  for (const s of ALL) try { draw(s); } catch (e) { bad.push(s + ' (' + e.message + ')'); }
   if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
   const words = JSON.parse(fs.readFileSync(path.join(root, 'data/words.json'))), have = new Set(words.map(w => w.s));
   for (const k of Object.keys(PICS)) if (!have.has(k)) console.log('not a word in the app:', k);
   const out = path.join(root, 'img/pics'); fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
   const name = s => s.replace(/:-/g, '_minus').replace(/[^a-zA-Z0-9]+/g, '_');
-  const specs = [...new Set([...Object.values(PICS), ...Object.values(COVERS)])];
+  const specs = [...new Set(ALL)];
   const b = await chromium.launch(), pg = await b.newPage();
   for (const s of specs) {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" width="240" height="240">${draw(s)}</svg>`;
@@ -180,6 +197,6 @@ function draw(spec) {
   }
   await b.close();
   const map = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, name(v)]));
-  fs.writeFileSync(path.join(root, 'data/pictures.json'), JSON.stringify({ words: map(PICS), topics: map(COVERS) }));
+  fs.writeFileSync(path.join(root, 'data/pictures.json'), JSON.stringify({ words: map(PICS), topics: map(COVERS), heads: map(HEADS), fam: map(FAM) }));
   console.log(specs.length, 'pictures;', words.filter(w => PICS[w.s]).length, 'of', words.length, 'words. Without:', words.filter(w => !PICS[w.s]).map(w => w.s).join(' '));
 })();
