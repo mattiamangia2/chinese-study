@@ -1,0 +1,191 @@
+# people
+大家|dàjiā|everyone|pron|busts-in-silhouette|大家好！我是新来的。|Dàjiā hǎo! Wǒ shì xīn lái de.|Hi everyone! I'm new here.
+大学生|dàxuéshēng|university student|n|student+graduation-cap|我妹妹是大学生。|Wǒ mèimei shì dàxuéshēng.|My younger sister is a university student.
+小学生|xiǎoxuéshēng|primary school pupil|n|child+backpack|这些小学生很可爱。|Zhèxiē xiǎoxuéshēng hěn kě'ài.|These primary school kids are cute.
+中学生|zhōngxuéshēng|secondary school student|n|student+school|他是中学生，今年十四岁。|Tā shì zhōngxuéshēng, jīnnián shísì suì.|He's a secondary school student, fourteen this year.
+男|nán|male, man|adj|male-sign|那个男老师教我们汉语。|Nàge nán lǎoshī jiāo wǒmen Hànyǔ.|That male teacher teaches us Chinese.
+女|nǚ|female, woman|adj|female-sign|我们班有八个女学生。|Wǒmen bān yǒu bā ge nǚ xuésheng.|There are eight female students in our class.
+男朋友|nán péngyou|boyfriend|n|man+two-hearts|她男朋友是意大利人。|Tā nán péngyou shì Yìdàlì rén.|Her boyfriend is Italian.
+女士|nǚshì|lady; Ms.|n|woman-office-worker|女士，这是您的包吗？|Nǚshì, zhè shì nín de bāo ma?|Madam, is this your bag?
+先生|xiānsheng|Mr.; sir|n|man-in-tuxedo|王先生，请坐。|Wáng xiānsheng, qǐng zuò.|Mr. Wang, please sit down.
+小朋友|xiǎo péngyou|child; little friend|n|child|小朋友，你几岁了？|Xiǎo péngyou, nǐ jǐ suì le?|How old are you, little one?
+小孩儿|xiǎoháir|child, kid|n|boy|那个小孩儿在哭。|Nàge xiǎoháir zài kū.|That child is crying.
+男孩儿|nánháir|boy|n|boy+male-sign|那个男孩儿跑得很快。|Nàge nánháir pǎo de hěn kuài.|That boy runs fast.
+女孩儿|nǚháir|girl|n|girl+female-sign|穿红衣服的女孩儿是谁？|Chuān hóng yīfu de nǚháir shì shéi?|Who is the girl in red?
+男人|nánrén|man|n|man|门口有一个男人。|Ménkǒu yǒu yí ge nánrén.|There's a man at the door.
+女人|nǚrén|woman|n|woman|那个女人是我们的经理。|Nàge nǚrén shì wǒmen de jīnglǐ.|That woman is our manager.
+男生|nánshēng|male student; guy|n|man-student|我们班的男生都喜欢踢足球。|Wǒmen bān de nánshēng dōu xǐhuan tī zúqiú.|All the guys in our class like football.
+女生|nǚshēng|female student; girl|n|woman-student|这个女生学习很努力。|Zhège nǚshēng xuéxí hěn nǔlì.|This girl studies hard.
+它们|tāmen|they, them (animals, things)|pron|dog-face|cat-face|我有两只猫，它们都很胖。|Wǒ yǒu liǎng zhī māo, tāmen dōu hěn pàng.|I have two cats; they're both fat.
+她们|tāmen|they, them (women)|pron|woman|woman-red-hair|她们是我的姐姐。|Tāmen shì wǒ de jiějie.|They are my older sisters.
+谁|shéi|who|pron|bust-in-silhouette+red-question-mark|那个人是谁？|Nàge rén shì shéi?|Who is that person?
+自己|zìjǐ|oneself; own|pron|selfie|这个蛋糕是我自己做的。|Zhège dàngāo shì wǒ zìjǐ zuò de.|I made this cake myself.
+别人|biéren|other people|pron|busts-in-silhouette+right-arrow|别告诉别人。|Bié gàosu biéren.|Don't tell anyone else.
+咱们|zánmen|we, us (you and me)|pron|people-hugging|咱们走吧！|Zánmen zǒu ba!|Let's go!
+大人|dàren|adult|n|person-standing+up-arrow|这个电影是给大人看的。|Zhège diànyǐng shì gěi dàren kàn de.|This film is for adults.
+老人|lǎorén|elderly person|n|older-person|请把座位给老人。|Qǐng bǎ zuòwèi gěi lǎorén.|Please give your seat to the elderly.
+客人|kèren|guest|n|door+waving-hand|今天晚上家里有客人。|Jīntiān wǎnshang jiā li yǒu kèren.|We have guests at home tonight.
+邻居|línjū|neighbour|n|houses|我的邻居很热情。|Wǒ de línjū hěn rèqíng.|My neighbour is very friendly.
+同事|tóngshì|colleague|n|office-worker|woman-office-worker|我和同事一起吃午饭。|Wǒ hé tóngshì yìqǐ chī wǔfàn.|I have lunch with my colleagues.
+校长|xiàozhǎng|headteacher; principal|n|man-teacher+school|校长正在讲话。|Xiàozhǎng zhèngzài jiǎnghuà.|The headteacher is speaking.
+司机|sījī|driver|n|oncoming-taxi+bust-in-silhouette|司机，请在这儿停。|Sījī, qǐng zài zhèr tíng.|Driver, please stop here.
+画家|huàjiā|painter|n|artist|她想当画家。|Tā xiǎng dāng huàjiā.|She wants to be a painter.
+病人|bìngrén|patient; sick person|n|face-with-head-bandage|医生在看病人。|Yīshēng zài kàn bìngrén.|The doctor is seeing a patient.
+名人|míngrén|famous person|n|star-struck|他是我们城市的名人。|Tā shì wǒmen chéngshì de míngrén.|He's a celebrity in our city.
+游客|yóukè|tourist|n|camera+luggage|夏天这里有很多游客。|Xiàtiān zhèlǐ yǒu hěn duō yóukè.|There are lots of tourists here in summer.
+留学生|liúxuéshēng|student studying abroad|n|student+airplane|我们学校有很多留学生。|Wǒmen xuéxiào yǒu hěn duō liúxuéshēng.|Our school has many international students.
+运动员|yùndòngyuán|athlete|n|person-lifting-weights|他是有名的篮球运动员。|Tā shì yǒumíng de lánqiú yùndòngyuán.|He's a famous basketball player.
+姓|xìng|surname; to be called (surname)|n/v|name-badge|您贵姓？– 我姓王。|Nín guìxìng? – Wǒ xìng Wáng.|What's your surname? – My surname is Wang.
+姓名|xìngmíng|full name|n|identification-card|请在这里写您的姓名。|Qǐng zài zhèlǐ xiě nín de xìngmíng.|Please write your full name here.
+名字|míngzi|name|n|label|你叫什么名字？|Nǐ jiào shénme míngzi?|What's your name?
+个子|gèzi|height (of a person)|n|person-standing+straight-ruler|他个子很高。|Tā gèzi hěn gāo.|He's tall.
+身高|shēngāo|height|n|straight-ruler+person-standing|你的身高是多少？|Nǐ de shēngāo shì duōshao?|What's your height?
+
+# family
+姐妹|jiěmèi|sisters|n|girl|girl|她们是姐妹。|Tāmen shì jiěmèi.|They are sisters.
+叔叔|shūshu|uncle (dad's younger brother)|n|man-beard|叔叔送我一本书。|Shūshu sòng wǒ yì běn shū.|My uncle gave me a book.
+阿姨|āyí|aunt; auntie|n|woman-curly-hair|阿姨，您好！|Āyí, nín hǎo!|Hello, auntie!
+爱人|àiren|husband or wife; spouse|n|two-hearts|我爱人在银行工作。|Wǒ àiren zài yínháng gōngzuò.|My spouse works at a bank.
+夫妻|fūqī|husband and wife; married couple|n|man|woman|这对夫妻有三个孩子。|Zhè duì fūqī yǒu sān ge háizi.|This couple has three children.
+结婚|jiéhūn|to get married|v|ring|他们明年结婚。|Tāmen míngnián jiéhūn.|They're getting married next year.
+出生|chūshēng|to be born|v|baby|我是一九九五年出生的。|Wǒ shì yī jiǔ jiǔ wǔ nián chūshēng de.|I was born in 1995.
+生日|shēngrì|birthday|n|birthday-cake+party-popper|祝你生日快乐！|Zhù nǐ shēngrì kuàilè!|Happy birthday to you!
+生活|shēnghuó|life; to live|n/v|house-with-garden+sun|我喜欢这里的生活。|Wǒ xǐhuan zhèlǐ de shēnghuó.|I like life here.
+照顾|zhàogù|to look after; to take care of|v|person-feeding-baby|奶奶生病了，我要照顾她。|Nǎinai shēngbìng le, wǒ yào zhàogù tā.|Grandma is ill; I have to look after her.
+养|yǎng|to keep (a pet); to raise|v|dog+bowl-with-spoon|我想养一只狗。|Wǒ xiǎng yǎng yì zhī gǒu.|I'd like to keep a dog.
+关心|guānxīn|to care about|v|heart-hands|谢谢你的关心。|Xièxie nǐ de guānxīn.|Thank you for caring.
+
+# manners
+你好|nǐ hǎo|hello||waving-hand|你好，很高兴认识你。|Nǐ hǎo, hěn gāoxìng rènshi nǐ.|Hello, nice to meet you.
+再见|zàijiàn|goodbye|v|waving-hand+right-arrow|再见，明天见！|Zàijiàn, míngtiān jiàn!|Goodbye, see you tomorrow!
+不客气|bú kèqi|you're welcome||hugging-face|谢谢！– 不客气。|Xièxie! – Bú kèqi.|Thanks! – You're welcome.
+不好意思|bù hǎoyìsi|sorry; excuse me; embarrassed||face-with-hand-over-mouth|不好意思，我来晚了。|Bù hǎoyìsi, wǒ lái wǎn le.|Sorry I'm late.
+没事|méishì|it's nothing; no problem||ok-hand+smiling-face-with-smiling-eyes|对不起！– 没事。|Duìbuqǐ! – Méishì.|Sorry! – It's nothing.
+喂|wéi|hello (on the phone)||telephone-receiver|喂，你好，请问您找谁？|Wéi, nǐ hǎo, qǐngwèn nín zhǎo shéi?|Hello, who would you like to speak to?
+欢迎|huānyíng|to welcome; welcome|v|open-hands+party-popper|欢迎你来我家！|Huānyíng nǐ lái wǒ jiā!|Welcome to my home!
+请客|qǐngkè|to treat (pay for others)|v|fork-and-knife-with-plate+money-bag|今天我请客。|Jīntiān wǒ qǐngkè.|It's my treat today.
+做客|zuòkè|to visit as a guest|v|house+wrapped-gift|周末我去朋友家做客。|Zhōumò wǒ qù péngyou jiā zuòkè.|At the weekend I'm visiting a friend's home.
+礼物|lǐwù|gift, present|n|wrapped-gift|这是给你的礼物。|Zhè shì gěi nǐ de lǐwù.|This is a present for you.
+帮|bāng|to help|v|handshake|你能帮我吗？|Nǐ néng bāng wǒ ma?|Can you help me?
+帮忙|bāngmáng|to help; to do a favour|v|raising-hands|我想请你帮忙。|Wǒ xiǎng qǐng nǐ bāngmáng.|I'd like to ask you for a favour.
+帮助|bāngzhù|to help; help|v/n|ring-buoy|谢谢你的帮助。|Xièxie nǐ de bāngzhù.|Thank you for your help.
+同意|tóngyì|to agree|v|thumbs-up+check-mark|我不同意你说的。|Wǒ bù tóngyì nǐ shuō de.|I don't agree with what you said.
+愿意|yuànyì|to be willing|v|person-raising-hand+check-mark-button|你愿意帮我吗？|Nǐ yuànyì bāng wǒ ma?|Are you willing to help me?
+不行|bùxíng|not OK; won't do|adj|person-gesturing-no+cross-mark|今天不行，明天可以吗？|Jīntiān bùxíng, míngtiān kěyǐ ma?|Today won't work. Is tomorrow OK?
+不用|búyòng|no need to|adv|raised-hand|不用谢！|Búyòng xiè!|No need to thank me!
+
+# timeframe
+白天|báitiān|daytime|n|sun|我白天上班，晚上学习。|Wǒ báitiān shàngbān, wǎnshang xuéxí.|I work in the daytime and study in the evening.
+中午|zhōngwǔ|noon, midday|n|twelve-oclock|中午我们一起吃饭吧。|Zhōngwǔ wǒmen yìqǐ chī fàn ba.|Let's have lunch together at noon.
+早|zǎo|early; morning!|adj|rooster|你今天来得真早！|Nǐ jīntiān lái de zhēn zǎo!|You're really early today!
+晚|wǎn|late|adj|crescent-moon|太晚了，我们回家吧。|Tài wǎn le, wǒmen huí jiā ba.|It's too late, let's go home.
+半|bàn|half; half past|num|ten-thirty|现在三点半。|Xiànzài sān diǎn bàn.|It's half past three.
+号|hào|day of the month; number|m|calendar|今天几号？– 十二号。|Jīntiān jǐ hào? – Shí'èr hào.|What's the date today? – The twelfth.
+星期日|xīngqīrì|Sunday (written)|n|cal:SUN|超市星期日也开门。|Chāoshì xīngqīrì yě kāimén.|The supermarket is open on Sundays too.
+星期天|xīngqītiān|Sunday (spoken)|n|cal:SUN|星期天我在家休息。|Xīngqītiān wǒ zài jiā xiūxi.|On Sunday I rest at home.
+时候|shíhou|time; moment|n|alarm-clock+red-question-mark|小的时候我住在北京。|Xiǎo de shíhou wǒ zhù zài Běijīng.|When I was small I lived in Beijing.
+时|shí|time; when; o'clock (formal)|n|nine-oclock|上课时不能看手机。|Shàngkè shí bù néng kàn shǒujī.|You can't look at your phone during class.
+小时候|xiǎoshíhou|in childhood; as a kid|n|baby+left-arrow|我小时候很喜欢画画。|Wǒ xiǎoshíhou hěn xǐhuan huà huà.|As a kid I loved drawing.
+从小|cóngxiǎo|since childhood|adv|child+right-arrow|他从小学习游泳。|Tā cóngxiǎo xuéxí yóuyǒng.|He has been learning to swim since childhood.
+过年|guònián|to celebrate Chinese New Year|v|firecracker|你回家过年吗？|Nǐ huí jiā guònián ma?|Are you going home for Chinese New Year?
+周|zhōu|week|n|week:0|下周我有考试。|Xià zhōu wǒ yǒu kǎoshì.|I have an exam next week.
+周末|zhōumò|weekend|n|cal:SAT|周末你打算做什么？|Zhōumò nǐ dǎsuàn zuò shénme?|What do you plan to do at the weekend?
+工作日|gōngzuòrì|working day|n|cal:MON|工作日我六点半起床。|Gōngzuòrì wǒ liù diǎn bàn qǐchuáng.|On working days I get up at half past six.
+平时|píngshí|usually; in normal times|n|spiral-calendar+repeat-button|你平时几点睡觉？|Nǐ píngshí jǐ diǎn shuìjiào?|What time do you usually go to bed?
+前天|qiántiān|the day before yesterday|n|day:-2|我前天给他打了电话。|Wǒ qiántiān gěi tā dǎ le diànhuà.|I called him the day before yesterday.
+前年|qiánnián|the year before last|n|year:-2|我是前年来中国的。|Wǒ shì qiánnián lái Zhōngguó de.|I came to China the year before last.
+后年|hòunián|the year after next|n|year:2|他后年大学毕业。|Tā hòunián dàxué bìyè.|He graduates the year after next.
+新年|xīnnián|New Year|n|fireworks|新年快乐！|Xīnnián kuàilè!|Happy New Year!
+春天|chūntiān|spring|n|cherry-blossom|春天公园里有很多花。|Chūntiān gōngyuán li yǒu hěn duō huā.|In spring there are lots of flowers in the park.
+夏天|xiàtiān|summer|n|beach-with-umbrella|夏天我喜欢吃冰激凌。|Xiàtiān wǒ xǐhuan chī bīngjīlíng.|In summer I like eating ice cream.
+秋天|qiūtiān|autumn|n|maple-leaf|北京的秋天最漂亮。|Běijīng de qiūtiān zuì piàoliang.|Autumn is Beijing's most beautiful season.
+冬天|dōngtiān|winter|n|snowman|这里冬天常常下雪。|Zhèlǐ dōngtiān chángcháng xià xuě.|It often snows here in winter.
+季|jì|season|n|cherry-blossom|maple-leaf|这里只有两季。|Zhèlǐ zhǐ yǒu liǎng jì.|There are only two seasons here.
+季节|jìjié|season|n|sunflower+snowflake|你最喜欢哪个季节？|Nǐ zuì xǐhuan nǎge jìjié?|Which season do you like best?
+四季|sìjì|the four seasons|n|cherry-blossom|sun|snowflake|这个城市四季都很美。|Zhège chéngshì sìjì dōu hěn měi.|This city is beautiful in all four seasons.
+刻|kè|quarter of an hour|m|stopwatch+keycap-1|现在差一刻九点。|Xiànzài chà yí kè jiǔ diǎn.|It's a quarter to nine.
+半天|bàntiān|half a day; quite a while|n|hourglass-done+hourglass-not-done|我等了你半天！|Wǒ děng le nǐ bàntiān!|I've been waiting for you for ages!
+过去|guòqù|to go over; the past|v/n|left-arrow+person-walking|别想过去的事了。|Bié xiǎng guòqù de shì le.|Don't think about the past.
+刚才|gāngcái|just now; a moment ago|n|stopwatch+left-arrow|你刚才说什么？|Nǐ gāngcái shuō shénme?|What did you say just now?
+刚|gāng|just (a very short time ago)|adv||我刚到家。|Wǒ gāng dào jiā.|I just got home.
+刚刚|gānggāng|just now; only just|adv||电影刚刚开始。|Diànyǐng gānggāng kāishǐ.|The film has only just started.
+后来|hòulái|later; afterwards (past)|n||后来他去了上海。|Hòulái tā qù le Shànghǎi.|Later he went to Shanghai.
+最近|zuìjìn|recently; lately|n|calendar+down-arrow|你最近怎么样？|Nǐ zuìjìn zěnmeyàng?|How have you been lately?
+以前|yǐqián|before; in the past|n|alarm-clock+left-arrow|我以前不喜欢喝茶。|Wǒ yǐqián bù xǐhuan hē chá.|I didn't use to like tea.
+以后|yǐhòu|after; in the future|n|alarm-clock+right-arrow|下班以后我去跑步。|Xiàbān yǐhòu wǒ qù pǎobù.|After work I go running.
+不久|bùjiǔ|not long; soon after|adj||我来北京不久。|Wǒ lái Běijīng bùjiǔ.|I haven't been in Beijing long.
+好久|hǎojiǔ|a long time|adj|hourglass-done+tired-face|我好久没看电影了。|Wǒ hǎojiǔ méi kàn diànyǐng le.|I haven't seen a film in ages.
+久|jiǔ|long (time)|adj|hourglass-done|你等了很久吗？|Nǐ děng le hěn jiǔ ma?|Have you been waiting long?
+已经|yǐjīng|already|adv|check-mark-button|他已经走了。|Tā yǐjīng zǒu le.|He has already left.
+正在|zhèngzài|in the middle of doing|adv|play-button+stopwatch|我正在做饭呢。|Wǒ zhèngzài zuò fàn ne.|I'm cooking right now.
+正|zhèng|just; right now|adv||他正看书呢。|Tā zhèng kàn shū ne.|He's reading right now.
+快要|kuàiyào|about to; soon|adv|soon-arrow|火车快要开了。|Huǒchē kuàiyào kāi le.|The train is about to leave.
+马上|mǎshàng|right away; immediately|adv|horse+dashing-away|我马上就来。|Wǒ mǎshàng jiù lái.|I'm coming right away.
+先|xiān|first; before others|adv|keycap-1+right-arrow|你先吃，我等一下。|Nǐ xiān chī, wǒ děng yíxià.|You eat first, I'll wait a bit.
+终于|zhōngyú|finally; at last|adv|chequered-flag+relieved-face|我终于找到工作了！|Wǒ zhōngyú zhǎodào gōngzuò le!|I finally found a job!
+突然|tūrán|suddenly|adv|high-voltage+astonished-face|突然下雨了。|Tūrán xià yǔ le.|Suddenly it started raining.
+一直|yìzhí|always; all along; straight|adv|motorway|我一直住在这儿。|Wǒ yìzhí zhù zài zhèr.|I've always lived here.
+总|zǒng|always|adv||他总说自己很忙。|Tā zǒng shuō zìjǐ hěn máng.|He always says he's busy.
+总是|zǒngshì|always|adv|infinity|她总是第一个到。|Tā zǒngshì dì yī ge dào.|She's always the first to arrive.
+常|cháng|often|adv||我不常喝酒。|Wǒ bù cháng hē jiǔ.|I don't often drink alcohol.
+常常|chángcháng|often|adv|repeat-button+calendar|我们常常一起吃饭。|Wǒmen chángcháng yìqǐ chī fàn.|We often eat together.
+经常|jīngcháng|often; regularly|adv||他经常去健身。|Tā jīngcháng qù jiànshēn.|He goes to the gym regularly.
+直到|zhídào|until|v|right-arrow+chequered-flag|他直到十二点才睡。|Tā zhídào shí'èr diǎn cái shuì.|He didn't go to sleep until twelve.
+迟到|chídào|to be late|v|person-running+alarm-clock|对不起，我迟到了。|Duìbuqǐ, wǒ chídào le.|Sorry, I'm late.
+晚点|wǎndiǎn|to be delayed (train, plane)|v|airplane+hourglass-not-done|我的飞机晚点了。|Wǒ de fēijī wǎndiǎn le.|My flight is delayed.
+
+# food
+饭|fàn|meal; cooked rice|n|cooked-rice+chopsticks|你吃饭了吗？|Nǐ chī fàn le ma?|Have you eaten?
+午饭|wǔfàn|lunch|n|bento-box|你午饭想吃什么？|Nǐ wǔfàn xiǎng chī shénme?|What do you want for lunch?
+晚饭|wǎnfàn|dinner|n|spaghetti+crescent-moon|晚饭我做鱼。|Wǎnfàn wǒ zuò yú.|I'm making fish for dinner.
+包子|bāozi|steamed stuffed bun|n|dumpling+steaming-bowl|早上我吃了两个包子。|Zǎoshang wǒ chī le liǎng ge bāozi.|I ate two steamed buns this morning.
+饺子|jiǎozi|dumplings|n|dumpling|我们一起包饺子吧！|Wǒmen yìqǐ bāo jiǎozi ba!|Let's make dumplings together!
+面包|miànbāo|bread|n|bread|我早饭吃面包和鸡蛋。|Wǒ zǎofàn chī miànbāo hé jīdàn.|I have bread and eggs for breakfast.
+面条儿|miàntiáor|noodles|n|steaming-bowl|这碗面条儿太辣了！|Zhè wǎn miàntiáor tài là le!|This bowl of noodles is too spicy!
+面|miàn|noodles; flour|n|steaming-bowl+chopsticks|我要一碗牛肉面。|Wǒ yào yì wǎn niúròu miàn.|I'd like a bowl of beef noodles.
+方便面|fāngbiànmiàn|instant noodles|n|steaming-bowl+stopwatch|昨天太忙，我只吃了方便面。|Zuótiān tài máng, wǒ zhǐ chī le fāngbiànmiàn.|I was too busy yesterday and only had instant noodles.
+鸡蛋|jīdàn|egg|n|egg|我买了十个鸡蛋。|Wǒ mǎi le shí ge jīdàn.|I bought ten eggs.
+鸡|jī|chicken|n|chicken|他们家养了三只鸡。|Tāmen jiā yǎng le sān zhī jī.|Their family keeps three chickens.
+肉|ròu|meat|n|cut-of-meat+meat-on-bone|我不吃肉。|Wǒ bù chī ròu.|I don't eat meat.
+鱼|yú|fish|n|fish|这条鱼真大！|Zhè tiáo yú zhēn dà!|This fish is really big!
+糖|táng|sugar; sweets|n|candy|我的咖啡不要糖。|Wǒ de kāfēi bú yào táng.|No sugar in my coffee.
+冰激凌|bīngjīlíng|ice cream|n|soft-ice-cream|孩子们都爱吃冰激凌。|Háizimen dōu ài chī bīngjīlíng.|Kids all love ice cream.
+菜单|càidān|menu|n|open-book+fork-and-knife|请给我看一下菜单。|Qǐng gěi wǒ kàn yíxià càidān.|Please let me see the menu.
+点菜|diǎn cài|to order (food)|v|fork-and-knife-with-plate+index-pointing-up|服务员，点菜！|Fúwùyuán, diǎn cài!|Waiter, we'd like to order!
+外卖|wàimài|takeaway; food delivery|n|takeout-box|今天不做饭，叫外卖吧。|Jīntiān bú zuò fàn, jiào wàimài ba.|Let's not cook today, let's order a takeaway.
+碗|wǎn|bowl; a bowl of|n/m|bowl-with-spoon|我吃了两碗米饭。|Wǒ chī le liǎng wǎn mǐfàn.|I ate two bowls of rice.
+盘子|pánzi|plate|n|fork-and-knife-with-plate|请把盘子洗一下。|Qǐng bǎ pánzi xǐ yíxià.|Please wash the plates.
+筷子|kuàizi|chopsticks|n|chopsticks|你会用筷子吗？|Nǐ huì yòng kuàizi ma?|Can you use chopsticks?
+勺子|sháozi|spoon|n|spoon|请给我一个勺子。|Qǐng gěi wǒ yí ge sháozi.|Please give me a spoon.
+饿|è|hungry|adj|person-standing+fork-and-knife|我饿了，想吃点儿东西。|Wǒ è le, xiǎng chī diǎnr dōngxi.|I'm hungry, I want to eat something.
+饱|bǎo|full (after eating)|adj|relieved-face+fork-and-knife-with-plate|我吃饱了，谢谢。|Wǒ chī bǎo le, xièxie.|I'm full, thank you.
+甜|tián|sweet|adj|honey-pot|这个西瓜很甜。|Zhège xīguā hěn tián.|This watermelon is sweet.
+新鲜|xīnxiān|fresh|adj|leafy-green+sparkles|市场的菜很新鲜。|Shìchǎng de cài hěn xīnxiān.|The vegetables at the market are fresh.
+尝|cháng|to taste; to try (food)|v|face-savoring-food+spoon|你尝尝这个菜。|Nǐ chángchang zhège cài.|Try this dish.
+
+# drinks
+奶茶|nǎichá|milk tea|n|bubble-tea|她每天喝一杯奶茶。|Tā měitiān hē yì bēi nǎichá.|She drinks a milk tea every day.
+红茶|hóngchá|black tea|n|teacup-without-handle+red-circle|你喝红茶还是绿茶？|Nǐ hē hóngchá háishi lǜchá?|Do you want black tea or green tea?
+绿茶|lǜchá|green tea|n|teacup-without-handle+green-circle|我最喜欢喝绿茶。|Wǒ zuì xǐhuan hē lǜchá.|I like green tea best.
+啤酒|píjiǔ|beer|n|beer-mug|来两瓶啤酒！|Lái liǎng píng píjiǔ!|Two bottles of beer, please!
+饮料|yǐnliào|drink, beverage|n|beverage-box+cup-with-straw|冰箱里有饮料。|Bīngxiāng li yǒu yǐnliào.|There are drinks in the fridge.
+矿泉水|kuàngquánshuǐ|mineral water|n|droplet+mountain|我要一瓶矿泉水。|Wǒ yào yì píng kuàngquánshuǐ.|I'd like a bottle of mineral water.
+冰|bīng|ice|n|ice|我的可乐不要冰。|Wǒ de kělè bú yào bīng.|No ice in my coke.
+渴|kě|thirsty|adj|tumbler-glass+tired-face|我很渴，想喝水。|Wǒ hěn kě, xiǎng hē shuǐ.|I'm thirsty, I want some water.
+瓶子|píngzi|bottle|n|baby-bottle|瓶子里没有水了。|Píngzi li méiyǒu shuǐ le.|There's no water left in the bottle.
+
+# clothes
+裤子|kùzi|trousers|n|jeans|这条裤子太长了。|Zhè tiáo kùzi tài cháng le.|These trousers are too long.
+短裤|duǎnkù|shorts|n|shorts|夏天他每天穿短裤。|Xiàtiān tā měitiān chuān duǎnkù.|In summer he wears shorts every day.
+裙子|qúnzi|skirt; dress|n|dress|你的裙子真好看！|Nǐ de qúnzi zhēn hǎokàn!|Your skirt is really pretty!
+衬衫|chènshān|shirt|n|necktie|他穿着一件白衬衫。|Tā chuān zhe yí jiàn bái chènshān.|He's wearing a white shirt.
+上衣|shàngyī|top; jacket|n|womans-clothes|这件上衣有点儿小。|Zhè jiàn shàngyī yǒudiǎnr xiǎo.|This top is a bit small.
+大衣|dàyī|overcoat|n|coat|外面冷，穿上大衣吧。|Wàimiàn lěng, chuān shang dàyī ba.|It's cold outside, put your coat on.
+雨衣|yǔyī|raincoat|n|coat+cloud-with-rain|下雨了，快穿雨衣。|Xià yǔ le, kuài chuān yǔyī.|It's raining, put your raincoat on.
+鞋|xié|shoes|n|running-shoe|请在门口脱鞋。|Qǐng zài ménkǒu tuō xié.|Please take off your shoes at the door.
+包|bāo|bag; to wrap|n/v|handbag|我的包在哪儿？|Wǒ de bāo zài nǎr?|Where's my bag?
+箱子|xiāngzi|suitcase; box|n|luggage|这个箱子太重了。|Zhège xiāngzi tài zhòng le.|This suitcase is too heavy.
+双|shuāng|pair|m|socks|我想买一双新鞋。|Wǒ xiǎng mǎi yì shuāng xīn xié.|I want to buy a new pair of shoes.
+伞|sǎn|umbrella|n|umbrella|别忘了带伞。|Bié wàng le dài sǎn.|Don't forget to take an umbrella.
+白色|báisè|white (colour)|n|white-large-square|我喜欢白色的车。|Wǒ xǐhuan báisè de chē.|I like white cars.
+黑色|hēisè|black (colour)|n|black-large-square|他买了一双黑色的鞋。|Tā mǎi le yì shuāng hēisè de xié.|He bought a pair of black shoes.

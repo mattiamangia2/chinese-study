@@ -53,7 +53,7 @@ function famPage(f) {
     ${more.length ? `<h2>More words with ${esc(zh({ s: f.c, t: f.t }))}</h2>${more.map(w => `<div class="word">${pic(w, 'small')}<div class="big zh">${esc(zh(w))}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>${spk(zh(w))}</div>`).join('')}` : ''}`;
 }
 function famWord(f, i) {
-  const w = f.words[i], known = studied(w), have = known || allWords().some(x => x.s === w.s);
+  const w = f.words[i], known = studied(w);
   let at = 0;
   const parts = w.parts.map(p => {
     const from = at; at += p.n;
@@ -67,7 +67,7 @@ function famWord(f, i) {
     <div class="fdown" aria-hidden="true">${icon('next')}</div>
     <div class="card fresult">${famPic(wordPic(w), 'big')}${rubyWord(f, w, true)}${zhSub(w)}
       <div class="fen">${esc(w.e)} ${spk(zh(w))}</div><p>${esc(w.why)}</p>
-      ${have ? (known ? '<span class="tag ok">In your list</span>' : '') : `<button class="btn ghost small" data-addfam="${i}">${icon('add')} Add to my words</button>`}</div>
+      ${known ? '<span class="tag ok">In your list</span>' : `<button class="btn ghost small" data-addfam="${i}">${icon('add')} Add to my words</button>`}</div>
     <div class="row fnav"><button class="btn ghost" data-i="${i - 1}" ${i ? '' : 'disabled'} aria-label="Previous word">${icon('back')}</button>
       <button class="btn" data-${last ? 'go="fam"' : `i="${i + 1}"`}>${last ? `Back to ${esc(zh({ s: f.c, t: f.t }))}` : `Next word ${icon('next')}`}</button></div>`;
 }

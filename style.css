@@ -129,3 +129,6 @@ dialog input,dialog select,dialog textarea{width:100%;font-size:16px;padding:9px
 .fresult .sub{font-size:20px}.fresult .fen{font-size:21px;font-weight:600;margin-top:2px}.fresult p{margin:6px 0 12px;color:var(--mute)}
 .btn:disabled{opacity:.35}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* level switch: my words or new ones up to HSK 3 */
+.seg.levels button{padding:9px 4px;font-size:14px;min-width:0;white-space:nowrap}
+.how{margin:-4px 0 10px;color:var(--mute);line-height:1.45}

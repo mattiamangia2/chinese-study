@@ -66,8 +66,15 @@ const PICS = {
   等: 'hourglass-not-done', 怎么: 'thinking-face', 这个: 'backhand-index-pointing-down+package', 那个: 'backhand-index-pointing-left+package', 谢谢: 'folded-hands',
   一: 'dots:1', 二: 'dots:2', 三: 'dots:3', 四: 'dots:4', 五: 'dots:5', 六: 'dots:6', 七: 'dots:7', 八: 'dots:8', 九: 'dots:9', 十: 'dots:10', 零: 'dots:0',
 };
+// words up to HSK 3 that are not in the lectures yet: the picture is the 5th field in tools/hsk/words*.txt
+for (const f of fs.readdirSync(path.join(__dirname, 'hsk')).filter(f => f.startsWith('words')).sort())
+  for (const l of fs.readFileSync(path.join(__dirname, 'hsk', f), 'utf8').split('\n')) {
+    const p = l.split('|'), pic = p.slice(4, -3).join('|');
+    if (p.length > 7 && pic && !PICS[p[0]]) PICS[p[0]] = pic;
+  }
 // pictures for the topic covers on the Write tab
-const COVERS = { basics: 'waving-hand', verbs: 'person-running', timeframe: 'spiral-calendar', quantity: 'abacus', rules: 'puzzle-piece', food: 'steaming-bowl', objects: 'package', family: 'man|woman|child', activity: 'person-bouncing-ball',
+const COVERS = { clothes: 't-shirt', shopping: 'shopping-bags', home: 'house', city: 'cityscape', tech: 'mobile-phone', feelings: 'smiling-face-with-hearts', nature: 'mountain', culture: 'red-paper-lantern', describe: 'rainbow',
+  basics: 'waving-hand', verbs: 'person-running', timeframe: 'spiral-calendar', quantity: 'abacus', rules: 'puzzle-piece', food: 'steaming-bowl', objects: 'package', family: 'man|woman|child', activity: 'person-bouncing-ball',
   place: 'world-map', position: 'ball:above', learn: 'books', work: 'briefcase', body: 'flexed-biceps', weather: 'sun-behind-rain-cloud', questions: 'red-question-mark', manners: 'folded-hands', travel: 'airplane', sport: 'soccer-ball', colours: 'artist-palette',
   people: 'busts-in-silhouette', drinks: 'bubble-tea', animals: 'panda', holidays: 'red-envelope', China: 'flag:cn' };
 
@@ -92,7 +99,7 @@ const rect = (x, y, w, h, f, r = 4, extra = '') => `<rect x="${x}" y="${y}" widt
 const text = (t, x, y, s, f = '#fff') => `<text x="${x}" y="${y}" font-family="Arial,sans-serif" font-weight="700" font-size="${s}" fill="${f}" text-anchor="middle">${t}</text>`;
 function strip(kind, off) {
   // three (or four) calendar pages; "now" has a navy pin under it, the one we mean is red
-  const offs = off === 2 ? [0, 1, 2] : [-1, 0, 1];
+  const offs = off === 2 ? [0, 1, 2] : off === -2 ? [-2, -1, 0] : [-1, 0, 1];
   return offs.map((o, i) => {
     const x = 3 + i * 32, on = o === off, c = on ? RED : '#aebfd6';
     const y = on ? 26 : 32, h = on ? 42 : 34;

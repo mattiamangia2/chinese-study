@@ -1,0 +1,191 @@
+# shopping
+店|diàn|shop|n|convenience-store|这家店的东西很便宜。|Zhè jiā diàn de dōngxi hěn piányi.|Things in this shop are cheap.
+商场|shāngchǎng|shopping centre, mall|n|department-store+shopping-bags|商场里人很多。|Shāngchǎng li rén hěn duō.|There are lots of people in the mall.
+卖|mài|to sell|v|label+money-bag|这家店卖手机吗？|Zhè jiā diàn mài shǒujī ma?|Does this shop sell phones?
+贵|guì|expensive|adj|gem-stone+money-with-wings|太贵了，便宜一点儿吧！|Tài guì le, piányi yìdiǎnr ba!|Too expensive, make it a bit cheaper!
+便宜|piányi|cheap|adj|coin+down-arrow|这件衣服很便宜。|Zhè jiàn yīfu hěn piányi.|This piece of clothing is cheap.
+元|yuán|yuan (written)|m|yen-banknote|一共五十元。|Yígòng wǔshí yuán.|That's fifty yuan in total.
+角|jiǎo|0.1 yuan; corner|m|coin|三元五角。|Sān yuán wǔ jiǎo.|Three yuan fifty.
+毛|máo|0.1 yuan (spoken); fur, hair|m/n|coin+feather|这只猫的毛很长。|Zhè zhī māo de máo hěn cháng.|This cat's fur is long.
+花|huā|flower; to spend|n/v|bouquet|今天我花了两百块钱。|Jīntiān wǒ huā le liǎngbǎi kuài qián.|I spent two hundred yuan today.
+信用卡|xìnyòngkǎ|credit card|n|credit-card|可以用信用卡吗？|Kěyǐ yòng xìnyòngkǎ ma?|Can I use a credit card?
+银行卡|yínhángkǎ|bank card|n|credit-card+bank|我的银行卡不见了！|Wǒ de yínhángkǎ bú jiàn le!|My bank card is gone!
+卡|kǎ|card|n|credit-card+sparkle|您有我们店的卡吗？|Nín yǒu wǒmen diàn de kǎ ma?|Do you have our store card?
+合适|héshì|suitable; to fit well|adj|t-shirt+ok-hand|这条裤子很合适。|Zhè tiáo kùzi hěn héshì.|These trousers fit well.
+试|shì|to try|v|dress+mirror|我可以试一下吗？|Wǒ kěyǐ shì yíxià ma?|Can I try it on?
+换|huàn|to change; to exchange|v|currency-exchange|我想换一件大的。|Wǒ xiǎng huàn yí jiàn dà de.|I'd like to exchange it for a bigger one.
+选|xuǎn|to choose|v|check-box-with-check|你选哪个？|Nǐ xuǎn nǎge?|Which one do you choose?
+选择|xuǎnzé|to choose; choice|v/n|ballot-box-with-ballot|这是一个很好的选择。|Zhè shì yí ge hěn hǎo de xuǎnzé.|This is a very good choice.
+一共|yígòng|altogether; in total|adv|abacus+plus|一共多少钱？|Yígòng duōshao qián?|How much is it altogether?
+
+# home
+房子|fángzi|house; flat|n|house|他们买了一个新房子。|Tāmen mǎi le yí ge xīn fángzi.|They bought a new house.
+屋子|wūzi|room|n|door+chair|屋子里太热了。|Wūzi li tài rè le.|It's too hot in the room.
+室|shì|room (in compounds)|n|door+keycap-1|请大家去会议室。|Qǐng dàjiā qù huìyìshì.|Everyone please go to the meeting room.
+门|mén|door|n|door|请开一下门。|Qǐng kāi yíxià mén.|Please open the door.
+门口|ménkǒu|doorway; entrance|n|door+down-arrow|我在学校门口等你。|Wǒ zài xuéxiào ménkǒu děng nǐ.|I'll wait for you at the school entrance.
+楼|lóu|building; floor|n|office-building+up-arrow|我家在五楼。|Wǒ jiā zài wǔ lóu.|My flat is on the fifth floor.
+楼梯|lóutī|stairs|n|ladder|电梯坏了，走楼梯吧。|Diàntī huài le, zǒu lóutī ba.|The lift is broken, let's take the stairs.
+电梯|diàntī|lift, elevator|n|elevator|我们坐电梯上去。|Wǒmen zuò diàntī shàngqù.|Let's take the lift up.
+洗手间|xǐshǒujiān|toilet, restroom|n|restroom|请问，洗手间在哪儿？|Qǐngwèn, xǐshǒujiān zài nǎr?|Excuse me, where's the restroom?
+卫生间|wèishēngjiān|bathroom, toilet|n|toilet|卫生间在左边。|Wèishēngjiān zài zuǒbian.|The bathroom is on the left.
+床|chuáng|bed|n|bed|猫在床上睡觉。|Māo zài chuáng shang shuìjiào.|The cat is sleeping on the bed.
+沙发|shāfā|sofa|n|couch-and-lamp|爸爸坐在沙发上看电视。|Bàba zuò zài shāfā shang kàn diànshì.|Dad is sitting on the sofa watching TV.
+灯|dēng|light, lamp|n|light-bulb|睡觉以前请关灯。|Shuìjiào yǐqián qǐng guān dēng.|Please turn off the light before going to bed.
+空调|kōngtiáo|air conditioner|n|snowflake+wind-face|太热了，开空调吧。|Tài rè le, kāi kōngtiáo ba.|It's too hot, turn on the air conditioning.
+冰箱|bīngxiāng|fridge|n|ice+door|牛奶在冰箱里。|Niúnǎi zài bīngxiāng li.|The milk is in the fridge.
+洗衣机|xǐyījī|washing machine|n|t-shirt+soap|我们家的洗衣机坏了。|Wǒmen jiā de xǐyījī huài le.|Our washing machine is broken.
+打扫|dǎsǎo|to clean; to sweep|v|broom+sparkles|我每个周末打扫房间。|Wǒ měi ge zhōumò dǎsǎo fángjiān.|I clean my room every weekend.
+扫|sǎo|to sweep; to scan|v|broom|扫一下这个码。|Sǎo yíxià zhège mǎ.|Scan this code.
+搬|bān|to move (something heavy)|v|package+flexed-biceps|你能帮我搬桌子吗？|Nǐ néng bāng wǒ bān zhuōzi ma?|Can you help me move the table?
+搬家|bānjiā|to move house|v|house+delivery-truck|我下个月要搬家。|Wǒ xià ge yuè yào bānjiā.|I'm moving house next month.
+信|xìn|letter; to believe|n/v|envelope|我收到了一封信。|Wǒ shōudào le yì fēng xìn.|I received a letter.
+封|fēng|measure word for letters|m|envelope+keycap-1|这封信是谁写的？|Zhè fēng xìn shì shéi xiě de?|Who wrote this letter?
+纸|zhǐ|paper|n|page-facing-up|请给我一张纸。|Qǐng gěi wǒ yì zhāng zhǐ.|Please give me a sheet of paper.
+刷|shuā|to brush; to swipe (a card)|v|toothbrush+credit-card|可以刷卡吗？|Kěyǐ shuā kǎ ma?|Can I pay by card?
+牙刷|yáshuā|toothbrush|n|toothbrush|我忘了带牙刷。|Wǒ wàng le dài yáshuā.|I forgot to bring a toothbrush.
+洗澡|xǐzǎo|to have a shower or bath|v|shower|我每天晚上洗澡。|Wǒ měitiān wǎnshang xǐzǎo.|I shower every evening.
+
+# city
+城市|chéngshì|city|n|cityscape|米兰是一个大城市。|Mǐlán shì yí ge dà chéngshì.|Milan is a big city.
+市|shì|city; market|n|cityscape+round-pushpin|上海市很大。|Shànghǎi Shì hěn dà.|The city of Shanghai is big.
+地方|dìfang|place|n|round-pushpin+world-map|你想去什么地方？|Nǐ xiǎng qù shénme dìfang?|Where would you like to go?
+地点|dìdiǎn|location; venue|n|round-pushpin|见面的地点在哪儿？|Jiànmiàn de dìdiǎn zài nǎr?|Where's the meeting place?
+外地|wàidì|other parts of the country|n|world-map+right-arrow|他去外地工作了。|Tā qù wàidì gōngzuò le.|He went to work in another city.
+附近|fùjìn|nearby|n|ball:near|附近有银行吗？|Fùjìn yǒu yínháng ma?|Is there a bank nearby?
+路|lù|road|n|motorway|这条路很长。|Zhè tiáo lù hěn cháng.|This road is long.
+马路|mǎlù|road; street|n|motorway+person-walking|过马路要小心。|Guò mǎlù yào xiǎoxīn.|Be careful crossing the road.
+街|jiē|street|n|houses+motorway|这条街上有很多饭馆。|Zhè tiáo jiē shang yǒu hěn duō fànguǎn.|There are many restaurants on this street.
+路口|lùkǒu|crossroads; junction|n|vertical-traffic-light+motorway|到路口往右走。|Dào lùkǒu wǎng yòu zǒu.|Turn right at the junction.
+路边|lùbiān|roadside|n|motorway+deciduous-tree|车停在路边。|Chē tíng zài lùbiān.|The car is parked at the roadside.
+路上|lùshang|on the way; on the road|n|automobile+motorway|我在路上，马上到。|Wǒ zài lùshang, mǎshàng dào.|I'm on my way, I'll be there soon.
+红绿灯|hónglǜdēng|traffic lights|n|vertical-traffic-light|在红绿灯那儿左转。|Zài hónglǜdēng nàr zuǒ zhuǎn.|Turn left at the traffic lights.
+公园|gōngyuán|park|n|national-park|我们去公园走走吧。|Wǒmen qù gōngyuán zǒuzou ba.|Let's go for a walk in the park.
+花园|huāyuán|garden|n|tulip+house-with-garden|奶奶的花园里有很多花。|Nǎinai de huāyuán li yǒu hěn duō huā.|There are lots of flowers in grandma's garden.
+动物园|dòngwùyuán|zoo|n|giraffe+ticket|我们在动物园看了大熊猫。|Wǒmen zài dòngwùyuán kàn le dàxióngmāo.|We saw giant pandas at the zoo.
+园|yuán|garden; park (in compounds)|n|deciduous-tree+tulip|这个小园里有三棵树。|Zhège xiǎo yuán li yǒu sān kē shù.|There are three trees in this little garden.
+小区|xiǎoqū|housing complex|n|houses+deciduous-tree|我们小区很安静。|Wǒmen xiǎoqū hěn ānjìng.|Our housing complex is quiet.
+饭馆|fànguǎn|restaurant|n|fork-and-knife+house|这家饭馆的菜很好吃。|Zhè jiā fànguǎn de cài hěn hǎochī.|The food at this restaurant is delicious.
+酒店|jiǔdiàn|hotel|n|hotel|我们住在机场附近的酒店。|Wǒmen zhù zài jīchǎng fùjìn de jiǔdiàn.|We're staying at a hotel near the airport.
+书店|shūdiàn|bookshop|n|books|convenience-store|书店里有很多汉语书。|Shūdiàn li yǒu hěn duō Hànyǔ shū.|There are lots of Chinese books in the bookshop.
+药店|yàodiàn|pharmacy|n|pill+convenience-store|药店几点关门？|Yàodiàn jǐ diǎn guānmén?|What time does the pharmacy close?
+银行|yínháng|bank|n|bank|我去银行换钱。|Wǒ qù yínháng huàn qián.|I'm going to the bank to change money.
+图书馆|túshūguǎn|library|n|classical-building+books|我常常在图书馆学习。|Wǒ chángcháng zài túshūguǎn xuéxí.|I often study at the library.
+体育馆|tǐyùguǎn|sports hall; gym|n|stadium|他们在体育馆打球。|Tāmen zài tǐyùguǎn dǎ qiú.|They're playing ball in the sports hall.
+球场|qiúchǎng|pitch; court|n|stadium+soccer-ball|球场上有很多人。|Qiúchǎng shang yǒu hěn duō rén.|There are lots of people on the pitch.
+
+# travel
+票|piào|ticket|n|ticket|我买了两张电影票。|Wǒ mǎi le liǎng zhāng diànyǐng piào.|I bought two cinema tickets.
+机票|jīpiào|plane ticket|n|airplane+ticket|现在机票很贵。|Xiànzài jīpiào hěn guì.|Plane tickets are expensive now.
+门票|ménpiào|entrance ticket|n|admission-tickets|动物园的门票多少钱？|Dòngwùyuán de ménpiào duōshao qián?|How much is a ticket to the zoo?
+检票|jiǎnpiào|to check tickets|v|ticket+check-mark-button|火车开始检票了。|Huǒchē kāishǐ jiǎnpiào le.|They've started checking tickets for the train.
+护照|hùzhào|passport|n|passport-control|请给我看您的护照。|Qǐng gěi wǒ kàn nín de hùzhào.|Please show me your passport.
+行李|xíngli|luggage|n|baggage-claim|你有几件行李？|Nǐ yǒu jǐ jiàn xíngli?|How many pieces of luggage do you have?
+地图|dìtú|map|n|world-map|你有北京地图吗？|Nǐ yǒu Běijīng dìtú ma?|Do you have a map of Beijing?
+站|zhàn|station, stop; to stand|n/v|station|我们在下一站下车。|Wǒmen zài xià yí zhàn xià chē.|We get off at the next stop.
+车站|chēzhàn|station; bus stop|n|bus-stop|车站离这儿不远。|Chēzhàn lí zhèr bù yuǎn.|The station isn't far from here.
+地铁|dìtiě|underground, metro|n|metro|我每天坐地铁上班。|Wǒ měitiān zuò dìtiě shàngbān.|I take the metro to work every day.
+公交车|gōngjiāochē|bus|n|bus|公交车来了！|Gōngjiāochē lái le!|The bus is here!
+汽车|qìchē|car|n|automobile|他买了一辆新汽车。|Tā mǎi le yí liàng xīn qìchē.|He bought a new car.
+自行车|zìxíngchē|bicycle|n|bicycle|我骑自行车去学校。|Wǒ qí zìxíngchē qù xuéxiào.|I go to school by bike.
+高铁|gāotiě|high-speed train|n|high-speed-train|坐高铁去上海很方便。|Zuò gāotiě qù Shànghǎi hěn fāngbiàn.|It's convenient to go to Shanghai by high-speed train.
+船|chuán|boat, ship|n|ship|我们坐船去那个岛。|Wǒmen zuò chuán qù nàge dǎo.|We're going to that island by boat.
+骑|qí|to ride (bike, horse)|v|person-biking|你会骑马吗？|Nǐ huì qí mǎ ma?|Can you ride a horse?
+打车|dǎchē|to take a taxi|v|taxi+raised-hand|太晚了，我们打车回家吧。|Tài wǎn le, wǒmen dǎchē huí jiā ba.|It's too late, let's take a taxi home.
+出发|chūfā|to set off|v|person-walking-facing-right+luggage|我们明天早上七点出发。|Wǒmen míngtiān zǎoshang qī diǎn chūfā.|We set off at seven tomorrow morning.
+起飞|qǐfēi|to take off (plane)|v|airplane-departure|飞机几点起飞？|Fēijī jǐ diǎn qǐfēi?|What time does the plane take off?
+经过|jīngguò|to pass by|v|motorway+right-arrow|我每天经过这家书店。|Wǒ měitiān jīngguò zhè jiā shūdiàn.|I pass this bookshop every day.
+离开|líkāi|to leave|v|waving-hand+door|他昨天离开了北京。|Tā zuótiān líkāi le Běijīng.|He left Beijing yesterday.
+出国|chūguó|to go abroad|v|globe-showing-europe-africa+airplane|我想出国学习。|Wǒ xiǎng chūguó xuéxí.|I want to study abroad.
+外国|wàiguó|foreign country|n|globe-showing-americas|他去过很多外国城市。|Tā qù guo hěn duō wàiguó chéngshì.|He's been to many foreign cities.
+飞|fēi|to fly|v|bird+cloud|鸟飞走了。|Niǎo fēi zǒu le.|The bird flew away.
+
+# learn
+学习|xuéxí|to study; to learn|v|student+pencil|我在大学学习汉语。|Wǒ zài dàxué xuéxí Hànyǔ.|I study Chinese at university.
+小学|xiǎoxué|primary school|n|school+child|我女儿上小学了。|Wǒ nǚ'ér shàng xiǎoxué le.|My daughter has started primary school.
+中学|zhōngxué|secondary school|n|school+student|我爸爸在中学教数学。|Wǒ bàba zài zhōngxué jiāo shùxué.|My dad teaches maths at a secondary school.
+初中|chūzhōng|middle school (age 12 to 15)|n|school+books|我弟弟在上初中。|Wǒ dìdi zài shàng chūzhōng.|My little brother is in middle school.
+高中|gāozhōng|high school (age 15 to 18)|n|school+up-arrow|我们是高中同学。|Wǒmen shì gāozhōng tóngxué.|We were high school classmates.
+课|kè|lesson, class|n|teacher+closed-book|我今天有四节课。|Wǒ jīntiān yǒu sì jié kè.|I have four lessons today.
+节|jié|measure word for lessons; festival|m|teacher+keycap-1|第一节课是汉语。|Dì yī jié kè shì Hànyǔ.|The first lesson is Chinese.
+课本|kèběn|textbook|n|orange-book|请打开课本。|Qǐng dǎkāi kèběn.|Please open your textbooks.
+课文|kèwén|text (in a lesson)|n|page-facing-up+open-book|我们一起读课文。|Wǒmen yìqǐ dú kèwén.|Let's read the text together.
+本子|běnzi|notebook, exercise book|n|notebook|我买了一个新本子。|Wǒ mǎi le yí ge xīn běnzi.|I bought a new notebook.
+笔|bǐ|pen|n|pen|你有笔吗？|Nǐ yǒu bǐ ma?|Do you have a pen?
+铅笔|qiānbǐ|pencil|n|pencil|孩子们用铅笔写字。|Háizimen yòng qiānbǐ xiě zì.|The children write with pencils.
+笔记|bǐjì|notes|n|memo|上课的时候我写笔记。|Shàngkè de shíhou wǒ xiě bǐjì.|I take notes in class.
+书包|shūbāo|school bag|n|backpack|他的书包很重。|Tā de shūbāo hěn zhòng.|His school bag is heavy.
+词|cí|word|n|speech-balloon+input-latin-letters|这个词是什么意思？|Zhège cí shì shénme yìsi?|What does this word mean?
+词典|cídiǎn|dictionary|n|green-book+magnifying-glass-tilted-left|我常常用这本词典。|Wǒ chángcháng yòng zhè běn cídiǎn.|I often use this dictionary.
+字典|zìdiǎn|character dictionary|n|blue-book+magnifying-glass-tilted-left|不认识的字可以查字典。|Bú rènshi de zì kěyǐ chá zìdiǎn.|You can look up characters you don't know in a dictionary.
+句|jù|measure word for sentences|m|speech-balloon+keycap-1|他说了一句话就走了。|Tā shuō le yí jù huà jiù zǒu le.|He said one sentence and left.
+句子|jùzi|sentence|n|speech-balloon+memo|请用这个词写一个句子。|Qǐng yòng zhège cí xiě yí ge jùzi.|Please write a sentence with this word.
+题|tí|question (in a test)|n|memo+red-question-mark|这个题太难了。|Zhège tí tài nán le.|This question is too hard.
+难题|nántí|hard problem|n|exploding-head+red-question-mark|这是一个难题。|Zhè shì yí ge nántí.|This is a hard problem.
+考|kǎo|to take or give a test|v|memo+writing-hand|你考得怎么样？|Nǐ kǎo de zěnmeyàng?|How did your exam go?
+考试|kǎoshì|exam; to take an exam|n/v|memo+hundred-points|明天有汉语考试。|Míngtiān yǒu Hànyǔ kǎoshì.|There's a Chinese exam tomorrow.
+成绩|chéngjì|marks, results|n|hundred-points|她的成绩一直很好。|Tā de chéngjì yìzhí hěn hǎo.|Her marks have always been good.
+得分|défēn|score; to score|n/v|sports-medal+input-numbers|他的得分最高。|Tā de défēn zuì gāo.|His score is the highest.
+作业|zuòyè|homework|n|notebook+pencil|你做完作业了吗？|Nǐ zuò wán zuòyè le ma?|Have you finished your homework?
+练|liàn|to practise|v|repeat-button+pencil|我每天练半个小时汉字。|Wǒ měitiān liàn bàn ge xiǎoshí Hànzì.|I practise characters for half an hour every day.
+练习|liànxí|to practise; exercise|v/n|repeat-button+open-book|多练习就会说了。|Duō liànxí jiù huì shuō le.|With more practice you'll be able to speak.
+复习|fùxí|to revise, to review|v|open-book+counterclockwise-arrows-button|考试以前要好好复习。|Kǎoshì yǐqián yào hǎohāo fùxí.|You should revise well before the exam.
+教|jiāo|to teach|v|woman-teacher|王老师教我们数学。|Wáng lǎoshī jiāo wǒmen shùxué.|Teacher Wang teaches us maths.
+讲|jiǎng|to explain; to tell|v|teacher+speech-balloon|老师讲得很清楚。|Lǎoshī jiǎng de hěn qīngchu.|The teacher explains clearly.
+开学|kāixué|school term starts|v|school+play-button|我们九月一号开学。|Wǒmen jiǔ yuè yī hào kāixué.|Our term starts on the first of September.
+放学|fàngxué|to finish school (for the day)|v|school+waving-hand|孩子们四点放学。|Háizimen sì diǎn fàngxué.|The kids finish school at four.
+学期|xuéqī|term, semester|n|school+calendar|这个学期我有五门课。|Zhège xuéqī wǒ yǒu wǔ mén kè.|I have five courses this term.
+年级|niánjí|year, grade (at school)|n|school+input-numbers|我女儿上三年级。|Wǒ nǚ'ér shàng sān niánjí.|My daughter is in year three.
+班级|bānjí|class (group of students)|n|student|student|student|我们班级有二十个人。|Wǒmen bānjí yǒu èrshí ge rén.|There are twenty people in our class.
+校园|xiàoyuán|campus|n|school+deciduous-tree|这个大学的校园很大。|Zhège dàxué de xiàoyuán hěn dà.|This university's campus is big.
+黑板|hēibǎn|blackboard|n|desk:class|请看黑板。|Qǐng kàn hēibǎn.|Please look at the blackboard.
+留学|liúxué|to study abroad|v|graduation-cap+airplane|他去英国留学了。|Tā qù Yīngguó liúxué le.|He went to study in the UK.
+数学|shùxué|maths|n|abacus|我的数学不太好。|Wǒ de shùxué bú tài hǎo.|I'm not very good at maths.
+语言|yǔyán|language|n|speech-balloon+globe-with-meridians|你会说几种语言？|Nǐ huì shuō jǐ zhǒng yǔyán?|How many languages can you speak?
+意思|yìsi|meaning|n|thinking-face+light-bulb|我不懂你的意思。|Wǒ bù dǒng nǐ de yìsi.|I don't understand what you mean.
+水平|shuǐpíng|level, standard|n|bar-chart|我的汉语水平不高。|Wǒ de Hànyǔ shuǐpíng bù gāo.|My level of Chinese isn't high.
+提高|tígāo|to improve; to raise|v|chart-increasing|我想提高我的汉语水平。|Wǒ xiǎng tígāo wǒ de Hànyǔ shuǐpíng.|I want to improve my Chinese.
+努力|nǔlì|hard-working; to make an effort|adj/v|flexed-biceps+fire|他工作很努力。|Tā gōngzuò hěn nǔlì.|He works hard.
+认真|rènzhēn|careful, serious|adj|nerd-face+memo|她学习很认真。|Tā xuéxí hěn rènzhēn.|She takes her studies seriously.
+
+# work
+会议|huìyì|meeting|n|busts-in-silhouette+spiral-calendar|会议几点开始？|Huìyì jǐ diǎn kāishǐ?|What time does the meeting start?
+开会|kāihuì|to have a meeting|v|busts-in-silhouette+speech-balloon|经理正在开会。|Jīnglǐ zhèngzài kāihuì.|The manager is in a meeting.
+经理|jīnglǐ|manager|n|office-worker+necktie|我们的经理很年轻。|Wǒmen de jīnglǐ hěn niánqīng.|Our manager is young.
+解决|jiějué|to solve|v|puzzle-piece+check-mark-button|这个问题解决了。|Zhège wèntí jiějué le.|This problem has been solved.
+办|bàn|to do, to handle|v|clipboard+pen|这件事很难办。|Zhè jiàn shì hěn nán bàn.|This matter is hard to deal with.
+办法|bànfǎ|way, solution|n|light-bulb+gear|我有一个好办法。|Wǒ yǒu yí ge hǎo bànfǎ.|I have a good solution.
+方法|fāngfǎ|method|n|gear+clipboard|这个学习方法很好。|Zhège xuéxí fāngfǎ hěn hǎo.|This study method is very good.
+完成|wánchéng|to complete|v|clipboard+check-mark-button|我完成了今天的工作。|Wǒ wánchéng le jīntiān de gōngzuò.|I've completed today's work.
+决定|juédìng|to decide; decision|v/n|judge|我决定学汉语。|Wǒ juédìng xué Hànyǔ.|I've decided to learn Chinese.
+打算|dǎsuàn|to plan to; plan|v/n|spiral-notepad+thought-balloon|我打算明年去中国。|Wǒ dǎsuàn míngnián qù Zhōngguó.|I plan to go to China next year.
+请假|qǐngjià|to ask for leave|v|calendar+raised-hand|我明天想请假。|Wǒ míngtiān xiǎng qǐngjià.|I'd like to take tomorrow off.
+休假|xiūjià|to be on holiday (from work)|v|beach-with-umbrella+briefcase|我们经理在休假。|Wǒmen jīnglǐ zài xiūjià.|Our manager is on holiday.
+放假|fàngjià|to have a holiday|v|school+palm-tree|你们什么时候放假？|Nǐmen shénme shíhou fàngjià?|When do your holidays start?
+假期|jiàqī|holiday, vacation|n|palm-tree+calendar|假期你想去哪儿？|Jiàqī nǐ xiǎng qù nǎr?|Where do you want to go for the holidays?
+参加|cānjiā|to take part in; to attend|v|raised-hand+busts-in-silhouette|你参加明天的会议吗？|Nǐ cānjiā míngtiān de huìyì ma?|Are you attending tomorrow's meeting?
+机会|jīhuì|opportunity|n|four-leaf-clover|这是一个好机会。|Zhè shì yí ge hǎo jīhuì.|This is a good opportunity.
+要求|yāoqiú|to require; requirement|v/n|clipboard+red-exclamation-mark|老师的要求很高。|Lǎoshī de yāoqiú hěn gāo.|The teacher has high standards.
+名单|míngdān|list of names|n|clipboard+bust-in-silhouette|名单上没有我的名字。|Míngdān shang méiyǒu wǒ de míngzi.|My name isn't on the list.
+检查|jiǎnchá|to check|v|magnifying-glass-tilted-right+check-mark|写完以后请检查一下。|Xiě wán yǐhòu qǐng jiǎnchá yíxià.|Please check it after you finish writing.
+
+# tech
+网上|wǎngshàng|online|n|globe-with-meridians+laptop|我在网上买了一本书。|Wǒ zài wǎngshàng mǎi le yì běn shū.|I bought a book online.
+上网|shàngwǎng|to go online|v|globe-with-meridians|这里可以上网吗？|Zhèlǐ kěyǐ shàngwǎng ma?|Can I get online here?
+网站|wǎngzhàn|website|n|globe-with-meridians+link|这个网站很有用。|Zhège wǎngzhàn hěn yǒuyòng.|This website is useful.
+邮件|yóujiàn|email; mail|n|e-mail|我给你发了一个邮件。|Wǒ gěi nǐ fā le yí ge yóujiàn.|I sent you an email.
+邮箱|yóuxiāng|mailbox; email address|n|postbox|你的邮箱是什么？|Nǐ de yóuxiāng shì shénme?|What's your email address?
+笔记本|bǐjìběn|notebook; laptop|n|notebook-with-decorative-cover|我的笔记本在包里。|Wǒ de bǐjìběn zài bāo li.|My notebook is in my bag.
+电子书|diànzǐshū|e-book|n|mobile-phone+open-book|我喜欢在地铁上看电子书。|Wǒ xǐhuan zài dìtiě shang kàn diànzǐshū.|I like reading e-books on the metro.
+电|diàn|electricity; battery|n|high-voltage|我的手机没电了。|Wǒ de shǒujī méi diàn le.|My phone is out of battery.
+开机|kāijī|to switch on (a device)|v|mobile-phone+play-button|我的电脑不能开机。|Wǒ de diànnǎo bù néng kāijī.|My computer won't switch on.
+关机|guānjī|to switch off (a device)|v|mobile-phone-off|飞机上请关机。|Fēijī shang qǐng guānjī.|Please switch off your phone on the plane.
+号码|hàomǎ|number (phone, room)|n|input-numbers|你的电话号码是多少？|Nǐ de diànhuà hàomǎ shì duōshao?|What's your phone number?
+耳机|ěrjī|headphones, earphones|n|headphone|我的耳机丢了。|Wǒ de ěrjī diū le.|I lost my earphones.
+相机|xiàngjī|camera|n|camera|这个相机是我爸爸的。|Zhège xiàngjī shì wǒ bàba de.|This camera is my dad's.
+照片|zhàopiàn|photo|n|framed-picture|这张照片很好看。|Zhè zhāng zhàopiàn hěn hǎokàn.|This photo looks great.
+照相|zhàoxiàng|to take a photo|v|camera-with-flash|请帮我们照相，好吗？|Qǐng bāng wǒmen zhàoxiàng, hǎo ma?|Could you take a photo of us, please?
+拍照|pāizhào|to take a photo|v|selfie+camera|这里可以拍照吗？|Zhèlǐ kěyǐ pāizhào ma?|Can I take photos here?
+照|zhào|to take (a photo); to shine|v|camera+sun|我给你照一张吧。|Wǒ gěi nǐ zhào yì zhāng ba.|Let me take one of you.
+游戏|yóuxì|game|n|joystick|别玩游戏了，睡觉吧。|Bié wán yóuxì le, shuìjiào ba.|Stop playing games and go to sleep.
+关注|guānzhù|to follow (online); to pay attention to|v|eyes+red-heart|我关注了她的小红书。|Wǒ guānzhù le tā de Xiǎohóngshū.|I followed her on Xiaohongshu.

@@ -1,5 +1,5 @@
 // Bump VERSION whenever app files change so phones pick up the new version.
-const VERSION = 'v9';
+const VERSION = 'v10';
 // Pictures and stroke data almost never change, so they live in their own cache that survives updates.
 // Bump this one only when existing pictures are redrawn.
 const ASSETS = 'assets-1';
