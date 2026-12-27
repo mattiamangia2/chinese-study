@@ -18,14 +18,16 @@ const charLevel = c => (WS.prog[c] || {}).b || 0;
 const isDue = c => !WS.prog[c] || WS.prog[c].d <= Date.now();
 const wordLevel = w => Math.min(...wChars(w).map(charLevel));
 const writable = () => allWords().filter(w => wChars(w).length && !w.s.includes('?'));
-const TOPIC_NAMES = { basics: 'Basics', verbs: 'Verbs', timeframe: 'Time', quantity: 'Quantity', rules: 'Grammar', activity: 'Activities', learn: 'Learning', colours: 'Colours' };
+const TOPIC_NAMES = { basics: 'Basics', verbs: 'Verbs', timeframe: 'Time', quantity: 'Quantity', rules: 'Grammar', activity: 'Activities', learn: 'Learning', colours: 'Colours', city: 'Around town', home: 'At home', tech: 'Phone and tech', describe: 'Describing', body: 'Body and health', people: 'People', manners: 'Being polite' };
 const topicName = t => TOPIC_NAMES[t] || t[0].toUpperCase() + t.slice(1);
 
 /* ---------- home: choose a lesson ---------- */
 function renderWriteChrome() {
   if (WS.lesson) return;            // keep the page you are writing on
   $('#writeLesson').innerHTML = '';
-  const all = writable(), chars = [...new Set(all.flatMap(wChars))], good = chars.filter(c => charLevel(c) >= 3).length;
+  const ahead = S.level !== 'mine', here = () => { const lv = new Set(levelWords().map(wkey)); return writable().filter(w => lv.has(wkey(w))); };
+  const pageName = ahead ? `HSK ${S.level} page` : "Today's page";
+  const all = here(), chars = [...new Set(all.flatMap(wChars))], good = chars.filter(c => charLevel(c) >= 3).length;
   const today = chooseWords(all, true);
   const topics = [...new Set(all.map(w => w.topic).filter(Boolean))];
   const tile = t => {
@@ -34,18 +36,19 @@ function renderWriteChrome() {
     return `<button class="topic" data-topic="${esc(t)}">${cover}<b>${esc(topicName(t))}</b><small>${done}/${ws.length} words</small><div class="bar"><i style="width:${done / ws.length * 100}%"></i></div></button>`;
   };
   $('#writeHome').innerHTML = `
-    <div class="card today"><h2>Today's page</h2><p class="hint">Words to review, plus a few new ones.</p>
+    <div class="seg full levels">${levelSeg()}</div>
+    <div class="card today"><h2>${pageName}</h2><p class="hint">${ahead ? 'Words you have not studied in class yet.' : 'Words to review, plus a few new ones.'}</p>
       <div class="pics">${today.map(w => pic(w, 'mini')).join('')}</div>
       <button class="btn" id="startToday">${icon('write')} Start writing</button>
       <div class="bar"><i style="width:${good / chars.length * 100}%"></i></div><div class="stats">${good}/${chars.length} characters you can write well</div></div>
     <h2>Topics</h2><div class="topics">${topics.map(tile).join('')}</div>
-    <h2>Lectures</h2><div class="chips wrap">${lectureList().map(l => `<button data-lec="${l}">${lecLabel(l)}</button>`).join('')}</div>`;
-  $('#startToday').onclick = () => startLesson("Today's page", () => chooseWords(writable(), true));
+    ${ahead ? '' : `<h2>Lectures</h2><div class="chips wrap">${lectureList().map(l => `<button data-lec="${l}">${lecLabel(l)}</button>`).join('')}</div>`}`;
+  $('#startToday').onclick = () => startLesson(pageName, () => chooseWords(here(), true));
   $('#writeHome').onclick = e => {
     const b = e.target.closest('[data-topic],[data-lec]'); if (!b) return;
     const { topic, lec } = b.dataset;
-    if (topic) startLesson(topicName(topic), () => chooseWords(writable().filter(w => w.topic === topic)));
-    else startLesson(lecLabel(+lec), () => chooseWords(writable().filter(w => w.lec === +lec)));
+    if (topic) startLesson(topicName(topic), () => chooseWords(here().filter(w => w.topic === topic)));
+    else startLesson(lecLabel(+lec), () => chooseWords(here().filter(w => w.lec === +lec)));
   };
   cacheAssets();
 }
@@ -227,11 +230,12 @@ function gridSvg() {
   return `<svg class="wgrid" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H100M50 0V100"/></svg>`;
 }
 
-// fetch stroke data and pictures once, so everything works offline
+// fetch stroke data and pictures once, so everything works offline (an HSK level only once it has been opened here)
 async function cacheAssets() {
   if (cacheAssets.busy) return; cacheAssets.busy = true;
-  const chars = [...new Set(allWords().flatMap(w => [...w.s + w.t].filter(isHan)))].map(c => 'data/strokes/' + c + '.json');
-  const urls = [...chars, ...new Set([...Object.values(PICS.words), ...Object.values(PICS.topics)].map(picSrc))];
+  const words = [...new Set([...myWords(), ...levelWords()])];
+  const chars = [...new Set(words.flatMap(w => [...w.s + w.t].filter(isHan)))].map(c => 'data/strokes/' + c + '.json');
+  const urls = [...chars, ...new Set([...words.map(w => PICS.words[w.s]).filter(Boolean), ...Object.values(PICS.topics)].map(picSrc))];
   const done = new Set(store.get('assetsCached1', []));
   const todo = urls.filter(u => !done.has(u));
   for (let i = 0; i < todo.length; i += 8) {

@@ -646,5 +646,1715 @@
 "s": "看报纸 / 读报纸",
 "t": "看報紙 / 讀報紙",
 "note": ""
+},
+{
+"rule": "吗, 呢, 吧: three small words at the end",
+"p": "Nǐ shì Yìdàlì rén ma?",
+"e": "Are you Italian?",
+"s": "你是意大利人吗？",
+"t": "你是意大利人嗎？",
+"note": "",
+"how": "吗 makes a yes/no question. 呢 means \"and…?\". 吧 makes a suggestion or a guess.",
+"hsk": 1
+},
+{
+"rule": "吗, 呢, 吧: three small words at the end",
+"p": "Wǒ hěn hǎo, nǐ ne?",
+"e": "I'm well, and you?",
+"s": "我很好，你呢？",
+"t": "我很好，你呢？",
+"note": "",
+"how": "吗 makes a yes/no question. 呢 means \"and…?\". 吧 makes a suggestion or a guess.",
+"hsk": 1
+},
+{
+"rule": "吗, 呢, 吧: three small words at the end",
+"p": "Wǒmen zǒu ba!",
+"e": "Let's go!",
+"s": "我们走吧！",
+"t": "我們走吧！",
+"note": "",
+"how": "吗 makes a yes/no question. 呢 means \"and…?\". 吧 makes a suggestion or a guess.",
+"hsk": 1
+},
+{
+"rule": "吗, 呢, 吧: three small words at the end",
+"p": "Nǐ shì lǎoshī ba?",
+"e": "You're a teacher, right?",
+"s": "你是老师吧？",
+"t": "你是老師吧？",
+"note": "",
+"how": "吗 makes a yes/no question. 呢 means \"and…?\". 吧 makes a suggestion or a guess.",
+"hsk": 1
+},
+{
+"rule": "word order: who + when + where + do",
+"p": "Wǒ jīntiān zài jiā gōngzuò.",
+"e": "I'm working at home today.",
+"s": "我今天在家工作。",
+"t": "我今天在家工作。",
+"note": "",
+"how": "The time and the place go before the verb. In English they usually go at the end.",
+"hsk": 1
+},
+{
+"rule": "word order: who + when + where + do",
+"p": "Tā měitiān zài gōngsī chī wǔfàn.",
+"e": "He has lunch at the office every day.",
+"s": "他每天在公司吃午饭。",
+"t": "他每天在公司吃午飯。",
+"note": "",
+"how": "The time and the place go before the verb. In English they usually go at the end.",
+"hsk": 1
+},
+{
+"rule": "question words stay where the answer goes",
+"p": "Nǐ jiào shénme míngzi? – Wǒ jiào Mattia.",
+"e": "What's your name? – My name is Mattia.",
+"s": "你叫什么名字？– 我叫 Mattia。",
+"t": "你叫什麼名字？– 我叫 Mattia。",
+"note": "",
+"how": "Don't move 什么, 谁, 哪儿 to the front. Put them where the answer would be, and don't add 吗.",
+"hsk": 1
+},
+{
+"rule": "question words stay where the answer goes",
+"p": "Tā shì shéi? – Tā shì wǒ gēge.",
+"e": "Who is he? – He's my older brother.",
+"s": "他是谁？– 他是我哥哥。",
+"t": "他是誰？– 他是我哥哥。",
+"note": "",
+"how": "Don't move 什么, 谁, 哪儿 to the front. Put them where the answer would be, and don't add 吗.",
+"hsk": 1
+},
+{
+"rule": "question words stay where the answer goes",
+"p": "Nǐ zhù zài nǎr? – Wǒ zhù zài Mǐlán.",
+"e": "Where do you live? – I live in Milan.",
+"s": "你住在哪儿？– 我住在米兰。",
+"t": "你住在哪兒？– 我住在米蘭。",
+"note": "",
+"how": "Don't move 什么, 谁, 哪儿 to the front. Put them where the answer would be, and don't add 吗.",
+"hsk": 1
+},
+{
+"rule": "很 + adjective: no 是",
+"p": "Tā hěn gāoxìng.",
+"e": "She's happy.",
+"s": "她很高兴。",
+"t": "她很高興。",
+"note": "not 她是高兴",
+"how": "With an adjective you don't use 是. You put 很 in front, and it often doesn't really mean \"very\".",
+"hsk": 1
+},
+{
+"rule": "很 + adjective: no 是",
+"p": "Zhège fángjiān fēicháng dà.",
+"e": "This room is really big.",
+"s": "这个房间非常大。",
+"t": "這個房間非常大。",
+"note": "",
+"how": "With an adjective you don't use 是. You put 很 in front, and it often doesn't really mean \"very\".",
+"hsk": 1
+},
+{
+"rule": "的: whose, and what kind",
+"p": "Zhè shì wǒ de shǒujī.",
+"e": "This is my phone.",
+"s": "这是我的手机。",
+"t": "這是我的手機。",
+"note": "",
+"how": "Owner + 的 + thing. With close family you can leave 的 out.",
+"hsk": 1
+},
+{
+"rule": "的: whose, and what kind",
+"p": "Zhè shì wǒ māma.",
+"e": "This is my mum.",
+"s": "这是我妈妈。",
+"t": "這是我媽媽。",
+"note": "",
+"how": "Owner + 的 + thing. With close family you can leave 的 out.",
+"hsk": 1
+},
+{
+"rule": "的: whose, and what kind",
+"p": "Wǒ xǐhuan hǎokàn de yīfu.",
+"e": "I like nice clothes.",
+"s": "我喜欢好看的衣服。",
+"t": "我喜歡好看的衣服。",
+"note": "",
+"how": "Owner + 的 + thing. With close family you can leave 的 out.",
+"hsk": 1
+},
+{
+"rule": "不 vs 没",
+"p": "Wǒ bù hē jiǔ.",
+"e": "I don't drink alcohol.",
+"s": "我不喝酒。",
+"t": "我不喝酒。",
+"note": "",
+"how": "不 is for now, the future, habits and wishes. 没 is for the past, and it's always 没 with 有.",
+"hsk": 1
+},
+{
+"rule": "不 vs 没",
+"p": "Wǒ zuótiān méi hē jiǔ.",
+"e": "I didn't drink alcohol yesterday.",
+"s": "我昨天没喝酒。",
+"t": "我昨天沒喝酒。",
+"note": "",
+"how": "不 is for now, the future, habits and wishes. 没 is for the past, and it's always 没 with 有.",
+"hsk": 1
+},
+{
+"rule": "不 vs 没",
+"p": "Wǒ méiyǒu zìxíngchē.",
+"e": "I don't have a bicycle.",
+"s": "我没有自行车。",
+"t": "我沒有自行車。",
+"note": "",
+"how": "不 is for now, the future, habits and wishes. 没 is for the past, and it's always 没 with 有.",
+"hsk": 1
+},
+{
+"rule": "two jobs of 了",
+"p": "Wǒ mǎi le sān běn shū.",
+"e": "I bought three books.",
+"s": "我买了三本书。",
+"t": "我買了三本書。",
+"note": "done",
+"how": "After the verb, 了 says that the action is done. At the end of the sentence, it says that something has changed.",
+"hsk": 1
+},
+{
+"rule": "two jobs of 了",
+"p": "Xià yǔ le!",
+"e": "It's raining now!",
+"s": "下雨了！",
+"t": "下雨了！",
+"note": "a change",
+"how": "After the verb, 了 says that the action is done. At the end of the sentence, it says that something has changed.",
+"hsk": 1
+},
+{
+"rule": "two jobs of 了",
+"p": "Wǒ méi mǎi shū.",
+"e": "I didn't buy books.",
+"s": "我没买书。",
+"t": "我沒買書。",
+"note": "with 没 there is no 了",
+"how": "After the verb, 了 says that the action is done. At the end of the sentence, it says that something has changed.",
+"hsk": 1
+},
+{
+"rule": "会, 能, 可以: three ways to say \"can\"",
+"p": "Wǒ huì yóuyǒng.",
+"e": "I can swim. (I learned it)",
+"s": "我会游泳。",
+"t": "我會游泳。",
+"note": "",
+"how": "会 = you learned how. 能 = you are able to right now. 可以 = you are allowed.",
+"hsk": 1
+},
+{
+"rule": "会, 能, 可以: three ways to say \"can\"",
+"p": "Wǒ jīntiān shēngbìng le, bù néng yóuyǒng.",
+"e": "I'm ill today, I can't swim.",
+"s": "我今天生病了，不能游泳。",
+"t": "我今天生病了，不能游泳。",
+"note": "",
+"how": "会 = you learned how. 能 = you are able to right now. 可以 = you are allowed.",
+"hsk": 1
+},
+{
+"rule": "会, 能, 可以: three ways to say \"can\"",
+"p": "Zhèlǐ kěyǐ yóuyǒng ma?",
+"e": "Is swimming allowed here?",
+"s": "这里可以游泳吗？",
+"t": "這裡可以游泳嗎？",
+"note": "",
+"how": "会 = you learned how. 能 = you are able to right now. 可以 = you are allowed.",
+"hsk": 1
+},
+{
+"rule": "也 and 都 go before the verb",
+"p": "Wǒ yě xiǎng qù.",
+"e": "I want to go too.",
+"s": "我也想去。",
+"t": "我也想去。",
+"note": "",
+"how": "也 = also, 都 = all. Together the order is 也都.",
+"hsk": 1
+},
+{
+"rule": "也 and 都 go before the verb",
+"p": "Tāmen dōu shì xuésheng.",
+"e": "They're all students.",
+"s": "他们都是学生。",
+"t": "他們都是學生。",
+"note": "",
+"how": "也 = also, 都 = all. Together the order is 也都.",
+"hsk": 1
+},
+{
+"rule": "也 and 都 go before the verb",
+"p": "Wǒmen yě dōu xǐhuan hē chá.",
+"e": "We all like tea too.",
+"s": "我们也都喜欢喝茶。",
+"t": "我們也都喜歡喝茶。",
+"note": "",
+"how": "也 = also, 都 = all. Together the order is 也都.",
+"hsk": 1
+},
+{
+"rule": "二 vs 两",
+"p": "liǎng ge rén, liǎng bēi kāfēi",
+"e": "two people, two coffees",
+"s": "两个人，两杯咖啡",
+"t": "兩個人，兩杯咖啡",
+"note": "",
+"how": "二 is for counting and for numbers. 两 goes before a measure word.",
+"hsk": 1
+},
+{
+"rule": "二 vs 两",
+"p": "èr yuè èr hào",
+"e": "the second of February",
+"s": "二月二号",
+"t": "二月二號",
+"note": "",
+"how": "二 is for counting and for numbers. 两 goes before a measure word.",
+"hsk": 1
+},
+{
+"rule": "二 vs 两",
+"p": "Xiànzài liǎng diǎn èrshí'èr fēn.",
+"e": "It's 2:22.",
+"s": "现在两点二十二分。",
+"t": "現在兩點二十二分。",
+"note": "",
+"how": "二 is for counting and for numbers. 两 goes before a measure word.",
+"hsk": 1
+},
+{
+"rule": "dates and clock: from big to small",
+"p": "Jīntiān shì èr líng èr liù nián wǔ yuè bā hào.",
+"e": "Today is 8 May 2026.",
+"s": "今天是二零二六年五月八号。",
+"t": "今天是二零二六年五月八號。",
+"note": "",
+"how": "Year, month, day, weekday, part of the day, hour. The opposite of English.",
+"hsk": 1
+},
+{
+"rule": "dates and clock: from big to small",
+"p": "xīngqīwǔ wǎnshang bā diǎn bàn",
+"e": "half past eight on Friday evening",
+"s": "星期五晚上八点半",
+"t": "星期五晚上八點半",
+"note": "",
+"how": "Year, month, day, weekday, part of the day, hour. The opposite of English.",
+"hsk": 1
+},
+{
+"rule": "dates and clock: from big to small",
+"p": "chà wǔ fēn shí diǎn",
+"e": "five to ten",
+"s": "差五分十点",
+"t": "差五分十點",
+"note": "",
+"how": "Year, month, day, weekday, part of the day, hour. The opposite of English.",
+"hsk": 1
+},
+{
+"rule": "prices: 块, 毛 and 元, 角",
+"p": "Zhège duōshao qián? – Sān kuài wǔ.",
+"e": "How much is this? – 3.50.",
+"s": "这个多少钱？– 三块五。",
+"t": "這個多少錢？– 三塊五。",
+"note": "",
+"how": "块 and 毛 are spoken, 元 and 角 are written. The last unit is often dropped.",
+"hsk": 1
+},
+{
+"rule": "prices: 块, 毛 and 元, 角",
+"p": "Yígòng yìbǎi èrshí yuán.",
+"e": "120 yuan in total.",
+"s": "一共一百二十元。",
+"t": "一共一百二十元。",
+"note": "",
+"how": "块 and 毛 are spoken, 元 and 角 are written. The last unit is often dropped.",
+"hsk": 1
+},
+{
+"rule": "正在…呢: right in the middle of it",
+"p": "Wǒ zhèngzài chī fàn ne.",
+"e": "I'm eating right now.",
+"s": "我正在吃饭呢。",
+"t": "我正在吃飯呢。",
+"note": "",
+"how": "Like 在 + verb, but stronger. The 呢 at the end is optional.",
+"hsk": 1
+},
+{
+"rule": "正在…呢: right in the middle of it",
+"p": "Tāmen zhèngzài kāihuì, qǐng děng yíxià.",
+"e": "They're in a meeting, please wait a moment.",
+"s": "他们正在开会，请等一下。",
+"t": "他們正在開會，請等一下。",
+"note": "",
+"how": "Like 在 + verb, but stronger. The 呢 at the end is optional.",
+"hsk": 1
+},
+{
+"rule": "go somewhere + do something",
+"p": "Wǒ qù chāoshì mǎi niúnǎi.",
+"e": "I'm going to the supermarket to buy milk.",
+"s": "我去超市买牛奶。",
+"t": "我去超市買牛奶。",
+"note": "",
+"how": "Two verbs in a row. The second one is the purpose, and you don't need a word for \"to\".",
+"hsk": 1
+},
+{
+"rule": "go somewhere + do something",
+"p": "Tā zuò dìtiě qù shàngbān.",
+"e": "He goes to work by metro.",
+"s": "他坐地铁去上班。",
+"t": "他坐地鐵去上班。",
+"note": "the first verb can also say how",
+"how": "Two verbs in a row. The second one is the purpose, and you don't need a word for \"to\".",
+"hsk": 1
+},
+{
+"rule": "再 and 还: one more, and what else",
+"p": "Qǐng zài shuō yí cì.",
+"e": "Please say it again.",
+"s": "请再说一次。",
+"t": "請再說一次。",
+"note": "",
+"how": "再 + verb = do it again. 还 + verb = in addition, or still.",
+"hsk": 1
+},
+{
+"rule": "再 and 还: one more, and what else",
+"p": "Wǒ hái xiǎng hē yì bēi.",
+"e": "I'd like another one.",
+"s": "我还想喝一杯。",
+"t": "我還想喝一杯。",
+"note": "",
+"how": "再 + verb = do it again. 还 + verb = in addition, or still.",
+"hsk": 1
+},
+{
+"rule": "再 and 还: one more, and what else",
+"p": "Tā hái zài shuìjiào.",
+"e": "He's still sleeping.",
+"s": "他还在睡觉。",
+"t": "他還在睡覺。",
+"note": "",
+"how": "再 + verb = do it again. 还 + verb = in addition, or still.",
+"hsk": 1
+},
+{
+"rule": "有的…有的…: some… others…",
+"p": "Yǒude rén xǐhuan xiàtiān, yǒude rén xǐhuan dōngtiān.",
+"e": "Some people like summer, others like winter.",
+"s": "有的人喜欢夏天，有的人喜欢冬天。",
+"t": "有的人喜歡夏天，有的人喜歡冬天。",
+"note": "",
+"how": "有的 goes before the noun and is always at the start, never after the verb.",
+"hsk": 1
+},
+{
+"rule": "A 比 B + adjective: comparing",
+"p": "Wǒ bǐ dìdi gāo.",
+"e": "I'm taller than my little brother.",
+"s": "我比弟弟高。",
+"t": "我比弟弟高。",
+"note": "",
+"how": "No 很 and no 更 are needed. To say how much, add 一点儿 or 多了 at the end.",
+"hsk": 2
+},
+{
+"rule": "A 比 B + adjective: comparing",
+"p": "Jīntiān bǐ zuótiān lěng yìdiǎnr.",
+"e": "Today is a bit colder than yesterday.",
+"s": "今天比昨天冷一点儿。",
+"t": "今天比昨天冷一點兒。",
+"note": "",
+"how": "No 很 and no 更 are needed. To say how much, add 一点儿 or 多了 at the end.",
+"hsk": 2
+},
+{
+"rule": "A 比 B + adjective: comparing",
+"p": "Gāotiě bǐ qìchē kuài duō le.",
+"e": "The high-speed train is much faster than a car.",
+"s": "高铁比汽车快多了。",
+"t": "高鐵比汽車快多了。",
+"note": "",
+"how": "No 很 and no 更 are needed. To say how much, add 一点儿 or 多了 at the end.",
+"hsk": 2
+},
+{
+"rule": "A 比 B + adjective: comparing",
+"p": "Tā bǐ wǒ dà liǎng suì.",
+"e": "He's two years older than me.",
+"s": "他比我大两岁。",
+"t": "他比我大兩歲。",
+"note": "",
+"how": "No 很 and no 更 are needed. To say how much, add 一点儿 or 多了 at the end.",
+"hsk": 2
+},
+{
+"rule": "A 没有 B (那么): not as… as",
+"p": "Wǒ méiyǒu nǐ nàme máng.",
+"e": "I'm not as busy as you.",
+"s": "我没有你那么忙。",
+"t": "我沒有你那麼忙。",
+"note": "",
+"how": "This is the normal way to say \"less than\".",
+"hsk": 2
+},
+{
+"rule": "A 没有 B (那么): not as… as",
+"p": "Zhège shǒujī méiyǒu nàge guì.",
+"e": "This phone isn't as expensive as that one.",
+"s": "这个手机没有那个贵。",
+"t": "這個手機沒有那個貴。",
+"note": "",
+"how": "This is the normal way to say \"less than\".",
+"hsk": 2
+},
+{
+"rule": "comparing how people do things",
+"p": "Tā bǐ wǒ pǎo de kuài.",
+"e": "He runs faster than me.",
+"s": "他比我跑得快。",
+"t": "他比我跑得快。",
+"note": "",
+"how": "With 得, put 比 either before the verb or before the adjective.",
+"hsk": 2
+},
+{
+"rule": "comparing how people do things",
+"p": "Tā pǎo de bǐ wǒ kuài.",
+"e": "He runs faster than me.",
+"s": "他跑得比我快。",
+"t": "他跑得比我快。",
+"note": "same meaning",
+"how": "With 得, put 比 either before the verb or before the adjective.",
+"hsk": 2
+},
+{
+"rule": "虽然…但是…: although…",
+"p": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+"e": "Although I'm tired, I'm happy.",
+"s": "虽然很累，但是我很高兴。",
+"t": "雖然很累，但是我很高興。",
+"note": "",
+"how": "In English you use one of the two words. In Chinese you use both.",
+"hsk": 2
+},
+{
+"rule": "虽然…但是…: although…",
+"p": "Suīrán Hànzì hěn nán, dànshì hěn yǒu yìsi.",
+"e": "Characters are hard, but interesting.",
+"s": "虽然汉字很难，但是很有意思。",
+"t": "雖然漢字很難，但是很有意思。",
+"note": "",
+"how": "In English you use one of the two words. In Chinese you use both.",
+"hsk": 2
+},
+{
+"rule": "还是 vs 或者: two kinds of \"or\"",
+"p": "Nǐ xiǎng hē chá háishi hē kāfēi?",
+"e": "Do you want tea or coffee?",
+"s": "你想喝茶还是喝咖啡？",
+"t": "你想喝茶還是喝咖啡？",
+"note": "",
+"how": "还是 is for questions. 或者 is for statements.",
+"hsk": 2
+},
+{
+"rule": "还是 vs 或者: two kinds of \"or\"",
+"p": "Zhōuliù huòzhě zhōurì wǒ dōu kěyǐ.",
+"e": "Saturday or Sunday both work for me.",
+"s": "周六或者周日我都可以。",
+"t": "週六或者週日我都可以。",
+"note": "",
+"how": "还是 is for questions. 或者 is for statements.",
+"hsk": 2
+},
+{
+"rule": "还是…吧: we'd better",
+"p": "Tài yuǎn le, wǒmen háishi dǎchē ba.",
+"e": "It's too far, we'd better take a taxi.",
+"s": "太远了，我们还是打车吧。",
+"t": "太遠了，我們還是打車吧。",
+"note": "",
+"how": "You compare in your head and suggest the better option.",
+"hsk": 2
+},
+{
+"rule": "快要…了 / 就要…了: about to happen",
+"p": "Diànyǐng kuàiyào kāishǐ le.",
+"e": "The film is about to start.",
+"s": "电影快要开始了。",
+"t": "電影快要開始了。",
+"note": "",
+"how": "With an exact time you can only use 就要.",
+"hsk": 2
+},
+{
+"rule": "快要…了 / 就要…了: about to happen",
+"p": "Wǒmen xià ge yuè jiùyào jiéhūn le.",
+"e": "We're getting married next month.",
+"s": "我们下个月就要结婚了。",
+"t": "我們下個月就要結婚了。",
+"note": "",
+"how": "With an exact time you can only use 就要.",
+"hsk": 2
+},
+{
+"rule": "已经…了: already",
+"p": "Wǒ yǐjīng chī fàn le.",
+"e": "I've already eaten.",
+"s": "我已经吃饭了。",
+"t": "我已經吃飯了。",
+"note": "",
+"how": "都…了 means the same, often with a bit of surprise.",
+"hsk": 2
+},
+{
+"rule": "已经…了: already",
+"p": "Dōu shí'èr diǎn le, nǐ zěnme hái bú shuì?",
+"e": "It's twelve already, why aren't you asleep?",
+"s": "都十二点了，你怎么还不睡？",
+"t": "都十二點了，你怎麼還不睡？",
+"note": "",
+"how": "都…了 means the same, often with a bit of surprise.",
+"hsk": 2
+},
+{
+"rule": "一…就…: as soon as",
+"p": "Wǒ yí dào jiā jiù xǐzǎo.",
+"e": "I have a shower as soon as I get home.",
+"s": "我一到家就洗澡。",
+"t": "我一到家就洗澡。",
+"note": "",
+"how": "The second thing happens right after the first.",
+"hsk": 2
+},
+{
+"rule": "一…就…: as soon as",
+"p": "Tā yì jǐnzhāng jiù xiào.",
+"e": "She laughs whenever she's nervous.",
+"s": "她一紧张就笑。",
+"t": "她一緊張就笑。",
+"note": "",
+"how": "The second thing happens right after the first.",
+"hsk": 2
+},
+{
+"rule": "verb + 着: in a state",
+"p": "Mén kāi zhe, dēng yě kāi zhe.",
+"e": "The door is open and the light is on.",
+"s": "门开着，灯也开着。",
+"t": "門開著，燈也開著。",
+"note": "",
+"how": "The action is finished and the result is still there.",
+"hsk": 2
+},
+{
+"rule": "verb + 着: in a state",
+"p": "Tā chuān zhe yì tiáo hóng qúnzi.",
+"e": "She's wearing a red skirt.",
+"s": "她穿着一条红裙子。",
+"t": "她穿著一條紅裙子。",
+"note": "",
+"how": "The action is finished and the result is still there.",
+"hsk": 2
+},
+{
+"rule": "verb + 着: in a state",
+"p": "Zhuōzi shang fàng zhe liǎng běn shū.",
+"e": "There are two books lying on the table.",
+"s": "桌子上放着两本书。",
+"t": "桌子上放著兩本書。",
+"note": "",
+"how": "The action is finished and the result is still there.",
+"hsk": 2
+},
+{
+"rule": "verb + result: 完, 好, 错, 懂, 会",
+"p": "Wǒ xiě wán zuòyè le.",
+"e": "I've finished my homework.",
+"s": "我写完作业了。",
+"t": "我寫完作業了。",
+"note": "",
+"how": "The second word says how the action ended. The negative is 没.",
+"hsk": 2
+},
+{
+"rule": "verb + result: 完, 好, 错, 懂, 会",
+"p": "Duìbuqǐ, wǒ dǎ cuò le.",
+"e": "Sorry, I dialled the wrong number.",
+"s": "对不起，我打错了。",
+"t": "對不起，我打錯了。",
+"note": "",
+"how": "The second word says how the action ended. The negative is 没.",
+"hsk": 2
+},
+{
+"rule": "verb + result: 完, 好, 错, 懂, 会",
+"p": "Wǒ méi tīng dǒng, qǐng zài shuō yí biàn.",
+"e": "I didn't understand, please say it again.",
+"s": "我没听懂，请再说一遍。",
+"t": "我沒聽懂，請再說一遍。",
+"note": "",
+"how": "The second word says how the action ended. The negative is 没.",
+"hsk": 2
+},
+{
+"rule": "verb + result: 完, 好, 错, 懂, 会",
+"p": "Fàn zuò hǎo le!",
+"e": "The food is ready!",
+"s": "饭做好了！",
+"t": "飯做好了！",
+"note": "",
+"how": "The second word says how the action ended. The negative is 没.",
+"hsk": 2
+},
+{
+"rule": "how long: verb + 了 + time",
+"p": "Wǒ xué le liǎng nián Hànyǔ.",
+"e": "I studied Chinese for two years.",
+"s": "我学了两年汉语。",
+"t": "我學了兩年漢語。",
+"note": "",
+"how": "The length of time goes after the verb. A second 了 at the end means it's still going on.",
+"hsk": 2
+},
+{
+"rule": "how long: verb + 了 + time",
+"p": "Wǒ xué le liǎng nián Hànyǔ le.",
+"e": "I've been studying Chinese for two years (and I still am).",
+"s": "我学了两年汉语了。",
+"t": "我學了兩年漢語了。",
+"note": "",
+"how": "The length of time goes after the verb. A second 了 at the end means it's still going on.",
+"hsk": 2
+},
+{
+"rule": "what + 的 + noun: \"the book that I bought\"",
+"p": "Wǒ zuótiān mǎi de shū hěn yǒu yìsi.",
+"e": "The book I bought yesterday is interesting.",
+"s": "我昨天买的书很有意思。",
+"t": "我昨天買的書很有意思。",
+"note": "",
+"how": "The whole description goes before the noun. There is no word for \"that\" or \"who\".",
+"hsk": 2
+},
+{
+"rule": "what + 的 + noun: \"the book that I bought\"",
+"p": "Chuān bái chènshān de rén shì wǒmen jīnglǐ.",
+"e": "The person in the white shirt is our manager.",
+"s": "穿白衬衫的人是我们经理。",
+"t": "穿白襯衫的人是我們經理。",
+"note": "",
+"how": "The whole description goes before the noun. There is no word for \"that\" or \"who\".",
+"hsk": 2
+},
+{
+"rule": "的, 地, 得: three \"de\"",
+"p": "wǒ de péngyou",
+"e": "my friend",
+"s": "我的朋友",
+"t": "我的朋友",
+"note": "",
+"how": "的 before a noun, 地 before a verb, 得 after a verb.",
+"hsk": 2
+},
+{
+"rule": "的, 地, 得: three \"de\"",
+"p": "Tā gāoxìng de shuō: “Tài hǎo le!”",
+"e": "He said happily: “Great!”",
+"s": "他高兴地说：“太好了！”",
+"t": "他高興地說：“太好了！”",
+"note": "",
+"how": "的 before a noun, 地 before a verb, 得 after a verb.",
+"hsk": 2
+},
+{
+"rule": "的, 地, 得: three \"de\"",
+"p": "Nǐ shuō de hěn hǎo.",
+"e": "You speak well.",
+"s": "你说得很好。",
+"t": "你說得很好。",
+"note": "",
+"how": "的 before a noun, 地 before a verb, 得 after a verb.",
+"hsk": 2
+},
+{
+"rule": "从…到…: from… to…",
+"p": "Wǒ cóng jiǔ diǎn dào liù diǎn shàngbān.",
+"e": "I work from nine to six.",
+"s": "我从九点到六点上班。",
+"t": "我從九點到六點上班。",
+"note": "",
+"how": "For places and for time.",
+"hsk": 2
+},
+{
+"rule": "从…到…: from… to…",
+"p": "Cóng wǒ jiā dào gōngsī yào bàn ge xiǎoshí.",
+"e": "It takes half an hour from my home to the office.",
+"s": "从我家到公司要半个小时。",
+"t": "從我家到公司要半個小時。",
+"note": "",
+"how": "For places and for time.",
+"hsk": 2
+},
+{
+"rule": "往 + direction + verb: giving directions",
+"p": "Wǎng qián zǒu, dào lùkǒu wǎng zuǒ zǒu.",
+"e": "Go straight on, then turn left at the junction.",
+"s": "往前走，到路口往左走。",
+"t": "往前走，到路口往左走。",
+"note": "",
+"how": "Useful in a taxi or when you ask the way.",
+"hsk": 2
+},
+{
+"rule": "separable verbs: 见面, 帮忙, 睡觉…",
+"p": "Wǒmen jiàn guo yí cì miàn.",
+"e": "We've met once.",
+"s": "我们见过一次面。",
+"t": "我們見過一次面。",
+"note": "",
+"how": "These are a verb plus its object. Time, 了 and 过 go in the middle, and a person can't follow.",
+"hsk": 2
+},
+{
+"rule": "separable verbs: 见面, 帮忙, 睡觉…",
+"p": "Wǒ zuótiān shuì le bā ge xiǎoshí jiào.",
+"e": "I slept for eight hours yesterday.",
+"s": "我昨天睡了八个小时觉。",
+"t": "我昨天睡了八個小時覺。",
+"note": "",
+"how": "These are a verb plus its object. Time, 了 and 过 go in the middle, and a person can't follow.",
+"hsk": 2
+},
+{
+"rule": "separable verbs: 见面, 帮忙, 睡觉…",
+"p": "Wǒ xiǎng gēn nǐ jiànmiàn.",
+"e": "I'd like to meet you.",
+"s": "我想跟你见面。",
+"t": "我想跟你見面。",
+"note": "not 我想见面你",
+"how": "These are a verb plus its object. Time, 了 and 过 go in the middle, and a person can't follow.",
+"hsk": 2
+},
+{
+"rule": "doubled adjectives: 高高的, 干干净净",
+"p": "Tā gāogāo de, shòushòu de.",
+"e": "He's tall and slim.",
+"s": "他高高的，瘦瘦的。",
+"t": "他高高的，瘦瘦的。",
+"note": "",
+"how": "Doubling makes the description more lively. Two-character words double as AABB.",
+"hsk": 2
+},
+{
+"rule": "doubled adjectives: 高高的, 干干净净",
+"p": "Fángjiān gāngānjìngjìng de.",
+"e": "The room is nice and clean.",
+"s": "房间干干净净的。",
+"t": "房間乾乾淨淨的。",
+"note": "",
+"how": "Doubling makes the description more lively. Two-character words double as AABB.",
+"hsk": 2
+},
+{
+"rule": "别…了: stop doing it",
+"p": "Bié wán shǒujī le!",
+"e": "Stop playing with your phone!",
+"s": "别玩手机了！",
+"t": "別玩手機了！",
+"note": "",
+"how": "别 alone = don't. With 了 at the end = stop.",
+"hsk": 2
+},
+{
+"rule": "topic first: \"me, my stomach hurts\"",
+"p": "Wǒ tóu téng.",
+"e": "I have a headache.",
+"s": "我头疼。",
+"t": "我頭疼。",
+"note": "",
+"how": "Say who or what you are talking about, then comment on it.",
+"hsk": 2
+},
+{
+"rule": "topic first: \"me, my stomach hurts\"",
+"p": "Zhè jiàn yīfu yánsè hěn hǎokàn.",
+"e": "This piece of clothing is a nice colour.",
+"s": "这件衣服颜色很好看。",
+"t": "這件衣服顏色很好看。",
+"note": "",
+"how": "Say who or what you are talking about, then comment on it.",
+"hsk": 2
+},
+{
+"rule": "ordering: 第一, 一月, 二楼",
+"p": "Zhè shì wǒ dì yī cì chī jiǎozi.",
+"e": "This is the first time I've eaten dumplings.",
+"s": "这是我第一次吃饺子。",
+"t": "這是我第一次吃餃子。",
+"note": "",
+"how": "第 makes a number into first, second… Floors, months and years don't need it.",
+"hsk": 2
+},
+{
+"rule": "ordering: 第一, 一月, 二楼",
+"p": "Wǒ zhù zài sān lóu.",
+"e": "I live on the third floor.",
+"s": "我住在三楼。",
+"t": "我住在三樓。",
+"note": "",
+"how": "第 makes a number into first, second… Floors, months and years don't need it.",
+"hsk": 2
+},
+{
+"rule": "把 + thing + verb + result",
+"p": "Qǐng bǎ mén guān shang.",
+"e": "Please close the door.",
+"s": "请把门关上。",
+"t": "請把門關上。",
+"note": "",
+"how": "Use 把 when you do something to a thing and it ends up somewhere or changes. The verb is never alone.",
+"hsk": 3
+},
+{
+"rule": "把 + thing + verb + result",
+"p": "Wǒ bǎ shǒujī fàng zài zhuōzi shang le.",
+"e": "I put my phone on the table.",
+"s": "我把手机放在桌子上了。",
+"t": "我把手機放在桌子上了。",
+"note": "",
+"how": "Use 把 when you do something to a thing and it ends up somewhere or changes. The verb is never alone.",
+"hsk": 3
+},
+{
+"rule": "把 + thing + verb + result",
+"p": "Tā bǎ shū huán gěi wǒ le.",
+"e": "He gave the book back to me.",
+"s": "他把书还给我了。",
+"t": "他把書還給我了。",
+"note": "",
+"how": "Use 把 when you do something to a thing and it ends up somewhere or changes. The verb is never alone.",
+"hsk": 3
+},
+{
+"rule": "把 + thing + verb + result",
+"p": "Wǒ méi bǎ zuòyè zuò wán.",
+"e": "I didn't finish my homework.",
+"s": "我没把作业做完。",
+"t": "我沒把作業做完。",
+"note": "没 goes before 把",
+"how": "Use 把 when you do something to a thing and it ends up somewhere or changes. The verb is never alone.",
+"hsk": 3
+},
+{
+"rule": "被: something was done to it",
+"p": "Wǒ de dàngāo bèi dìdi chī le.",
+"e": "My cake was eaten by my little brother.",
+"s": "我的蛋糕被弟弟吃了。",
+"t": "我的蛋糕被弟弟吃了。",
+"note": "",
+"how": "Thing + 被 + (who) + verb + result. Often for bad news.",
+"hsk": 3
+},
+{
+"rule": "被: something was done to it",
+"p": "Tā de zìxíngchē bèi jiè zǒu le.",
+"e": "His bike was borrowed.",
+"s": "他的自行车被借走了。",
+"t": "他的自行車被借走了。",
+"note": "",
+"how": "Thing + 被 + (who) + verb + result. Often for bad news.",
+"hsk": 3
+},
+{
+"rule": "verb + 得 / 不 + result: can and can't",
+"p": "Nǐ tīng de dǒng ma? – Tīng bu dǒng.",
+"e": "Can you understand it? – No, I can't.",
+"s": "你听得懂吗？– 听不懂。",
+"t": "你聽得懂嗎？– 聽不懂。",
+"note": "",
+"how": "得 in the middle = you can manage it. 不 = you can't.",
+"hsk": 3
+},
+{
+"rule": "verb + 得 / 不 + result: can and can't",
+"p": "Zì tài xiǎo le, wǒ kàn bu qīngchu.",
+"e": "The characters are too small, I can't see them clearly.",
+"s": "字太小了，我看不清楚。",
+"t": "字太小了，我看不清楚。",
+"note": "",
+"how": "得 in the middle = you can manage it. 不 = you can't.",
+"hsk": 3
+},
+{
+"rule": "verb + 得 / 不 + result: can and can't",
+"p": "Zhème duō cài, wǒmen chī bu wán.",
+"e": "So much food, we can't finish it.",
+"s": "这么多菜，我们吃不完。",
+"t": "這麼多菜，我們吃不完。",
+"note": "",
+"how": "得 in the middle = you can manage it. 不 = you can't.",
+"hsk": 3
+},
+{
+"rule": "越来越 / 越…越…: more and more",
+"p": "Tiānqì yuè lái yuè rè le.",
+"e": "It's getting hotter and hotter.",
+"s": "天气越来越热了。",
+"t": "天氣越來越熱了。",
+"note": "",
+"how": "越来越 + adjective = more and more. 越 A 越 B = the more A, the more B.",
+"hsk": 3
+},
+{
+"rule": "越来越 / 越…越…: more and more",
+"p": "Hànyǔ yuè xué yuè yǒu yìsi.",
+"e": "The more you learn Chinese, the more interesting it is.",
+"s": "汉语越学越有意思。",
+"t": "漢語越學越有意思。",
+"note": "",
+"how": "越来越 + adjective = more and more. 越 A 越 B = the more A, the more B.",
+"hsk": 3
+},
+{
+"rule": "除了…以外: except, besides",
+"p": "Chúle tā yǐwài, wǒmen dōu qù guo Běijīng.",
+"e": "We've all been to Beijing except him.",
+"s": "除了他以外，我们都去过北京。",
+"t": "除了他以外，我們都去過北京。",
+"note": "",
+"how": "With 都 it means \"except\". With 还 or 也 it means \"besides\".",
+"hsk": 3
+},
+{
+"rule": "除了…以外: except, besides",
+"p": "Chúle Hànyǔ, wǒ hái huì shuō Yīngyǔ.",
+"e": "Besides Chinese, I also speak English.",
+"s": "除了汉语，我还会说英语。",
+"t": "除了漢語，我還會說英語。",
+"note": "",
+"how": "With 都 it means \"except\". With 还 or 也 it means \"besides\".",
+"hsk": 3
+},
+{
+"rule": "如果…就… / …的话: if",
+"p": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù gōngyuán le.",
+"e": "If it rains tomorrow, we won't go to the park.",
+"s": "如果明天下雨，我们就不去公园了。",
+"t": "如果明天下雨，我們就不去公園了。",
+"note": "",
+"how": "就 goes after the subject of the second part. In speech, …的话 is enough.",
+"hsk": 3
+},
+{
+"rule": "如果…就… / …的话: if",
+"p": "Yǒu wèntí de huà, gěi wǒ dǎ diànhuà.",
+"e": "If there's a problem, call me.",
+"s": "有问题的话，给我打电话。",
+"t": "有問題的話，給我打電話。",
+"note": "",
+"how": "就 goes after the subject of the second part. In speech, …的话 is enough.",
+"hsk": 3
+},
+{
+"rule": "只要…就… vs 只有…才…",
+"p": "Zhǐyào duō liànxí, jiù néng shuō hǎo.",
+"e": "As long as you practise a lot, you'll speak well.",
+"s": "只要多练习，就能说好。",
+"t": "只要多練習，就能說好。",
+"note": "",
+"how": "只要 = this is enough. 只有 = this is the only way.",
+"hsk": 3
+},
+{
+"rule": "只要…就… vs 只有…才…",
+"p": "Zhǐyǒu duō liànxí, cái néng shuō hǎo.",
+"e": "Only by practising a lot can you speak well.",
+"s": "只有多练习，才能说好。",
+"t": "只有多練習，才能說好。",
+"note": "",
+"how": "只要 = this is enough. 只有 = this is the only way.",
+"hsk": 3
+},
+{
+"rule": "不但…而且…: not only… but also",
+"p": "Tā búdàn cōngming, érqiě hěn nǔlì.",
+"e": "She's not only clever but also hard-working.",
+"s": "她不但聪明，而且很努力。",
+"t": "她不但聰明，而且很努力。",
+"note": "",
+"how": "If the subject is the same, it goes before 不但.",
+"hsk": 3
+},
+{
+"rule": "一边…一边…: two things at the same time",
+"p": "Tā yìbiān kāichē yìbiān tīng yīnyuè.",
+"e": "He listens to music while driving.",
+"s": "他一边开车一边听音乐。",
+"t": "他一邊開車一邊聽音樂。",
+"note": "",
+"how": "Both need to be actions.",
+"hsk": 3
+},
+{
+"rule": "又…又…: both… and…",
+"p": "Zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.",
+"e": "This restaurant's food is both cheap and tasty.",
+"s": "这家饭馆的菜又便宜又好吃。",
+"t": "這家飯館的菜又便宜又好吃。",
+"note": "",
+"how": "For two qualities of the same thing.",
+"hsk": 3
+},
+{
+"rule": "一会儿…一会儿…: now this, now that",
+"p": "Tiānqì yíhuìr lěng yíhuìr rè.",
+"e": "The weather is cold one minute and hot the next.",
+"s": "天气一会儿冷一会儿热。",
+"t": "天氣一會兒冷一會兒熱。",
+"note": "",
+"how": "For something that keeps changing.",
+"hsk": 3
+},
+{
+"rule": "先…再…: first… then…",
+"p": "Wǒmen xiān chī fàn, zài qù kàn diànyǐng.",
+"e": "Let's eat first, then go to the cinema.",
+"s": "我们先吃饭，再去看电影。",
+"t": "我們先吃飯，再去看電影。",
+"note": "",
+"how": "Same idea as 首先…然后, but shorter and more spoken.",
+"hsk": 3
+},
+{
+"rule": "为了…: in order to",
+"p": "Wèile xué hǎo Hànyǔ, tā qù le Zhōngguó.",
+"e": "He went to China to learn Chinese well.",
+"s": "为了学好汉语，他去了中国。",
+"t": "為了學好漢語，他去了中國。",
+"note": "",
+"how": "The goal goes first, then what you do for it.",
+"hsk": 3
+},
+{
+"rule": "就 vs 才: early or late?",
+"p": "Tā liù diǎn jiù qǐchuáng le.",
+"e": "He was up as early as six.",
+"s": "他六点就起床了。",
+"t": "他六點就起床了。",
+"note": "",
+"how": "就 = earlier or faster than expected. 才 = later or slower, and it doesn't take 了.",
+"hsk": 3
+},
+{
+"rule": "就 vs 才: early or late?",
+"p": "Tā shí diǎn cái qǐchuáng.",
+"e": "He didn't get up until ten.",
+"s": "他十点才起床。",
+"t": "他十點才起床。",
+"note": "",
+"how": "就 = earlier or faster than expected. 才 = later or slower, and it doesn't take 了.",
+"hsk": 3
+},
+{
+"rule": "再 vs 又: again",
+"p": "Tā zuótiān yòu lái le.",
+"e": "He came again yesterday.",
+"s": "他昨天又来了。",
+"t": "他昨天又來了。",
+"note": "",
+"how": "又 = it happened again. 再 = it will happen again.",
+"hsk": 3
+},
+{
+"rule": "再 vs 又: again",
+"p": "Nǐ míngtiān zài lái ba.",
+"e": "Come again tomorrow.",
+"s": "你明天再来吧。",
+"t": "你明天再來吧。",
+"note": "",
+"how": "又 = it happened again. 再 = it will happen again.",
+"hsk": 3
+},
+{
+"rule": "刚 vs 刚才",
+"p": "Wǒ gāng dào, hái méi chī fàn.",
+"e": "I've just arrived and haven't eaten yet.",
+"s": "我刚到，还没吃饭。",
+"t": "我剛到，還沒吃飯。",
+"note": "",
+"how": "刚 goes before the verb and means \"only just\". 刚才 is a time word: \"a moment ago\".",
+"hsk": 3
+},
+{
+"rule": "刚 vs 刚才",
+"p": "Gāngcái shéi gěi nǐ dǎ diànhuà?",
+"e": "Who called you a moment ago?",
+"s": "刚才谁给你打电话？",
+"t": "剛才誰給你打電話？",
+"note": "",
+"how": "刚 goes before the verb and means \"only just\". 刚才 is a time word: \"a moment ago\".",
+"hsk": 3
+},
+{
+"rule": "A 跟 B 一样 (+ adjective): the same as",
+"p": "Wǒ de shǒujī gēn nǐ de yíyàng.",
+"e": "My phone is the same as yours.",
+"s": "我的手机跟你的一样。",
+"t": "我的手機跟你的一樣。",
+"note": "",
+"how": "The negative is 不一样.",
+"hsk": 3
+},
+{
+"rule": "A 跟 B 一样 (+ adjective): the same as",
+"p": "Dìdi gēn wǒ yíyàng gāo.",
+"e": "My little brother is as tall as me.",
+"s": "弟弟跟我一样高。",
+"t": "弟弟跟我一樣高。",
+"note": "",
+"how": "The negative is 不一样.",
+"hsk": 3
+},
+{
+"rule": "A 比 B 更 / 还: even more",
+"p": "Jīntiān hěn rè, míngtiān bǐ jīntiān hái rè.",
+"e": "Today is hot, and tomorrow will be even hotter.",
+"s": "今天很热，明天比今天还热。",
+"t": "今天很熱，明天比今天還熱。",
+"note": "",
+"how": "Both are already a lot, and A is even more. Never use 很 or 非常 here.",
+"hsk": 3
+},
+{
+"rule": "多 / 少 / 早 / 晚 + verb + how much",
+"p": "Wǒ jīntiān bǐ tā zǎo dào shí fēnzhōng.",
+"e": "I arrived ten minutes earlier than him today.",
+"s": "我今天比他早到十分钟。",
+"t": "我今天比他早到十分鐘。",
+"note": "",
+"how": "The small word goes before the verb and the amount goes after it.",
+"hsk": 3
+},
+{
+"rule": "多 / 少 / 早 / 晚 + verb + how much",
+"p": "Wǒ duō mǎi le liǎng zhāng piào.",
+"e": "I bought two extra tickets.",
+"s": "我多买了两张票。",
+"t": "我多買了兩張票。",
+"note": "",
+"how": "The small word goes before the verb and the amount goes after it.",
+"hsk": 3
+},
+{
+"rule": "question word + 都: any, every",
+"p": "Tā shénme dōu chī.",
+"e": "He eats everything.",
+"s": "他什么都吃。",
+"t": "他什麼都吃。",
+"note": "",
+"how": "谁都 = everyone, 什么都 = everything, 哪儿都 = everywhere. With 不 it becomes no one, nothing, nowhere.",
+"hsk": 3
+},
+{
+"rule": "question word + 都: any, every",
+"p": "Jīntiān wǒ nǎr dōu bù xiǎng qù.",
+"e": "I don't want to go anywhere today.",
+"s": "今天我哪儿都不想去。",
+"t": "今天我哪兒都不想去。",
+"note": "",
+"how": "谁都 = everyone, 什么都 = everything, 哪儿都 = everywhere. With 不 it becomes no one, nothing, nowhere.",
+"hsk": 3
+},
+{
+"rule": "question word + 都: any, every",
+"p": "Nǐ xiǎng chī shénme jiù chī shénme.",
+"e": "Eat whatever you like.",
+"s": "你想吃什么就吃什么。",
+"t": "你想吃什麼就吃什麼。",
+"note": "the same word twice = whatever",
+"how": "谁都 = everyone, 什么都 = everything, 哪儿都 = everywhere. With 不 it becomes no one, nothing, nowhere.",
+"hsk": 3
+},
+{
+"rule": "一…也 / 都 + 不 / 没: not even one",
+"p": "Wǒ yí ge rén yě bú rènshi.",
+"e": "I don't know a single person.",
+"s": "我一个人也不认识。",
+"t": "我一個人也不認識。",
+"note": "",
+"how": "一点儿也不 + adjective = not at all.",
+"hsk": 3
+},
+{
+"rule": "一…也 / 都 + 不 / 没: not even one",
+"p": "Zhège cài yìdiǎnr yě bú là.",
+"e": "This dish isn't spicy at all.",
+"s": "这个菜一点儿也不辣。",
+"t": "這個菜一點兒也不辣。",
+"note": "",
+"how": "一点儿也不 + adjective = not at all.",
+"hsk": 3
+},
+{
+"rule": "不是…吗？: isn't it…?",
+"p": "Nǐ bú shì qù guo Běijīng ma?",
+"e": "Haven't you been to Beijing?",
+"s": "你不是去过北京吗？",
+"t": "你不是去過北京嗎？",
+"note": "",
+"how": "Not a real question. You remind someone of something you both know.",
+"hsk": 3
+},
+{
+"rule": "得 (děi), 必须, 应该, 不用",
+"p": "Tài wǎn le, wǒ děi zǒu le.",
+"e": "It's late, I have to go.",
+"s": "太晚了，我得走了。",
+"t": "太晚了，我得走了。",
+"note": "",
+"how": "得 and 必须 = must. 应该 = should. The opposite of must is 不用, not 不得.",
+"hsk": 3
+},
+{
+"rule": "得 (děi), 必须, 应该, 不用",
+"p": "Nǐ yīnggāi duō xiūxi.",
+"e": "You should rest more.",
+"s": "你应该多休息。",
+"t": "你應該多休息。",
+"note": "",
+"how": "得 and 必须 = must. 应该 = should. The opposite of must is 不用, not 不得.",
+"hsk": 3
+},
+{
+"rule": "得 (děi), 必须, 应该, 不用",
+"p": "Míngtiān fàngjià, búyòng zǎo qǐ.",
+"e": "Tomorrow is a holiday, no need to get up early.",
+"s": "明天放假，不用早起。",
+"t": "明天放假，不用早起。",
+"note": "",
+"how": "得 and 必须 = must. 应该 = should. The opposite of must is 不用, not 不得.",
+"hsk": 3
+},
+{
+"rule": "该…了: it's time to",
+"p": "Shíyī diǎn le, gāi shuìjiào le.",
+"e": "It's eleven, time to go to bed.",
+"s": "十一点了，该睡觉了。",
+"t": "十一點了，該睡覺了。",
+"note": "",
+"how": "Also \"it's your turn\".",
+"hsk": 3
+},
+{
+"rule": "该…了: it's time to",
+"p": "Gāi nǐ le!",
+"e": "Your turn!",
+"s": "该你了！",
+"t": "該你了！",
+"note": "",
+"how": "Also \"it's your turn\".",
+"hsk": 3
+},
+{
+"rule": "verb + 到, 住, 走, 上: more results",
+"p": "Wǒ mǎi dào piào le!",
+"e": "I managed to get tickets!",
+"s": "我买到票了！",
+"t": "我買到票了！",
+"note": "",
+"how": "到 = you managed to, 住 = it stays, 走 = away, 上 = on, or closed.",
+"hsk": 3
+},
+{
+"rule": "verb + 到, 住, 走, 上: more results",
+"p": "Wǒ jì zhù nǐ de míngzi le.",
+"e": "I've memorised your name.",
+"s": "我记住你的名字了。",
+"t": "我記住你的名字了。",
+"note": "",
+"how": "到 = you managed to, 住 = it stays, 走 = away, 上 = on, or closed.",
+"hsk": 3
+},
+{
+"rule": "verb + 到, 住, 走, 上: more results",
+"p": "Tā ná zǒu le wǒ de sǎn.",
+"e": "He took my umbrella away.",
+"s": "他拿走了我的伞。",
+"t": "他拿走了我的傘。",
+"note": "",
+"how": "到 = you managed to, 住 = it stays, 走 = away, 上 = on, or closed.",
+"hsk": 3
+},
+{
+"rule": "verb + 到, 住, 走, 上: more results",
+"p": "Wàimiàn hěn lěng, chuān shang dàyī.",
+"e": "It's cold outside, put your coat on.",
+"s": "外面很冷，穿上大衣。",
+"t": "外面很冷，穿上大衣。",
+"note": "",
+"how": "到 = you managed to, 住 = it stays, 走 = away, 上 = on, or closed.",
+"hsk": 3
+},
+{
+"rule": "起来 and 下去: start, and keep going",
+"p": "Háizi tūrán kū qǐlái le.",
+"e": "The child suddenly started crying.",
+"s": "孩子突然哭起来了。",
+"t": "孩子突然哭起來了。",
+"note": "",
+"how": "Verb + 起来 = it starts. Verb + 下去 = it goes on.",
+"hsk": 3
+},
+{
+"rule": "起来 and 下去: start, and keep going",
+"p": "Qǐng shuō xiàqù.",
+"e": "Please go on (talking).",
+"s": "请说下去。",
+"t": "請說下去。",
+"note": "",
+"how": "Verb + 起来 = it starts. Verb + 下去 = it goes on.",
+"hsk": 3
+},
+{
+"rule": "看起来 / 好像: it looks like",
+"p": "Nǐ kàn qǐlái hěn lèi.",
+"e": "You look tired.",
+"s": "你看起来很累。",
+"t": "你看起來很累。",
+"note": "",
+"how": "看起来 + adjective, or 好像 + a whole sentence.",
+"hsk": 3
+},
+{
+"rule": "看起来 / 好像: it looks like",
+"p": "Hǎoxiàng yào xià yǔ le.",
+"e": "It looks like it's going to rain.",
+"s": "好像要下雨了。",
+"t": "好像要下雨了。",
+"note": "",
+"how": "看起来 + adjective, or 好像 + a whole sentence.",
+"hsk": 3
+},
+{
+"rule": "adjective + 极了 / 得很: extremely",
+"p": "Zhège cài hǎochī jí le!",
+"e": "This dish is extremely tasty!",
+"s": "这个菜好吃极了！",
+"t": "這個菜好吃極了！",
+"note": "",
+"how": "They go after the adjective, and there is no 很 before it.",
+"hsk": 3
+},
+{
+"rule": "adjective + 极了 / 得很: extremely",
+"p": "Wàimiàn lěng de hěn.",
+"e": "It's really cold outside.",
+"s": "外面冷得很。",
+"t": "外面冷得很。",
+"note": "",
+"how": "They go after the adjective, and there is no 很 before it.",
+"hsk": 3
+},
+{
+"rule": "对…来说 / 在…看来: for me, in my view",
+"p": "Duì wǒ lái shuō, Hànzì zuì nán.",
+"e": "For me, characters are the hardest.",
+"s": "对我来说，汉字最难。",
+"t": "對我來說，漢字最難。",
+"note": "",
+"how": "Put them at the start of the sentence.",
+"hsk": 3
+},
+{
+"rule": "对…来说 / 在…看来: for me, in my view",
+"p": "Zài wǒ kànlái, zhège bànfǎ hěn hǎo.",
+"e": "In my view, this is a good solution.",
+"s": "在我看来，这个办法很好。",
+"t": "在我看來，這個辦法很好。",
+"note": "",
+"how": "Put them at the start of the sentence.",
+"hsk": 3
+},
+{
+"rule": "对 + topic + 感兴趣 / 满意 / 好",
+"p": "Wǒ duì yīnyuè hěn gǎn xìngqù.",
+"e": "I'm very interested in music.",
+"s": "我对音乐很感兴趣。",
+"t": "我對音樂很感興趣。",
+"note": "",
+"how": "The thing you care about goes after 对, before the adjective or verb.",
+"hsk": 3
+},
+{
+"rule": "对 + topic + 感兴趣 / 满意 / 好",
+"p": "Tā duì wǒ hěn hǎo.",
+"e": "He's very good to me.",
+"s": "他对我很好。",
+"t": "他對我很好。",
+"note": "",
+"how": "The thing you care about goes after 对, before the adjective or verb.",
+"hsk": 3
+},
+{
+"rule": "关于 + topic: about",
+"p": "Wǒ zài kàn yì běn guānyú Zhōngguó de shū.",
+"e": "I'm reading a book about China.",
+"s": "我在看一本关于中国的书。",
+"t": "我在看一本關於中國的書。",
+"note": "",
+"how": "At the start of the sentence, or before 的 + noun.",
+"hsk": 3
+},
+{
+"rule": "关于 + topic: about",
+"p": "Guānyú zhège wèntí, wǒmen míngtiān zài shuō.",
+"e": "About this question, let's talk tomorrow.",
+"s": "关于这个问题，我们明天再说。",
+"t": "關於這個問題，我們明天再說。",
+"note": "",
+"how": "At the start of the sentence, or before 的 + noun.",
+"hsk": 3
+},
+{
+"rule": "从…起 / 从…开始: starting from",
+"p": "Cóng míngtiān qǐ, wǒ měitiān pǎobù.",
+"e": "From tomorrow I'll run every day.",
+"s": "从明天起，我每天跑步。",
+"t": "從明天起，我每天跑步。",
+"note": "",
+"how": "For the moment when something begins.",
+"hsk": 3
+},
+{
+"rule": "…以前 / …以后: before, after",
+"p": "Shuìjiào yǐqián wǒ xǐhuan kàn shū.",
+"e": "I like reading before going to bed.",
+"s": "睡觉以前我喜欢看书。",
+"t": "睡覺以前我喜歡看書。",
+"note": "",
+"how": "In Chinese they go after the event, and in English they go before it.",
+"hsk": 3
+},
+{
+"rule": "…以前 / …以后: before, after",
+"p": "Xiàbān yǐhòu wǒmen qù chī fàn ba.",
+"e": "Let's go and eat after work.",
+"s": "下班以后我们去吃饭吧。",
+"t": "下班以後我們去吃飯吧。",
+"note": "",
+"how": "In Chinese they go after the event, and in English they go before it.",
+"hsk": 3
+},
+{
+"rule": "verb 1 + 着 + verb 2: doing it while…",
+"p": "Tā xiào zhe shuō: “Méi wèntí.”",
+"e": "He said with a smile: “No problem.”",
+"s": "他笑着说：“没问题。”",
+"t": "他笑著說：“沒問題。”",
+"note": "",
+"how": "The first verb says how you do the second one.",
+"hsk": 3
+},
+{
+"rule": "verb 1 + 着 + verb 2: doing it while…",
+"p": "Lǎoshī zhàn zhe shàngkè.",
+"e": "The teacher teaches standing up.",
+"s": "老师站着上课。",
+"t": "老師站著上課。",
+"note": "",
+"how": "The first verb says how you do the second one.",
+"hsk": 3
+},
+{
+"rule": "say the verb twice: 说汉语说得很好",
+"p": "Tā shuō Hànyǔ shuō de hěn hǎo.",
+"e": "He speaks Chinese very well.",
+"s": "他说汉语说得很好。",
+"t": "他說漢語說得很好。",
+"note": "",
+"how": "If the verb has an object and also 得 or a length of time, repeat the verb.",
+"hsk": 3
+},
+{
+"rule": "say the verb twice: 说汉语说得很好",
+"p": "Wǒ děng chē děng le bàn ge xiǎoshí.",
+"e": "I waited half an hour for the bus.",
+"s": "我等车等了半个小时。",
+"t": "我等車等了半個小時。",
+"note": "",
+"how": "If the verb has an object and also 得 or a length of time, repeat the verb.",
+"hsk": 3
+},
+{
+"rule": "place + verb + new person or thing",
+"p": "Qiánmiàn lái le yí ge rén.",
+"e": "Someone is coming up ahead.",
+"s": "前面来了一个人。",
+"t": "前面來了一個人。",
+"note": "",
+"how": "Something appears or disappears. The place comes first and the new thing last.",
+"hsk": 3
+},
+{
+"rule": "place + verb + new person or thing",
+"p": "Jiā li lái kèren le.",
+"e": "Guests have arrived at our home.",
+"s": "家里来客人了。",
+"t": "家裡來客人了。",
+"note": "",
+"how": "Something appears or disappears. The place comes first and the new thing last.",
+"hsk": 3
+},
+{
+"rule": "rough numbers: 大概, 差不多, 两三个",
+"p": "dàgài sānshí ge rén",
+"e": "about thirty people",
+"s": "大概三十个人",
+"t": "大概三十個人",
+"note": "",
+"how": "Two numbers next to each other mean \"two or three\".",
+"hsk": 3
+},
+{
+"rule": "rough numbers: 大概, 差不多, 两三个",
+"p": "Wǒ děng le liǎng sān ge xiǎoshí.",
+"e": "I waited two or three hours.",
+"s": "我等了两三个小时。",
+"t": "我等了兩三個小時。",
+"note": "",
+"how": "Two numbers next to each other mean \"two or three\".",
+"hsk": 3
+},
+{
+"rule": "everyone, one by one: 个个, 天天",
+"p": "Tā de háizi gègè dōu hěn cōngming.",
+"e": "Every one of his children is clever.",
+"s": "他的孩子个个都很聪明。",
+"t": "他的孩子個個都很聰明。",
+"note": "",
+"how": "Double the measure word to say \"every single one\".",
+"hsk": 3
+},
+{
+"rule": "everyone, one by one: 个个, 天天",
+"p": "Tā tiāntiān dōu qù duànliàn.",
+"e": "She works out every single day.",
+"s": "她天天都去锻炼。",
+"t": "她天天都去鍛鍊。",
+"note": "",
+"how": "Double the measure word to say \"every single one\".",
+"hsk": 3
+},
+{
+"rule": "在…上 / 中 / 下: on, among, with",
+"p": "Zài xuéxí shang, tā bāng le wǒ hěn duō.",
+"e": "He helped me a lot with my studies.",
+"s": "在学习上，他帮了我很多。",
+"t": "在學習上，他幫了我很多。",
+"note": "",
+"how": "Also for things you can't touch, such as study, life or help.",
+"hsk": 3
+},
+{
+"rule": "在…上 / 中 / 下: on, among, with",
+"p": "Zài péngyou de bāngzhù xià, wǒ zhǎodào le gōngzuò.",
+"e": "With my friends' help, I found a job.",
+"s": "在朋友的帮助下，我找到了工作。",
+"t": "在朋友的幫助下，我找到了工作。",
+"note": "",
+"how": "Also for things you can't touch, such as study, life or help.",
+"hsk": 3
+},
+{
+"rule": "其实, 当然, 终于: showing your attitude",
+"p": "Qíshí wǒ bú tài xǐhuan nàge diànyǐng.",
+"e": "Actually, I don't like that film very much.",
+"s": "其实我不太喜欢那个电影。",
+"t": "其實我不太喜歡那個電影。",
+"note": "",
+"how": "其实 = actually, 当然 = of course, 终于 = finally.",
+"hsk": 3
+},
+{
+"rule": "其实, 当然, 终于: showing your attitude",
+"p": "Wǒmen zhōngyú dào le!",
+"e": "We're finally here!",
+"s": "我们终于到了！",
+"t": "我們終於到了！",
+"note": "",
+"how": "其实 = actually, 当然 = of course, 终于 = finally.",
+"hsk": 3
+},
+{
+"rule": "word endings: -家, -员, -子",
+"p": "huàjiā, zuòjiā, kēxuéjiā",
+"e": "painter, writer, scientist",
+"s": "画家、作家、科学家",
+"t": "畫家、作家、科學家",
+"note": "",
+"how": "家 = expert, 员 = member or worker, 子 = many everyday objects.",
+"hsk": 3
+},
+{
+"rule": "word endings: -家, -员, -子",
+"p": "fúwùyuán, yùndòngyuán, shòuhuòyuán",
+"e": "waiter, athlete, shop assistant",
+"s": "服务员、运动员、售货员",
+"t": "服務員、運動員、售貨員",
+"note": "",
+"how": "家 = expert, 员 = member or worker, 子 = many everyday objects.",
+"hsk": 3
+},
+{
+"rule": "measure words: 双, 把, 条, 张, 封, 节",
+"p": "yì shuāng xié, liǎng bǎ yǐzi, sān tiáo yú",
+"e": "a pair of shoes, two chairs, three fish",
+"s": "一双鞋、两把椅子、三条鱼",
+"t": "一雙鞋、兩把椅子、三條魚",
+"note": "",
+"how": "双 = pairs, 把 = things you hold by a handle, 条 = long things, 张 = flat things, 封 = letters, 节 = lessons.",
+"hsk": 3
+},
+{
+"rule": "measure words: 双, 把, 条, 张, 封, 节",
+"p": "yì zhāng dìtú, yì fēng xìn, liǎng jié kè",
+"e": "a map, a letter, two lessons",
+"s": "一张地图、一封信、两节课",
+"t": "一張地圖、一封信、兩節課",
+"note": "",
+"how": "双 = pairs, 把 = things you hold by a handle, 条 = long things, 张 = flat things, 封 = letters, 节 = lessons.",
+"hsk": 3
+},
+{
+"rule": "不 A 不 B: just right, or neither",
+"p": "Zhè jiàn yīfu bú dà bù xiǎo, zhèng héshì.",
+"e": "This piece of clothing is neither too big nor too small, just right.",
+"s": "这件衣服不大不小，正合适。",
+"t": "這件衣服不大不小，正合適。",
+"note": "",
+"how": "With opposites it means \"just right\".",
+"hsk": 3
 }
 ]

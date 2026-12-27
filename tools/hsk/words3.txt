@@ -1,0 +1,156 @@
+# body
+病|bìng|illness; to be ill|n/v|face-with-thermometer+pill|他病了，今天没来上课。|Tā bìng le, jīntiān méi lái shàngkè.|He's ill, so he didn't come to class today.
+看病|kànbìng|to see a doctor|v|stethoscope|我下午要去医院看病。|Wǒ xiàwǔ yào qù yīyuàn kànbìng.|I have to see a doctor at the hospital this afternoon.
+药|yào|medicine|n|pill|这个药一天吃三次。|Zhège yào yì tiān chī sān cì.|Take this medicine three times a day.
+疼|téng|to hurt; painful|adj|person-frowning+high-voltage|我头疼。|Wǒ tóu téng.|I have a headache.
+感冒|gǎnmào|to have a cold; a cold|v/n|sneezing-face|我感冒了，不想吃饭。|Wǒ gǎnmào le, bù xiǎng chī fàn.|I have a cold and don't feel like eating.
+发烧|fāshāo|to have a fever|v|thermometer+hot-face|孩子发烧了，三十九度。|Háizi fāshāo le, sānshíjiǔ dù.|The child has a fever of thirty-nine degrees.
+健康|jiànkāng|health; healthy|n/adj|red-heart+flexed-biceps|多运动对健康很好。|Duō yùndòng duì jiànkāng hěn hǎo.|Exercising more is good for your health.
+舒服|shūfu|comfortable; well|adj|relieved-face|我今天不太舒服。|Wǒ jīntiān bú tài shūfu.|I don't feel very well today.
+头|tóu|head|n|bust-in-silhouette+up-arrow|他的头很大。|Tā de tóu hěn dà.|His head is big.
+头发|tóufa|hair (on the head)|n|person-getting-haircut|她的头发很长。|Tā de tóufa hěn cháng.|Her hair is long.
+脸|liǎn|face|n|slightly-smiling-face|他的脸很红。|Tā de liǎn hěn hóng.|His face is red.
+耳朵|ěrduo|ear|n|ear|兔子的耳朵很长。|Tùzi de ěrduo hěn cháng.|Rabbits have long ears.
+嘴|zuǐ|mouth|n|mouth|别用嘴咬。|Bié yòng zuǐ yǎo.|Don't bite it with your mouth.
+牙|yá|tooth|n|tooth|我牙疼。|Wǒ yá téng.|I have a toothache.
+手|shǒu|hand|n|raised-hand|吃饭以前要洗手。|Chī fàn yǐqián yào xǐ shǒu.|Wash your hands before eating.
+脚|jiǎo|foot|n|foot|我走了一天，脚很疼。|Wǒ zǒu le yì tiān, jiǎo hěn téng.|I walked all day and my feet hurt.
+腿|tuǐ|leg|n|leg|他的腿很长。|Tā de tuǐ hěn cháng.|His legs are long.
+身边|shēnbiān|at one's side; with you|n|people-hugging+round-pushpin|他身边总有很多朋友。|Tā shēnbiān zǒng yǒu hěn duō péngyou.|He always has lots of friends around him.
+胖|pàng|fat (people, animals)|adj|pig+plus|我最近胖了三公斤。|Wǒ zuìjìn pàng le sān gōngjīn.|I've put on three kilos recently.
+瘦|shòu|thin; to lose weight|adj|person-standing+minus|你瘦了很多！|Nǐ shòu le hěn duō!|You've lost a lot of weight!
+
+# feelings
+爱|ài|to love|v|red-heart|我爱你。|Wǒ ài nǐ.|I love you.
+高兴|gāoxìng|happy, glad|adj|grinning-face-with-smiling-eyes|今天我很高兴。|Jīntiān wǒ hěn gāoxìng.|I'm happy today.
+开心|kāixīn|happy; to have fun|adj|beaming-face-with-smiling-eyes|今天玩得真开心！|Jīntiān wán de zhēn kāixīn!|I had so much fun today!
+笑|xiào|to laugh; to smile|v|face-with-tears-of-joy|你笑什么？|Nǐ xiào shénme?|What are you laughing at?
+哭|kū|to cry|v|loudly-crying-face|别哭了，没事。|Bié kū le, méishì.|Don't cry, it's OK.
+难过|nánguò|sad|adj|crying-face|听到这件事，我很难过。|Tīngdào zhè jiàn shì, wǒ hěn nánguò.|I was sad to hear about this.
+生气|shēngqì|to get angry|v|angry-face|妈妈生气了。|Māma shēngqì le.|Mum is angry.
+担心|dānxīn|to worry|v|worried-face|别担心，我会帮你。|Bié dānxīn, wǒ huì bāng nǐ.|Don't worry, I'll help you.
+着急|zháojí|anxious; in a hurry|adj|anxious-face-with-sweat|别着急，还有时间。|Bié zháojí, hái yǒu shíjiān.|Don't stress, there's still time.
+急|jí|urgent; in a rush|adj|anxious-face-with-sweat+stopwatch|我有急事，先走了。|Wǒ yǒu jí shì, xiān zǒu le.|I have something urgent, I have to go.
+怕|pà|to be afraid of|v|fearful-face|我怕狗。|Wǒ pà gǒu.|I'm afraid of dogs.
+害怕|hàipà|to be scared|v|face-screaming-in-fear|孩子晚上一个人会害怕。|Háizi wǎnshang yí ge rén huì hàipà.|The child gets scared alone at night.
+奇怪|qíguài|strange|adj|face-with-raised-eyebrow|真奇怪，门怎么开了？|Zhēn qíguài, mén zěnme kāi le?|How strange, why is the door open?
+满意|mǎnyì|satisfied|adj|smiling-face-with-smiling-eyes+check-mark|客人对我们的服务很满意。|Kèren duì wǒmen de fúwù hěn mǎnyì.|The guests are satisfied with our service.
+放心|fàngxīn|to rest assured; not to worry|v|relieved-face+ok-hand|放心吧，没问题。|Fàngxīn ba, méi wèntí.|Rest assured, it's no problem.
+感到|gǎndào|to feel|v|thought-balloon+red-heart|我感到很高兴。|Wǒ gǎndào hěn gāoxìng.|I feel very happy.
+兴趣|xìngqù|interest|n|star-struck+puzzle-piece|我对历史有兴趣。|Wǒ duì lìshǐ yǒu xìngqù.|I have an interest in history.
+感兴趣|gǎn xìngqù|to be interested in|v|star-struck|我对中国文化很感兴趣。|Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.|I'm very interested in Chinese culture.
+喜爱|xǐ'ài|to love, to be fond of|v|smiling-face-with-heart-eyes|这是孩子们喜爱的节目。|Zhè shì háizimen xǐ'ài de jiémù.|This is a show children love.
+热情|rèqíng|warm, friendly|adj|hugging-face+fire|北京人很热情。|Běijīng rén hěn rèqíng.|People in Beijing are friendly.
+心里|xīnli|in one's heart; in one's mind|n|heart-suit+thought-balloon|他心里很难过。|Tā xīnli hěn nánguò.|Deep down he's very sad.
+相信|xiāngxìn|to believe, to trust|v|handshake+red-heart|我相信你。|Wǒ xiāngxìn nǐ.|I believe you.
+
+# nature
+山|shān|mountain|n|mountain|山上的空气很好。|Shān shang de kōngqì hěn hǎo.|The air on the mountain is good.
+河|hé|river|n|water-wave+deciduous-tree|这条河很长。|Zhè tiáo hé hěn cháng.|This river is long.
+海|hǎi|sea|n|water-wave|我想去看海。|Wǒ xiǎng qù kàn hǎi.|I want to go and see the sea.
+树|shù|tree|n|deciduous-tree|树下坐着一个人。|Shù xià zuò zhe yí ge rén.|Someone is sitting under the tree.
+草|cǎo|grass|n|herb|羊在吃草。|Yáng zài chī cǎo.|The sheep are eating grass.
+草地|cǎodì|lawn; meadow|n|seedling+sun|孩子们在草地上跑。|Háizimen zài cǎodì shang pǎo.|The kids are running on the grass.
+开花|kāihuā|to bloom|v|blossom|树开花了。|Shù kāihuā le.|The tree is in bloom.
+太阳|tàiyáng|sun|n|sun-with-face|太阳出来了。|Tàiyáng chūlái le.|The sun has come out.
+月亮|yuèliang|moon|n|crescent-moon|今天的月亮真圆。|Jīntiān de yuèliang zhēn yuán.|The moon is really round today.
+地|dì|ground, land; (also read de: turns an adjective into an adverb)|n|desert|地上有水，小心！|Dì shang yǒu shuǐ, xiǎoxīn!|There's water on the floor, careful!
+环境|huánjìng|environment, surroundings|n|national-park+recycling-symbol|这里的环境很好。|Zhèlǐ de huánjìng hěn hǎo.|The surroundings here are very nice.
+世界|shìjiè|world|n|globe-showing-asia-australia|世界上有很多国家。|Shìjiè shang yǒu hěn duō guójiā.|There are many countries in the world.
+
+# animals
+鸟|niǎo|bird|n|bird|树上有两只鸟。|Shù shang yǒu liǎng zhī niǎo.|There are two birds in the tree.
+牛|niú|cow, ox|n|cow|那儿有很多牛。|Nàr yǒu hěn duō niú.|There are lots of cows there.
+羊|yáng|sheep|n|ewe|山上有一百只羊。|Shān shang yǒu yìbǎi zhī yáng.|There are a hundred sheep on the mountain.
+马|mǎ|horse|n|horse|这匹马跑得很快。|Zhè pǐ mǎ pǎo de hěn kuài.|This horse runs fast.
+大熊猫|dàxióngmāo|giant panda|n|panda|大熊猫喜欢吃竹子。|Dàxióngmāo xǐhuan chī zhúzi.|Giant pandas like eating bamboo.
+可爱|kě'ài|cute|adj|hamster|你的狗真可爱！|Nǐ de gǒu zhēn kě'ài!|Your dog is so cute!
+
+# weather
+雨|yǔ|rain|n|cloud-with-rain|外面雨很大。|Wàimiàn yǔ hěn dà.|It's raining hard outside.
+雪|xuě|snow|n|snowflake|雪下得很大。|Xuě xià de hěn dà.|It's snowing heavily.
+风|fēng|wind|n|wind-face|今天风很大。|Jīntiān fēng hěn dà.|It's very windy today.
+晴|qíng|sunny, clear|adj|sun|明天晴，可以出去玩。|Míngtiān qíng, kěyǐ chūqù wán.|It'll be sunny tomorrow, we can go out.
+阴|yīn|overcast, cloudy|adj|sun-behind-large-cloud|天阴了，可能要下雨。|Tiān yīn le, kěnéng yào xià yǔ.|It's clouded over, it might rain.
+凉快|liángkuai|pleasantly cool|adj|leaf-fluttering-in-wind|晚上很凉快。|Wǎnshang hěn liángkuai.|It's nice and cool in the evening.
+
+# sport
+球|qiú|ball|n|soccer-ball|basketball|那个球是我的。|Nàge qiú shì wǒ de.|That ball is mine.
+足球|zúqiú|football|n|soccer-ball|你喜欢看足球吗？|Nǐ xǐhuan kàn zúqiú ma?|Do you like watching football?
+篮球|lánqiú|basketball|n|basketball|他篮球打得很好。|Tā lánqiú dǎ de hěn hǎo.|He plays basketball well.
+网球|wǎngqiú|tennis|n|tennis|我每个周末打网球。|Wǒ měi ge zhōumò dǎ wǎngqiú.|I play tennis every weekend.
+羽毛球|yǔmáoqiú|badminton|n|badminton|我们去打羽毛球吧。|Wǒmen qù dǎ yǔmáoqiú ba.|Let's go and play badminton.
+踢|tī|to kick; to play (football)|v|foot+soccer-ball|我们每个星期天踢球。|Wǒmen měi ge xīngqītiān tī qiú.|We play football every Sunday.
+打|dǎ|to hit; to play (ball); to make (a call)|v|tennis+oncoming-fist|你会打网球吗？|Nǐ huì dǎ wǎngqiú ma?|Can you play tennis?
+比赛|bǐsài|match, competition|n|trophy+vs-button|昨天的比赛很有意思。|Zuótiān de bǐsài hěn yǒu yìsi.|Yesterday's match was interesting.
+体育|tǐyù|sport; PE|n|sports-medal|他喜欢看体育节目。|Tā xǐhuan kàn tǐyù jiémù.|He likes watching sports programmes.
+运动会|yùndònghuì|sports day; games|n|person-running+sports-medal|学校下个星期有运动会。|Xuéxiào xià ge xīngqī yǒu yùndònghuì.|The school has a sports day next week.
+锻炼|duànliàn|to work out|v|person-lifting-weights+repeat-button|爷爷每天早上锻炼身体。|Yéye měitiān zǎoshang duànliàn shēntǐ.|Grandpa works out every morning.
+跑|pǎo|to run|v|person-running-facing-right|别跑，小心车！|Bié pǎo, xiǎoxīn chē!|Don't run, watch out for cars!
+爬|pá|to climb|v|person-climbing|我们周末去爬山。|Wǒmen zhōumò qù pá shān.|We're going to climb a mountain this weekend.
+
+# activity
+唱|chàng|to sing|v|singer|她唱得真好听。|Tā chàng de zhēn hǎotīng.|She sings beautifully.
+歌|gē|song|n|musical-notes|你会唱中文歌吗？|Nǐ huì chàng Zhōngwén gē ma?|Can you sing Chinese songs?
+音乐|yīnyuè|music|n|musical-score|我喜欢一边走路一边听音乐。|Wǒ xǐhuan yìbiān zǒulù yìbiān tīng yīnyuè.|I like listening to music while walking.
+画|huà|to draw, to paint; painting|v/n|paintbrush+framed-picture|这张画是谁画的？|Zhè zhāng huà shì shéi huà de?|Who painted this picture?
+爱好|àihào|hobby|n|artist-palette|video-game|soccer-ball|你有什么爱好？|Nǐ yǒu shénme àihào?|What hobbies do you have?
+表演|biǎoyǎn|to perform; show|v/n|performing-arts|孩子们的表演很好看。|Háizimen de biǎoyǎn hěn hǎokàn.|The children's show was great.
+节目|jiémù|programme, show|n|television+musical-notes|你喜欢看什么节目？|Nǐ xǐhuan kàn shénme jiémù?|What programmes do you like watching?
+晚会|wǎnhuì|evening party; gala|n|mirror-ball|新年晚会几点开始？|Xīnnián wǎnhuì jǐ diǎn kāishǐ?|What time does the New Year party start?
+聊|liáo|to chat|v|speech-balloon|left-speech-bubble|我们聊了两个小时。|Wǒmen liáo le liǎng ge xiǎoshí.|We chatted for two hours.
+聊天儿|liáotiānr|to chat|v|people-hugging+speech-balloon|我喜欢跟朋友聊天儿。|Wǒ xǐhuan gēn péngyou liáotiānr.|I like chatting with friends.
+见面|jiànmiàn|to meet up|v|handshake+alarm-clock|我们几点见面？|Wǒmen jǐ diǎn jiànmiàn?|What time shall we meet?
+走|zǒu|to walk; to leave|v|person-walking|我先走了，再见！|Wǒ xiān zǒu le, zàijiàn!|I'm leaving now, bye!
+走路|zǒulù|to walk, to go on foot|v|person-walking-facing-right+footprints|我每天走路去上班。|Wǒ měitiān zǒulù qù shàngbān.|I walk to work every day.
+游|yóu|to swim|v|person-swimming+water-wave|他游得很快。|Tā yóu de hěn kuài.|He swims fast.
+
+# culture
+国|guó|country|n|globe-with-meridians+round-pushpin|你是哪国人？|Nǐ shì nǎ guó rén?|What's your nationality?
+国家|guójiā|country, nation|n|world-map+classical-building|你去过几个国家？|Nǐ qù guo jǐ ge guójiā?|How many countries have you been to?
+文化|wénhuà|culture|n|red-paper-lantern+scroll|我想了解中国文化。|Wǒ xiǎng liǎojiě Zhōngguó wénhuà.|I'd like to understand Chinese culture.
+历史|lìshǐ|history|n|scroll|这个城市的历史很长。|Zhège chéngshì de lìshǐ hěn cháng.|This city has a long history.
+故事|gùshi|story|n|open-book+sparkles|奶奶给我讲故事。|Nǎinai gěi wǒ jiǎng gùshi.|Grandma tells me stories.
+新闻|xīnwén|news|n|newspaper+television|爸爸每天看新闻。|Bàba měitiān kàn xīnwén.|Dad watches the news every day.
+节日|jiérì|festival, holiday|n|red-paper-lantern+party-popper|春节是中国最大的节日。|Chūnjié shì Zhōngguó zuì dà de jiérì.|Spring Festival is China's biggest holiday.
+过节|guòjié|to celebrate a festival|v|moon-cake+party-popper|你们家怎么过节？|Nǐmen jiā zěnme guòjié?|How does your family celebrate festivals?
+习惯|xíguàn|habit; to be used to|n/v|repeat-button+alarm-clock|我习惯早睡早起。|Wǒ xíguàn zǎo shuì zǎo qǐ.|I'm used to going to bed and getting up early.
+发展|fāzhǎn|to develop; development|v/n|building-construction+chart-increasing|这个城市发展得很快。|Zhège chéngshì fāzhǎn de hěn kuài.|This city is developing fast.
+影响|yǐngxiǎng|to affect; influence|v/n|collision|手机影响了他的学习。|Shǒujī yǐngxiǎng le tā de xuéxí.|His phone affected his studies.
+关系|guānxi|relationship; connection|n|link|我和同事的关系很好。|Wǒ hé tóngshì de guānxi hěn hǎo.|I get on well with my colleagues.
+
+# describe
+大|dà|big|adj|elephant+up-arrow|这个房间真大！|Zhège fángjiān zhēn dà!|This room is really big!
+小|xiǎo|small|adj|mouse|这双鞋太小了。|Zhè shuāng xié tài xiǎo le.|These shoes are too small.
+短|duǎn|short (length)|adj|pencil+minus|这条裤子太短了。|Zhè tiáo kùzi tài duǎn le.|These trousers are too short.
+矮|ǎi|short (height)|adj|penguin|弟弟比我矮。|Dìdi bǐ wǒ ǎi.|My little brother is shorter than me.
+好看|hǎokàn|good-looking; nice (to watch or read)|adj|smiling-face-with-heart-eyes+eyes|这个电影很好看。|Zhège diànyǐng hěn hǎokàn.|This film is great.
+难看|nánkàn|ugly|adj|face-vomiting+eyes|这件衣服太难看了。|Zhè jiàn yīfu tài nánkàn le.|This piece of clothing is so ugly.
+好听|hǎotīng|nice to listen to|adj|smiling-face-with-heart-eyes+musical-notes|这首歌很好听。|Zhè shǒu gē hěn hǎotīng.|This song is lovely.
+难听|nántīng|unpleasant to hear|adj|hear-no-evil-monkey|他唱歌很难听。|Tā chàng gē hěn nántīng.|His singing is awful.
+有意思|yǒu yìsi|interesting|adj|nerd-face+sparkles|这本书很有意思。|Zhè běn shū hěn yǒu yìsi.|This book is interesting.
+没意思|méi yìsi|boring|adj|yawning-face|那个电影没意思。|Nàge diànyǐng méi yìsi.|That film is boring.
+有名|yǒumíng|famous|adj|glowing-star|这家饭馆很有名。|Zhè jiā fànguǎn hěn yǒumíng.|This restaurant is famous.
+有用|yǒuyòng|useful|adj|toolbox+thumbs-up|这个词很有用。|Zhège cí hěn yǒuyòng.|This word is useful.
+重要|zhòngyào|important|adj|key|今天的会议很重要。|Jīntiān de huìyì hěn zhòngyào.|Today's meeting is important.
+主要|zhǔyào|main; mainly|adj|bullseye|主要的问题是没有钱。|Zhǔyào de wèntí shì méiyǒu qián.|The main problem is that there's no money.
+容易|róngyì|easy|adj|ok-hand+relieved-face|这个题很容易。|Zhège tí hěn róngyì.|This question is easy.
+难|nán|difficult|adj|exploding-head|汉字很难写。|Hànzì hěn nán xiě.|Characters are hard to write.
+简单|jiǎndān|simple|adj|keycap-1+keycap-2|这个菜很简单，我教你。|Zhège cài hěn jiǎndān, wǒ jiāo nǐ.|This dish is simple, I'll teach you.
+方便|fāngbiàn|convenient|adj|metro+thumbs-up|住在这儿很方便。|Zhù zài zhèr hěn fāngbiàn.|Living here is convenient.
+干净|gānjìng|clean|adj|sparkles+soap|他的房间很干净。|Tā de fángjiān hěn gānjìng.|His room is clean.
+脏|zāng|dirty|adj|t-shirt+pile-of-poo|你的鞋很脏。|Nǐ de xié hěn zāng.|Your shoes are dirty.
+干|gān|dry|adj|desert+sun|衣服干了吗？|Yīfu gān le ma?|Are the clothes dry?
+安静|ānjìng|quiet|adj|shushing-face|请安静！|Qǐng ānjìng!|Quiet, please!
+安全|ānquán|safe; safety|adj/n|shield|这个城市很安全。|Zhège chéngshì hěn ānquán.|This city is safe.
+年轻|niánqīng|young|adj|woman-dancing+sparkles|你看起来很年轻！|Nǐ kàn qǐlái hěn niánqīng!|You look young!
+老|lǎo|old|adj|old-man+hourglass-done|这是一个很老的城市。|Zhè shì yí ge hěn lǎo de chéngshì.|This is a very old city.
+聪明|cōngming|clever|adj|brain+sparkles|这个孩子很聪明。|Zhège háizi hěn cōngming.|This child is clever.
+清楚|qīngchu|clear|adj|magnifying-glass-tilted-left+sparkles|我听得不清楚。|Wǒ tīng de bù qīngchu.|I can't hear clearly.
+差|chà|bad, poor; to be short of|adj/v|thumbs-down|这家酒店的服务很差。|Zhè jiā jiǔdiàn de fúwù hěn chà.|The service at this hotel is poor.
+不同|bùtóng|different|adj|green-apple|tangerine|我们的习惯不同。|Wǒmen de xíguàn bùtóng.|Our habits are different.
+一样|yíyàng|the same|adj|red-apple|red-apple|我们的手机一样。|Wǒmen de shǒujī yíyàng.|Our phones are the same.
+常见|chángjiàn|common|adj||这是一个常见的问题。|Zhè shì yí ge chángjiàn de wèntí.|This is a common problem.
+常用|chángyòng|commonly used|adj|hammer+repeat-button|这些是常用的汉字。|Zhèxiē shì chángyòng de Hànzì.|These are commonly used characters.
+一般|yìbān|ordinary; usually|adj|neutral-face|我一般十一点睡觉。|Wǒ yìbān shíyī diǎn shuìjiào.|I usually go to bed at eleven.
+真|zhēn|really; real|adv/adj||这儿的菜真好吃！|Zhèr de cài zhēn hǎochī!|The food here is really delicious!

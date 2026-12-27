@@ -20,7 +20,7 @@ function pic(w, cls = '') {
     : `<span class="pic none ${cls}"><small>${w.mine ? 'your word' : 'grammar word'}</small></span>`;
 }
 // words you can really picture, used to illustrate sentences and rules
-const CONCRETE = new Set(['food', 'drinks', 'objects', 'family', 'place', 'animals', 'sport', 'weather', 'travel', 'body', 'activity', 'holidays', 'China', 'work', 'colours']);
+const CONCRETE = new Set(['food', 'drinks', 'objects', 'family', 'place', 'animals', 'sport', 'weather', 'travel', 'body', 'activity', 'holidays', 'China', 'work', 'colours', 'clothes', 'home', 'city', 'nature', 'tech']);
 const concrete = w => hasPic(w) && (CONCRETE.has(w.topic) || '咖啡 狗 牛肉 爸爸 妈妈'.split(' ').includes(w.s));
 const picStrip = ws => ws.length ? `<div class="pics">${ws.map(w => pic(w, 'mini')).join('')}</div>` : '';
 function wordsIn(text, max) {
@@ -135,6 +135,9 @@ const S = {
   progress: store.get('progress', {}),     // key -> {b: box, d: due}
   mine: store.get('mine', []),
   stats: store.get('stats', { right: 0, wrong: 0, streak: 0, best: 0 }),
+  level: store.get('level', 'mine'),       // 'mine' = words from the lectures, 1-3 = not studied yet, up to HSK 3
+  topic: 'all',                            // chosen topic inside an HSK level
+  studied: new Set(store.get('studied', [])), // HSK words Mattia moved to their own words
 };
 const zh = o => S.script === 'trad' ? o.t : o.s;
 const zhOther = o => S.script === 'trad' ? o.s : o.t;
@@ -143,13 +146,47 @@ const zhSub = o => S.script === 'both' && o.t && o.t !== o.s ? `<div class="sub 
 const wkey = w => w.s + '|' + bare(w.p);
 const saveProgress = () => store.set('progress', S.progress);
 
+/* Words with lec 101 / 102 / 103 are HSK 1 / 2 / 3 words that no lecture has covered (tools/build_hsk.py).
+   They stay out of the normal practice until "Add to my words", or until they are added by hand or by a lecture. */
+const AHEAD = 100;
+const isAhead = w => w.lec > AHEAD && !S.studied.has(wkey(w));
+const lectureWords = () => WORDS.filter(w => w.lec < AHEAD);
 function allWords() {
-  const have = new Set(WORDS.map(w => w.s));
-  const mine = S.mine.filter(w => !have.has(w.s));
-  return WORDS.concat(mine);
+  const have = new Set(lectureWords().map(w => w.s));
+  const added = new Map(S.mine.filter(w => !have.has(w.s)).map(w => [w.s, w]));
+  // a word added by hand wins over the same HSK word, but keeps its example
+  const base = WORDS.filter(w => !(w.lec > AHEAD && added.has(w.s)));
+  const mine = [...added.values()].map(m => { const h = WORDS.find(w => w.lec > AHEAD && w.s === m.s); return h ? { ...m, ex: m.ex || h.ex, type: m.type || h.type, topic: m.topic || h.topic, hsk: h.hsk } : m; });
+  return base.concat(mine);
 }
-function lectureList() { return [...new Set(allWords().map(w => w.lec))].sort((a, b) => a - b); }
-const lecLabel = l => l === 1 ? 'Basics' : l === 0 ? 'No lecture' : 'Lecture ' + l;
+const myWords = () => allWords().filter(w => !isAhead(w));
+// words of the level chosen at the top of the page
+const levelWords = () => S.level === 'mine' ? myWords() : allWords().filter(w => isAhead(w) && w.lec === AHEAD + S.level);
+function lectureList() { return [...new Set(myWords().map(w => w.lec))].sort((a, b) => a - b); }
+const lecLabel = l => l === 1 ? 'Basics' : l === 0 ? 'No lecture' : l > AHEAD ? `From HSK ${l - AHEAD}` : 'Lecture ' + l;
+
+/* ---------- level: my words, or new ones up to HSK 3 ---------- */
+const levelSeg = () => [['mine', 'My words'], [1, 'HSK 1'], [2, 'HSK 2'], [3, 'HSK 3']].map(([v, l]) => `<button data-level="${v}" class="${S.level === v ? 'on' : ''}" aria-pressed="${S.level === v}">${l}</button>`).join('');
+const drawLevels = () => document.querySelectorAll('.levels').forEach(el => { el.innerHTML = levelSeg(); });
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-level]'); if (!b) return;
+  S.level = b.dataset.level === 'mine' ? 'mine' : +b.dataset.level; store.set('level', S.level);
+  S.topic = 'all'; cur = null; openWord = null; revealed.clear();
+  showTab(document.querySelector('nav button.active').dataset.tab);
+});
+const topicChips = ws => [['all', 'All'], ...[...new Set(ws.map(w => w.topic))].map(t => [t, topicName(t)])].map(([v, l]) => `<button data-t="${esc(v)}" class="${S.topic === v ? 'on' : ''}">${esc(l)}</button>`).join('');
+const inTopic = w => S.topic === 'all' || w.topic === S.topic;
+// the same row of chips for Quiz, Words and Sentences; go() draws the page again
+function drawTopicChips(el, go) {
+  el.innerHTML = topicChips(levelWords());
+  el.onclick = e => { const b = e.target.closest('button'); if (!b) return; S.topic = b.dataset.t; go(); };
+}
+function setStudied(w, yes) {
+  if (yes) S.studied.add(wkey(w)); else S.studied.delete(wkey(w));
+  store.set('studied', [...S.studied]);
+  toast(yes ? 'Added to your words' : `Back to HSK ${w.lec - AHEAD}`);
+}
+const studiedButton = w => w.lec > AHEAD ? `<button class="btn ghost small" data-studied="${esc(wkey(w))}">${isAhead(w) ? `${icon('add')} Add to my words` : `${icon('undo')} Back to HSK ${w.lec - AHEAD}`}</button>` : '';
 
 /* ---------- speech ---------- */
 // Bluetooth headphones sleep when nothing plays and lose the first half second when they wake up.
@@ -204,6 +241,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-say]
 /* ---------- tabs ---------- */
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
 function showTab(name) {
+  drawLevels();
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.id === 'tab-' + name));
   if (name === 'words') renderWords();
@@ -230,6 +268,13 @@ let cur = null, lastKey = null;
 function renderQuizChrome() {
   $('#quizModes').innerHTML = MODES.map(([k, l]) => `<button data-m="${k}" class="${S.mode === k ? 'on' : ''}">${l}</button>`).join('');
   $('#quizModes').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.mode = b.dataset.m; store.set('mode', S.mode); renderQuizChrome(); nextQuestion(); };
+  drawLevels();
+  if (S.level !== 'mine') {
+    drawTopicChips($('#quizLectures'), () => { renderQuizChrome(); nextQuestion(); });
+    renderStats();
+    if (!cur) nextQuestion();
+    return;
+  }
   const lecs = lectureList();
   $('#quizLectures').innerHTML = `<button data-l="all" class="${S.lectures.length ? '' : 'on'}">All</button>` +
     lecs.map(l => `<button data-l="${l}" class="${S.lectures.includes(l) ? 'on' : ''}">${lecLabel(l)}</button>`).join('');
@@ -243,7 +288,8 @@ function renderQuizChrome() {
   if (!cur) nextQuestion();
 }
 function quizPool() {
-  const all = allWords();
+  const all = levelWords();
+  if (S.level !== 'mine') return all.filter(inTopic);
   return S.lectures.length ? all.filter(w => S.lectures.includes(w.lec)) : all;
 }
 function pickWord() {
@@ -266,7 +312,7 @@ function nextQuestion() {
   let mode = S.mode === 'mix' ? ['py', 'en', 'pick', 'pe', 'ep'][Math.random() * 5 | 0] : S.mode;
   cur = { w, mode, done: false };
   if (mode === 'pick') {
-    const pool = allWords().filter(x => x.s !== w.s);
+    const near = levelWords().filter(x => x.s !== w.s), pool = near.length >= 3 ? near : allWords().filter(x => x.s !== w.s);
     const opts = shuffle([w, ...shuffle(pool.slice()).slice(0, 3)]);
     card.innerHTML = `<div class="q">Which one means…</div>${pic(w)}<div class="prompt en">${esc(w.e)}</div>
       <div class="choices">${opts.map(o => `<button class="zh" data-s="${esc(o.s)}">${kai(zh(o))}</button>`).join('')}</div><div id="after"></div>`;
@@ -318,9 +364,10 @@ function finish(ok, toneWarn, canOverride) {
   const after = $('#after');
   const verdict = ok ? (toneWarn ? `<div class="verdict warn">Right word, check the tones</div>` : `<div class="verdict ok">Correct ✓</div>`) : `<div class="verdict bad">Not quite</div>`;
   after.innerHTML = verdict + wordReveal(w) +
-    `<div class="row">${!ok && canOverride ? '<button class="btn ghost small" id="override">I was right</button>' : ''}<button class="btn" id="nextBtn">Next ${icon('next')}</button></div>`;
+    `<div class="row">${!ok && canOverride ? '<button class="btn ghost small" id="override">I was right</button>' : ''}${isAhead(w) ? studiedButton(w) : ''}<button class="btn" id="nextBtn">Next ${icon('next')}</button></div>`;
   drawKai(after);
   $('#nextBtn').onclick = nextQuestion;
+  const sb = after.querySelector('[data-studied]'); if (sb) sb.onclick = () => { setStudied(w, true); sb.remove(); renderStats(); };
   const ov = $('#override'); if (ov) ov.onclick = () => { S.stats.wrong--; grade(w, true, true); ov.remove(); after.querySelector('.verdict').className = 'verdict ok'; after.querySelector('.verdict').textContent = 'Counted as correct ✓'; };
   const cb = $('#checkBtn'); if (cb) cb.remove();
   const dn = $('#dunno'); if (dn) dn.remove();
@@ -336,7 +383,7 @@ function grade(w, ok, isOverride) {
   S.progress[k] = p; saveProgress(); store.set('stats', S.stats); renderStats();
 }
 function renderStats() {
-  const all = allWords(), learned = all.filter(w => (S.progress[wkey(w)] || {}).b >= 3).length;
+  const all = levelWords(), learned = all.filter(w => (S.progress[wkey(w)] || {}).b >= 3).length;
   $('#quizStats').innerHTML = `<div class="bar"><i style="width:${all.length ? learned / all.length * 100 : 0}%"></i></div>Streak ${S.stats.streak} · best ${S.stats.best} · ${learned}/${all.length} words well known`;
 }
 function wordReveal(w) {
@@ -353,41 +400,47 @@ function exBlock(ex) {
 /* ---------- WORDS ---------- */
 let wordLec = 'all', openWord = null;
 function renderWords() {
-  const lecs = lectureList();
-  $('#wordLectures').innerHTML = `<button data-l="all" class="${wordLec === 'all' ? 'on' : ''}">All</button>` +
+  const mineOnly = S.level === 'mine', lecs = lectureList();
+  if (!mineOnly) drawTopicChips($('#wordLectures'), renderWords);
+  else $('#wordLectures').innerHTML = `<button data-l="all" class="${wordLec === 'all' ? 'on' : ''}">All</button>` +
     lecs.map(l => `<button data-l="${l}" class="${wordLec === l ? 'on' : ''}">${lecLabel(l)}</button>`).join('');
-  $('#wordLectures').onclick = e => { const b = e.target.closest('button'); if (!b) return; wordLec = b.dataset.l === 'all' ? 'all' : +b.dataset.l; renderWords(); };
+  if (mineOnly) $('#wordLectures').onclick = e => { const b = e.target.closest('button'); if (!b) return; wordLec = b.dataset.l === 'all' ? 'all' : +b.dataset.l; renderWords(); };
   const q = $('#wordSearch').value.trim();
-  let list = allWords();
-  if (wordLec !== 'all') list = list.filter(w => w.lec === wordLec);
+  // a search looks everywhere, so a word is found whatever the level
+  let list = q ? allWords() : levelWords();
+  if (!q && !mineOnly) list = list.filter(inTopic);
+  if (!q && mineOnly && wordLec !== 'all') list = list.filter(w => w.lec === wordLec);
   if (q) {
     const b = bare(q), qe = q.toLowerCase();
-    list = list.filter(w => w.s.includes(q) || w.t.includes(q) || (b && bare(w.p).includes(b)) || w.e.toLowerCase().includes(qe));
+    list = list.filter(w => w.s.includes(q) || w.t.includes(q) || (b && bare(w.p).includes(b)) || w.e.toLowerCase().includes(qe)).sort((x, y) => isAhead(x) - isAhead(y));
   }
-  $('#wordCount').textContent = `${list.length} words`;
+  $('#wordCount').textContent = q || mineOnly ? `${list.length} words` : `${list.length} new words, not in your lectures yet`;
   $('#wordList').innerHTML = list.map(w => {
     const p = S.progress[wkey(w)], b = p ? p.b : 0;
     const k = wkey(w);
     return `<div class="word" data-k="${esc(k)}">${pic(w, 'small')}<div class="big zh">${esc(zh(w))}${zhSub(w)}</div><div class="meta"><div class="py">${esc(w.p)}</div><div class="en">${esc(w.e)}</div></div>
-      <div class="dots" title="How well you know it">${'<b>●</b>'.repeat(b)}${'●'.repeat(5 - b)}</div></div>
-      ${openWord === k ? `<div class="detail">${zhOther(w) !== zh(w) ? `<span class="zh">${esc(zhOther(w))}</span> · ` : ''}${w.type ? `<span class="tag">${esc(w.type)}</span>` : ''}${w.topic ? `<span class="tag">${esc(w.topic)}</span>` : ''}<span class="tag">${lecLabel(w.lec)}</span> ${spk(zh(w))}
-        ${w.hint ? `<div class="hint-box">${icon('hint')}<span>${esc(w.hint)}</span></div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}<div class="row" style="justify-content:flex-start"><button class="btn ghost small" data-practise="${esc(k)}">${icon('write')} Practise writing</button>${familyButtons(w)}</div></div>` : ''}`;
+      ${q && isAhead(w) ? `<span class="tag">HSK ${w.hsk}</span>` : ''}<div class="dots" title="How well you know it">${'<b>●</b>'.repeat(b)}${'●'.repeat(5 - b)}</div></div>
+      ${openWord === k ? `<div class="detail">${zhOther(w) !== zh(w) ? `<span class="zh">${esc(zhOther(w))}</span> · ` : ''}${w.type ? `<span class="tag">${esc(w.type)}</span>` : ''}${w.topic ? `<span class="tag">${esc(topicName(w.topic))}</span>` : ''}${isAhead(w) ? '<span class="tag">Not studied yet</span>' : w.lec > AHEAD ? '' : `<span class="tag">${lecLabel(w.lec)}</span>`}${w.hsk ? `<span class="tag">HSK ${w.hsk}</span>` : ''} ${spk(zh(w))}
+        ${w.hint ? `<div class="hint-box">${icon('hint')}<span>${esc(w.hint)}</span></div>` : ''}${exBlock(w.ex)}${w.fix ? `<div class="fix">✎ ${esc(w.fix)}</div>` : ''}<div class="row" style="justify-content:flex-start"><button class="btn ghost small" data-practise="${esc(k)}">${icon('write')} Practise writing</button>${studiedButton(w)}${familyButtons(w)}</div></div>` : ''}`;
   }).join('') || '<div class="empty">Nothing found. Try the Add tab.</div>';
 }
 $('#wordSearch').oninput = () => renderWords();
-$('#wordList').onclick = e => { if (e.target.closest('[data-family]')) return; const pb = e.target.closest('[data-practise]'); if (pb) { const w = allWords().find(x => wkey(x) === pb.dataset.practise); if (w) practiseWriting(w); return; } const r = e.target.closest('.word'); if (!r) return; openWord = openWord === r.dataset.k ? null : r.dataset.k; renderWords(); };
+$('#wordList').onclick = e => { if (e.target.closest('[data-family]')) return; const st = e.target.closest('[data-studied]'); if (st) { const w = allWords().find(x => wkey(x) === st.dataset.studied); if (w) { setStudied(w, isAhead(w)); renderWords(); } return; } const pb = e.target.closest('[data-practise]'); if (pb) { const w = allWords().find(x => wkey(x) === pb.dataset.practise); if (w) practiseWriting(w); return; } const r = e.target.closest('.word'); if (!r) return; openWord = openWord === r.dataset.k ? null : r.dataset.k; renderWords(); };
 
 /* ---------- SENTENCES ---------- */
 let sit = 'all';
 const revealed = new Set();
 function renderSentences() {
-  const sits = [...new Set(SENTS.map(s => s.sit))];
-  $('#sentSituations').innerHTML = `<button data-s="all" class="${sit === 'all' ? 'on' : ''}">All</button>` + sits.map(s => `<button data-s="${esc(s)}" class="${sit === s ? 'on' : ''}">${esc(s)}</button>`).join('');
-  $('#sentSituations').onclick = e => { const b = e.target.closest('button'); if (!b) return; sit = b.dataset.s; renderSentences(); };
+  // HSK levels: the example sentence of every new word, by topic
+  const mineOnly = S.level === 'mine', sits = [...new Set(SENTS.map(s => s.sit))];
+  if (!mineOnly) drawTopicChips($('#sentSituations'), renderSentences);
+  else $('#sentSituations').innerHTML = `<button data-s="all" class="${sit === 'all' ? 'on' : ''}">All</button>` + sits.map(s => `<button data-s="${esc(s)}" class="${sit === s ? 'on' : ''}">${esc(s)}</button>`).join('');
+  if (mineOnly) $('#sentSituations').onclick = e => { const b = e.target.closest('button'); if (!b) return; sit = b.dataset.s; renderSentences(); };
   const practice = $('#practiceMode').checked, showPy = $('#showPinyin').checked;
-  const list = SENTS.filter(s => sit === 'all' || s.sit === sit);
+  const list = mineOnly ? SENTS.filter(s => sit === 'all' || s.sit === sit)
+    : levelWords().filter(w => w.ex && inTopic(w)).map(w => ({ ...w.ex, id: 'w' + w.id, word: w, words: [w.id] }));
   $('#sentList').innerHTML = list.map(s => {
-    const hide = practice && !revealed.has(s.id);
+    const hide = practice && !revealed.has(String(s.id));
     const nw = s.new && s.new.length ? `<div class="newwords">${s.new.map(n => `<button data-new='${esc(JSON.stringify(n))}' class="zh">${esc(zh(n))} <small>new</small></button>`).join('')}</div>` : '';
     const pics = picStrip(s.words.map(i => WORDS[i]).filter(w => w && concrete(w)).slice(0, 3));
     return `<div class="card sent" data-id="${s.id}">${pics}
@@ -396,7 +449,7 @@ function renderSentences() {
         <div class="zh">${esc(zh(s))} ${spk(zh(s))}</div>${zhSub(s)}
         ${showPy || practice ? `<div class="py">${esc(s.p)}</div>` : ''}
         ${practice ? '' : `<div class="en">${esc(s.e)}</div>`}
-        ${nw}
+        ${nw}${s.word ? `<div class="fix"><span class="zh">${esc(zh(s.word))}</span> ${esc(s.word.p)} · ${esc(s.word.e)}</div>` : ''}
       </div>
       ${hide ? '<button class="btn ghost small reveal-btn">Say it out loud, then tap to check</button>' : ''}
     </div>`;
@@ -405,7 +458,7 @@ function renderSentences() {
 $('#practiceMode').onchange = () => { revealed.clear(); renderSentences(); };
 $('#showPinyin').onchange = renderSentences;
 $('#sentList').onclick = e => {
-  if (e.target.closest('.reveal-btn')) { revealed.add(+e.target.closest('.sent').dataset.id); renderSentences(); return; }
+  if (e.target.closest('.reveal-btn')) { revealed.add(e.target.closest('.sent').dataset.id); renderSentences(); return; }
   const nb = e.target.closest('[data-new]');
   if (nb) { const n = JSON.parse(nb.dataset.new); openAddDialog({ s: n.s, t: n.t, p: n.p ? cedictPinyin(n.p) : '', e: n.e }); }
 };
@@ -413,8 +466,8 @@ $('#sentList').onclick = e => {
 /* ---------- RULES ---------- */
 function renderRules() {
   const groups = {};
-  RULES.forEach(r => (groups[r.rule] = groups[r.rule] || []).push(r));
-  $('#ruleList').innerHTML = Object.entries(groups).map(([rule, rs]) => `<div class="card"><h2 style="margin-top:0">${esc(rule)}</h2>
+  RULES.filter(r => S.level === 'mine' ? !r.hsk : r.hsk === S.level).forEach(r => (groups[r.rule] = groups[r.rule] || []).push(r));
+  $('#ruleList').innerHTML = Object.entries(groups).map(([rule, rs]) => `<div class="card"><h2 style="margin-top:0">${esc(rule)}</h2>${rs[0].how ? `<p class="how">${esc(rs[0].how)}</p>` : ''}
     ${rs.map(r => `<div class="ex">${picStrip(wordsIn(r.s, 2))}<div class="zh">${esc(zh(r))} ${spk(zh(r))}</div>${zhSub(r)}<div class="py">${esc(r.p)}</div><div class="en">${esc(r.e)}</div>${r.note ? `<div class="fix">${esc(r.note)}</div>` : ''}</div>`).join('')}</div>`).join('');
 }
 
@@ -444,7 +497,7 @@ function searchDict() {
     if (b.length >= 3) { const re = new RegExp('(^|[^a-z])' + q.toLowerCase().replace(/[^a-z ]/g, '') + '([^a-z]|$)'); res = res.concat(DICT.filter(d => re.test(d.e.toLowerCase())).slice(0, 15)); }
   } else { const qe = q.toLowerCase(); res = DICT.filter(d => d.e.toLowerCase().includes(qe)); }
   const seen = new Set(); res = res.filter(d => !seen.has(d.s + d.pn) && seen.add(d.s + d.pn)).slice(0, 30);
-  const have = new Set(allWords().map(w => w.s));
+  const have = new Set(myWords().map(w => w.s));
   out.innerHTML = res.length ? res.map((d, i) => `<div class="word" data-i="${i}"><div class="big zh">${esc(zh(d))}</div><div class="meta"><div class="py">${esc(d.p)}</div><div class="en">${esc(d.e)}</div></div>
       ${have.has(d.s) ? '<span class="tag">have it</span>' : '<button class="btn small">Add</button>'}</div>`).join('') : '<div class="empty">No match. Check the spelling, or add it by hand below.</div>';
   out.innerHTML += `<div class="row"><button class="btn ghost small" id="manualAdd">Add by hand</button></div>`;
@@ -459,7 +512,7 @@ $('#addResults').onclick = e => {
   openAddDialog({ s: d.s, t: d.t, p: d.p, e: d.e.split(';').slice(0, 2).join(';').replace(/CL:.*/, '').trim() });
 };
 function openAddDialog(w) {
-  const lastLec = store.get('lastLec', Math.max(...WORDS.map(x => x.lec)));
+  const lastLec = store.get('lastLec', Math.max(...lectureWords().map(x => x.lec)));
   $('#dlgBody').innerHTML = `<h2 style="margin-top:0">Add a word</h2>
     <label>Characters (simplified)</label><input id="f_s" class="zh" value="${esc(w.s)}">
     <label>Characters (traditional)</label><input id="f_t" class="zh" value="${esc(w.t || w.s)}">
@@ -483,7 +536,7 @@ function openAddDialog(w) {
   };
 }
 function renderMine() {
-  const have = new Set(WORDS.map(w => w.s));
+  const have = new Set(lectureWords().map(w => w.s));
   // words Claude has already merged into the app disappear from this list
   const before = S.mine.length; S.mine = S.mine.filter(w => !have.has(w.s)); if (S.mine.length !== before) store.set('mine', S.mine);
   $('#myCount').textContent = S.mine.length ? `(${S.mine.length})` : '';
@@ -517,12 +570,12 @@ $('#settingsBtn').onclick = () => {
   $('#s_close').onclick = () => $('#dlg').close();
   $('#s_reset').onclick = () => { if (confirm('Reset all quiz progress?')) { S.progress = {}; S.stats = { right: 0, wrong: 0, streak: 0, best: 0 }; saveProgress(); store.set('stats', S.stats); refreshAll(); toast('Progress reset'); } };
   $('#s_backup').onclick = async () => {
-    const text = JSON.stringify({ progress: S.progress, mine: S.mine, stats: S.stats });
+    const text = JSON.stringify({ progress: S.progress, mine: S.mine, stats: S.stats, studied: [...S.studied] });
     try { await navigator.clipboard.writeText(text); toast('Backup copied. Paste it somewhere safe'); } catch { prompt('Copy this backup:', text); }
   };
   $('#s_restore').onclick = () => {
     const t = prompt('Paste your backup here'); if (!t) return;
-    try { const o = JSON.parse(t); S.progress = o.progress || {}; S.mine = o.mine || []; S.stats = o.stats || S.stats; saveProgress(); store.set('mine', S.mine); store.set('stats', S.stats); refreshAll(); toast('Restored'); }
+    try { const o = JSON.parse(t); S.progress = o.progress || {}; S.mine = o.mine || []; S.stats = o.stats || S.stats; S.studied = new Set(o.studied || []); store.set('studied', [...S.studied]); saveProgress(); store.set('mine', S.mine); store.set('stats', S.stats); refreshAll(); toast('Restored'); }
     catch { toast('That backup could not be read'); }
   };
   $('#dlg').showModal();
