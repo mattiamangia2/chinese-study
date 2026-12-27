@@ -152,14 +152,50 @@ function lectureList() { return [...new Set(allWords().map(w => w.lec))].sort((a
 const lecLabel = l => l === 1 ? 'Basics' : l === 0 ? 'No lecture' : 'Lecture ' + l;
 
 /* ---------- speech ---------- */
+// Bluetooth headphones sleep when nothing plays and lose the first half second when they wake up.
+// So we play a hum too low and quiet to hear, give them time to wake, speak, and keep the hum on for a while.
+const Sound = {
+  WAKE: 800, HOLD: 60000,   // ms: head start before the voice, and how long to stay awake after it
+  ctx: null, readyAt: 0, holdTimer: 0,
+  // returns how many ms to wait before speaking (0 when already awake)
+  wake() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return 0;
+    try {
+      // still awake, or already waking up from a tap a moment ago: nothing to start
+      if (!this.ctx || (this.ctx.state !== 'running' && Date.now() >= this.readyAt)) {
+        this.sleep();
+        this.ctx = new AC();
+        const hum = this.ctx.createOscillator(), vol = this.ctx.createGain();
+        hum.frequency.value = 30; vol.gain.value = 0.002;   // not pure silence: browsers switch silent audio off
+        hum.connect(vol).connect(this.ctx.destination); hum.start();
+        this.ctx.resume().catch(() => {});
+        this.readyAt = Date.now() + this.WAKE;
+      }
+    } catch { return 0; }
+    this.hold();
+    return Math.max(0, this.readyAt - Date.now());
+  },
+  hold() { clearTimeout(this.holdTimer); this.holdTimer = setTimeout(() => this.sleep(), this.HOLD); },
+  sleep() { clearTimeout(this.holdTimer); if (this.ctx) this.ctx.close().catch(() => {}); this.ctx = null; }
+};
+let speakTimer = 0, utterance = null;
 function speak(text) {
   if (!('speechSynthesis' in window)) { toast('Speech not supported in this browser'); return; }
+  clearTimeout(speakTimer);
   speechSynthesis.cancel();
+  const wait = Sound.wake();
+  if (wait) speakTimer = setTimeout(() => say(text), wait); else say(text);
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) { clearTimeout(speakTimer); Sound.sleep(); } });
+function say(text) {
   const u = new SpeechSynthesisUtterance(text);
   const lang = S.script === 'trad' ? 'zh-TW' : 'zh-CN';
   const voices = speechSynthesis.getVoices();
   u.voice = voices.find(v => v.lang.replace('_', '-') === lang) || voices.find(v => /^zh/i.test(v.lang)) || null;
   u.lang = u.voice ? u.voice.lang : lang; u.rate = 0.8;
+  u.onend = () => { if (utterance === u) Sound.hold(); };
+  utterance = u;   // keep a reference, or the browser may drop it before onend
   speechSynthesis.speak(u);
 }
 const spk = text => `<button class="speak" data-say="${esc(text)}" aria-label="Listen">${icon('speak')}</button>`;
